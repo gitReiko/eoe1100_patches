@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+  <Hero id="lord_crusade_1a" faction="Faction.clan_crusade_1" text="{=lord_crusade_1a.text}Godfrey of Bouillon was a French nobleman and pre-eminent leader of the First Crusade. First ruler of the Kingdom of Jerusalem from 1099 to 1100, he avoided the title of king, preferring that of prince and Advocatus Sancti Sepulchri, or Advocate of the Holy Sepulchre. Second son of Eustace II, Count of Boulogne, Godfrey became Lord of Bouillon in 1076 and in 1087 Emperor Henry IV confirmed him as Duke of Lower Lorraine, a reward for his support during the Great Saxon Revolt. Along with his brothers Eustace III and Baldwin of Boulogne, Godfrey joined the First Crusade in 1096. He took part in actions at Nicaea, Dorylaeum and Antioch, before playing a key role during the capture of Jerusalem in 1099. When Raymond IV of Toulouse declined the offer to become ruler of the new kingdom, Godfrey accepted the role and secured his kingdom by defeating the Fatimids at Ascalon a month later, bringing the First Crusade to an end. He died in July 1100 and was succeeded by his brother Baldwin as king of Jerusalem." />
+  <Hero id="lord_crusade_1c" spouse="Hero.lord_crusade_1d" faction="Faction.clan_crusade_1" />
+  <Hero id="lord_crusade_1d" spouse="Hero.lord_crusade_1c" faction="Faction.clan_crusade_1" />
+  <Hero id="lord_crusade_1e" spouse="Hero.lord_crusade_1f" faction="Faction.clan_crusade_1" />
+  <Hero id="lord_crusade_1f" spouse="Hero.lord_crusade_1e" faction="Faction.clan_crusade_1" />
+  <Hero id="lord_crusade_1g" faction="Faction.clan_crusade_1" />
+  <Hero id="lord_crusade_2a" spouse="Hero.lord_crusade_2b" faction="Faction.clan_crusade_2" />
+  <Hero id="lord_crusade_2b" spouse="Hero.lord_crusade_2a" faction="Faction.clan_crusade_2" />
+  <Hero id="lord_crusade_2c" spouse="Hero.lord_crusade_2d" faction="Faction.clan_crusade_2" />
+  <Hero id="lord_crusade_2d" spouse="Hero.lord_crusade_2c" faction="Faction.clan_crusade_2" />
+  <Hero id="lord_crusade_3a" spouse="Hero.lord_crusade_3b" faction="Faction.clan_crusade_3" />
+  <Hero id="lord_crusade_3b" spouse="Hero.lord_crusade_3a" faction="Faction.clan_crusade_3" />
+  <Hero id="lord_crusade_4a" spouse="Hero.lord_crusade_4b" faction="Faction.clan_crusade_4" />
+  <Hero id="lord_crusade_4b" spouse="Hero.lord_crusade_4a" faction="Faction.clan_crusade_4" />
+  <Hero id="lord_crusade_5a" faction="Faction.clan_crusade_5" />
+  <Hero id="lord_crusade_5b" faction="Faction.clan_crusade_5" />
+  <Hero id="lord_crusade_6a" faction="Faction.clan_crusade_6" text="{=lord_crusade_6a.text}Blessed Gerard, first known as Gérard de Martigues, was a lay brother in the Benedictine Order who was appointed as rector of the hospice in Jerusalem at Muristan in 1080. In the wake of the success of the First Crusade in 1099, he became the founder of the Order of St John of Jerusalem, also known as the Knights Hospitaller, an organization that received papal recognition in 1113. As such, he was the first Grand Master of the Knights Hospitaller." />
+  <Hero id="lord_crusade_6b" faction="Faction.clan_crusade_6" />
+  <Hero id="lord_crusade_6c" faction="Faction.clan_crusade_6" />
+  <Hero id="lord_crusade_7a" faction="Faction.clan_crusade_7" />
+  <Hero id="lord_crusade_7b" faction="Faction.clan_crusade_7" />
+   
+   </Heroes>

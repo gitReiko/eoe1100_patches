@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Factions>
+
+  <Faction id="clan_irish_1"
+           name="{=Ua Briain}Ua Briain"
+		   initial_home_settlement="Settlement.town_dublin"			   
+           tier="3"
+           owner="Hero.lord_irish_1a"
+           culture="Culture.battania"
+           super_faction="Kingdom.battania"
+		   is_noble="true"
+           banner_key="11.142.19.1836.1836.779.782.1.0.-30.141.128.116.312.312.767.755.1.0.0.141.128.116.312.312.762.1015.1.0.0.141.128.116.312.312.762.493.1.0.0"
+		   text="{=text}Ua Briain is a noble house of Munster, founded in the 10th century by Brian Boru of the Dál gCais. After becoming King of Munster, through conquest he established himself as High King of Ireland. Brian's descendants thus carried the name Ó Briain, continuing to rule the Kingdom of Munster until the 12th century where their territory had shrunk to the Kingdom of Thomond which they would hold for just under five centuries."
+		   />
+   
+  <Faction id="clan_irish_2"
+           name="{=Ulster}Ulster"
+		   initial_home_settlement="Settlement.castle_kinbane"			   
+           tier="2"
+           owner="Hero.lord_irish_2a"
+           culture="Culture.battania"
+		   is_noble="true"
+           super_faction="Kingdom.battania"
+           banner_key="11.121.19.1836.1836.779.782.1.0.-30.510.83.116.1942.399.764.764.0.0.0.510.83.116.1289.399.764.764.0.0.90.316.111.116.221.230.764.764.1.0.0.342.83.116.125.130.771.767.1.0.0" />
+
+  <Faction id="clan_irish_3"
+           name="{=Ua Ruairc}Ua Ruairc"
+		   initial_home_settlement="Settlement.town_galway"			   
+           tier="3"
+           owner="Hero.lord_irish_3a"
+           culture="Culture.battania"
+           super_faction="Kingdom.battania"
+		   is_noble="true"
+           banner_key="11.143.19.1836.1836.779.782.1.0.-30.141.99.116.581.645.765.587.1.0.0.141.99.116.581.645.764.893.1.0.0" />
+		   
+  <Faction id="clan_irish_4"
+           name="{=Mac Murchada}Mac Murchada"
+		   initial_home_settlement="Settlement.town_dublin"			   
+           tier="3"
+           owner="Hero.lord_irish_4a"
+           culture="Culture.battania"
+           super_faction="Kingdom.battania"
+		   is_noble="true"
+           banner_key="11.127.19.1836.1836.779.782.1.0.-30.141.83.116.566.566.765.632.1.0.0.427.83.116.273.273.621.921.1.0.0.427.83.116.273.273.900.925.1.0.0" />
+
+  <Faction id="clan_irish_5"
+           name="{=Mac Taidc}Mac Taidc"
+		   initial_home_settlement="Settlement.town_dublin"			   
+           tier="2"
+           owner="Hero.lord_irish_5a"
+           culture="Culture.battania"
+           super_faction="Kingdom.battania"
+		   is_noble="true"
+           banner_key="11.128.19.1399.1438.779.782.1.0.89.503.110.116.666.648.762.755.1.0.0.503.111.116.603.586.762.755.1.0.0.419.110.116.537.522.762.755.1.0.0.414.110.116.116.112.875.874.1.0.0.413.110.116.116.112.881.633.1.0.0.412.110.116.116.112.638.635.1.0.0.406.110.116.116.112.638.872.1.0.0" />		
+		   
+  <Faction id="clan_irish_6"
+           name="{=Ua Conchobair}Ua Conchobair"
+		   initial_home_settlement="Settlement.town_dublin"			   
+           tier="2"
+           owner="Hero.lord_irish_6a"
+           culture="Culture.battania"
+           super_faction="Kingdom.battania"
+		   is_noble="true"
+           banner_key="11.127.19.1836.1836.779.782.1.0.-30.212.129.116.558.589.754.828.1.0.0.503.129.116.271.269.657.708.0.0.0.503.129.116.271.269.763.708.0.0.0.503.129.116.271.269.876.706.0.0.0.503.129.116.271.269.718.606.0.0.0.503.129.116.271.269.813.606.0.0.0.200.2.116.169.168.872.801.1.0.-136.200.2.116.169.168.648.808.1.1.135.200.2.116.169.168.908.763.1.0.-153.200.2.116.169.168.933.731.1.0.-153.211.84.116.55.85.930.690.1.1.24.200.2.116.169.168.933.674.1.0.-148.200.2.116.169.168.892.620.1.0.-148.200.2.116.169.168.863.545.1.0.-156.200.2.116.169.168.627.758.1.1.145.200.2.116.169.168.729.681.1.1.-104.200.2.116.169.168.609.713.1.1.153.211.84.116.55.85.601.656.1.1.-7.200.2.116.169.168.609.652.1.1.153.211.84.116.55.85.665.730.1.1.-40.211.84.116.55.85.707.608.1.1.-40.200.2.116.169.168.643.577.1.1.153.211.84.116.55.85.709.538.1.1.-70.200.2.116.169.168.698.523.1.1.138.211.84.116.55.85.818.544.1.1.24.200.2.116.169.168.745.588.1.1.149.200.2.116.169.168.799.652.1.0.210.211.84.116.55.85.824.656.1.1.24.200.2.116.169.168.788.720.1.1.149.211.84.116.55.85.810.734.1.1.24.200.2.116.169.168.756.788.1.1.-223" />			   
+
+<!-- Removed clans
+  <Faction id="clan_irish_7"
+           name="{=Ua Flaithbertaigh}Ua Flaithbertaigh"
+		   initial_home_settlement="Settlement.town_dublin"			   
+           tier="5"
+           owner="Hero.lord_irish_7a"
+           culture="Culture.battania"
+           super_faction="Kingdom.battania"
+		   is_noble="true"
+           banner_key="11.127.19.1836.1836.779.782.1.0.-30.120.83.116.452.490.579.716.1.0.0.120.83.116.452.490.958.716.1.1.359.508.127.116.287.473.768.662.0.1.-1.511.83.116.119.87.826.684.1.1.-198.510.127.116.281.396.768.642.0.1.-1.511.83.116.119.87.709.678.1.1.-148.342.83.116.338.336.760.648.1.1.-1.511.83.116.115.87.850.722.1.1.-179.511.83.116.119.87.687.716.1.1.-173.332.116.116.180.179.764.1029.0.1.-1.504.83.116.27.125.800.951.0.1.-91" />	
+
+  <Faction id="clan_irish_8"
+           name="{=Mac Carthaigh}Mac Carthaigh"
+		   initial_home_settlement="Settlement.town_dublin"			   
+           tier="5"
+           owner="Hero.lord_irish_8a"
+           culture="Culture.battania"
+           super_faction="Kingdom.battania"
+		   is_noble="true"
+           banner_key="11.127.19.1836.1836.779.782.1.0.-30.133.131.116.380.614.595.668.1.0.-85.133.131.116.380.544.595.668.1.0.-110.505.127.116.300.274.513.518.0.0.-21.505.127.116.708.328.603.778.0.0.-12.137.83.116.629.623.728.770.1.0.0.505.127.116.300.274.475.528.0.0.-18.505.127.116.300.274.537.393.0.0.-18.506.127.116.300.102.515.614.0.0.-18" />
+
+  <Faction id="clan_irish_9"
+           name="{=Mac Giolla Phádraig}Mac Giolla Phádraig"
+		   initial_home_settlement="Settlement.town_dublin"			   
+           tier="5"
+           owner="Hero.lord_irish_9a"
+           culture="Culture.battania"
+           super_faction="Kingdom.battania"
+		   is_noble="true"
+           banner_key="11.116.143.1836.1836.863.947.1.0.0.510.127.116.929.466.765.864.0.0.39.510.127.116.929.466.765.864.0.1.-40.505.127.127.477.1315.1270.758.0.1.0.505.127.127.477.1315.257.752.0.1.0.505.127.127.838.206.767.304.0.1.0.505.127.127.838.211.775.1225.0.1.0.505.138.116.696.248.763.503.0.1.0.424.84.116.177.167.759.499.1.1.0.424.84.116.177.167.941.497.1.1.0.424.84.116.177.167.585.497.1.1.0" />
+
+  <Faction id="clan_irish_10"
+           name="{=Ua Lochlainn}Ua Lochlainn"
+		   initial_home_settlement="Settlement.town_dublin"			   
+           tier="5"
+           owner="Hero.lord_irish_10a"
+           culture="Culture.battania"
+           super_faction="Kingdom.battania"
+		   is_noble="true"
+           banner_key="11.127.143.1836.1836.863.947.1.0.0.505.127.127.477.1315.1270.758.0.1.0.505.127.127.477.1315.257.752.0.1.0.505.127.127.838.206.767.304.0.1.0.505.127.127.838.211.775.1225.0.1.0.342.83.116.317.320.749.909.1.1.0.342.83.116.317.320.601.634.1.1.0.342.83.116.317.320.926.632.1.1.0" />
+-->
+		   
+</Factions>

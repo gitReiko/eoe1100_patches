@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<NPCCharacters> 
+
+    <NPCCharacter id="lord_aestia_1a"
+                name="{=lord_aestia_1a.name}Lembitu*"
+                voice="softspoken"
+                age="67"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.finnic"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+    <!-- Face key needs redoing, repurposed from female-->
+    <BodyProperties version="4" age="22" weight="0.3647" build="0.2755"  key="0005140217E42002A59B66785553B777B797A6823514ACA64E666684985B495D00945603099A27920000000000000000000000000000000000000000612C6042"  />
+        </face>
+    <skills>
+<skill id="Engineering" value="200" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="275" />
+<skill id="Charm" value="250" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="150" />
+<skill id="Trade" value="175" />
+<skill id="Tactics" value="275" />
+<skill id="Crafting" value="125" />
+<skill id="Athletics" value="300" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="200" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="250" />
+<skill id="OneHanded" value="225" />
+    </skills>
+    <Traits>
+        <Trait id="Mercy" value="0" />
+        <Trait id="Valor" value="2" />
+        <Trait id="Honor" value="0" />
+        <Trait id="Generosity" value="0" />
+        <Trait id="Calculating" value="-1" />
+        <Trait id="Egalitarian" value="2" />
+        <Trait id="Oligarchic" value="0" />
+        <Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+        <EquipmentSet id="finnic_king" />
+        <EquipmentSet id="finnic_king"
+                        civilian="true" />
+    </Equipments>
+    </NPCCharacter>
+
+    <NPCCharacter id="lord_aestia_1b"
+                name="{=lord_aestia_1b.name}Teder*"
+                voice="softspoken"
+                age="59"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.finnic"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+    <BodyProperties version="4" age="22" weight="0.3565" build="0.6579"  key="001B7808C07020012C33B94993BC4ACB557D1DE7E839A745B78C2B4CC76797B9006A560306B39588000000000000000000000000000000000000000014CC2083"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+    </skills>
+    <Traits>
+        <Trait id="Mercy" value="1" />
+        <Trait id="Valor" value="-2" />
+        <Trait id="Honor" value="0" />
+        <Trait id="Generosity" value="0" />
+        <Trait id="Calculating" value="2" />
+        <Trait id="Egalitarian" value="0" />
+        <Trait id="Oligarchic" value="1" />
+        <Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="finnic_lady" />
+      <EquipmentSet id="finnic_lady"
+                    civilian="true" />
+    </Equipments>
+    </NPCCharacter>
+
+    <NPCCharacter id="lord_aestia_1c"
+                name="{=lord_aestia_1c.name}Vello*"
+                voice="softspoken"
+                age="29"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.finnic"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+    <!-- Face key needs redoing, repurposed from female-->
+    <BodyProperties version="4" age="22" weight="0.3647" build="0.5918"  key="0005480280E42005A89966765553B779B796A6823514AAA64B666284985A495D00895603089A2795000000000000000000000000000000000000000060FC5042"  />
+        </face>
+    <skills>
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="200" />
+<skill id="Leadership" value="275" />
+<skill id="Steward" value="300" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="250" />
+    </skills>
+    <Traits>
+        <Trait id="Mercy" value="-2" />
+        <Trait id="Valor" value="0" />
+        <Trait id="Honor" value="0" />
+        <Trait id="Generosity" value="0" />
+        <Trait id="Calculating" value="2" />
+        <Trait id="Egalitarian" value="0" />
+        <Trait id="Oligarchic" value="0" />
+        <Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+        <EquipmentSet id="finnic_lord" />
+        <EquipmentSet id="finnic_lord"
+                        civilian="true" />
+    </Equipments>
+    </NPCCharacter>
+
+    <NPCCharacter id="lord_aestia_1d"
+                name="{=lord_aestia_1d.name}Lee*"
+                voice="softspoken"
+                age="25"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.finnic"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+    <BodyProperties version="4" age="22" weight="0.3647" build="0.314"  key="0005480280E42006A89966765553B779B796A6823514AAA64B666284985A495D00655603069A2795000000000000000000000000000000000000000060BC4043"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="150" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="150" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+    </skills>
+    <Traits>
+        <Trait id="Mercy" value="0" />
+        <Trait id="Valor" value="0" />
+        <Trait id="Honor" value="0" />
+        <Trait id="Generosity" value="0" />
+        <Trait id="Calculating" value="1" />
+        <Trait id="Egalitarian" value="0" />
+        <Trait id="Oligarchic" value="2" />
+        <Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="finnic_lady" />
+      <EquipmentSet id="finnic_lady"
+                    civilian="true" />
+    </Equipments>
+    </NPCCharacter>
+
+    <NPCCharacter id="lord_aestia_2a"
+                name="{=lord_aestia_2a.name}Kahru*"
+                voice="softspoken"
+                age="37"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.finnic"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+    <!-- Face key needs redoing, repurposed from female-->
+    <BodyProperties version="4" age="22" weight="0.3565" build="0.3553"  key="0010480B804426038A9489779B7656371433C79CB88995389D69B48B5999A7C90075560307D987AB000000000000000000000000000000000000000048FC5042"  />
+        </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="225" />
+<skill id="Roguery" value="250" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="275" />
+<skill id="Throwing" value="150" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="200" />
+<skill id="OneHanded" value="200" />
+    </skills>
+    <Traits>
+        <Trait id="Mercy" value="0" />
+        <Trait id="Valor" value="2" />
+        <Trait id="Honor" value="2" />
+        <Trait id="Generosity" value="2" />
+        <Trait id="Calculating" value="0" />
+        <Trait id="Egalitarian" value="0" />
+        <Trait id="Oligarchic" value="0" />
+        <Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+        <EquipmentSet id="finnic_lord" />
+        <EquipmentSet id="finnic_lord"
+                        civilian="true" />
+    </Equipments>
+    </NPCCharacter>
+
+    <NPCCharacter id="lord_aestia_2b"
+                name="{=lord_aestia_2b.name}Imme*"
+                voice="softspoken"
+                age="39"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.finnic"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+    <BodyProperties version="4" age="22" weight="0.1713" build="0.2253"  key="000558034000200179976BA74A447927C99D9B487E75B97B986437635AD14B5700433603045CB8650000000000000000000000000000000000000000408C2083"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="0" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="150" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+    </skills>
+    <Traits>
+        <Trait id="Mercy" value="2" />
+        <Trait id="Valor" value="1" />
+        <Trait id="Honor" value="0" />
+        <Trait id="Generosity" value="1" />
+        <Trait id="Calculating" value="0" />
+        <Trait id="Egalitarian" value="0" />
+        <Trait id="Oligarchic" value="0" />
+        <Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="finnic_lady" />
+      <EquipmentSet id="finnic_lady"
+                    civilian="true" />
+    </Equipments>
+    </NPCCharacter>
+
+    <NPCCharacter id="lord_aestia_3a"
+                name="{=lord_aestia_3a.name}Aopelg*"
+                voice="softspoken"
+                age="35"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.finnic"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+    <!-- Face key needs redoing, repurposed from female-->
+    <BodyProperties version="4" age="22" weight="0.6893" build="0.6718"  key="00029C0080E404C184D38BB9789644797DA979EC28479A3CB79FBB5B4469663B008AA6030882782C000000000000000000000000000000000000000057049082"  />
+        </face>
+    <skills>
+  <skill id="Engineering" value="125" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="300" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="200" />
+<skill id="Roguery" value="275" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="175" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="200" />
+    </skills>
+    <Traits>
+        <Trait id="Mercy" value="-1" />
+        <Trait id="Valor" value="0" />
+        <Trait id="Honor" value="-1" />
+        <Trait id="Generosity" value="0" />
+        <Trait id="Calculating" value="2" />
+        <Trait id="Egalitarian" value="0" />
+        <Trait id="Oligarchic" value="0" />
+        <Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+        <EquipmentSet id="finnic_lord" />
+        <EquipmentSet id="finnic_lord"
+                        civilian="true" />
+    </Equipments>
+    </NPCCharacter>
+
+    <NPCCharacter id="lord_aestia_3b"
+                name="{=lord_aestia_3b.name}Kirn*"
+                voice="softspoken"
+                age="33"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.finnic"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+    <!-- Face key needs redoing, repurposed from female-->
+    <BodyProperties version="4" age="22" weight="0.4722" build="0.4066"  key="0002BC0140E4000B86B38BA9789645797DA879E928479A3CB79FBB5964696639009676030984782C000000000000000000000000000000000000000057349082"  />
+        </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="275" />
+<skill id="Steward" value="275" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="225" />
+<skill id="Roguery" value="225" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="225" />
+<skill id="OneHanded" value="200" />
+    </skills>
+    <Traits>
+        <Trait id="Mercy" value="0" />
+        <Trait id="Valor" value="-1" />
+        <Trait id="Honor" value="0" />
+        <Trait id="Generosity" value="0" />
+        <Trait id="Calculating" value="0" />
+        <Trait id="Egalitarian" value="0" />
+        <Trait id="Oligarchic" value="2" />
+        <Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+        <EquipmentSet id="finnic_lord" />
+        <EquipmentSet id="finnic_lord"
+                        civilian="true" />
+    </Equipments>
+    </NPCCharacter>
+
+    <NPCCharacter id="lord_aestia_4a"
+                name="{=lord_aestia_4a.name}Manivald*"
+                voice="softspoken"
+                age="56"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.finnic"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+    <!-- Face key needs redoing, repurposed from female-->
+    <BodyProperties version="4" age="22" weight="0.4722" build="0.0836"  key="0005500980FC23433A6D6796A6636B3AC6396886B64C832A7B2BAA29536562590061760306377457000000000000000000000000000000000000000068CC7082"  />
+        </face>
+    <skills>
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="225" />
+<skill id="Charm" value="200" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="300" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="225" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="275" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="250" />
+    </skills>
+    <Traits>
+        <Trait id="Mercy" value="0" />
+        <Trait id="Valor" value="1" />
+        <Trait id="Honor" value="1" />
+        <Trait id="Generosity" value="0" />
+        <Trait id="Calculating" value="0" />
+        <Trait id="Egalitarian" value="0" />
+        <Trait id="Oligarchic" value="0" />
+        <Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+        <EquipmentSet id="finnic_lord" />
+        <EquipmentSet id="finnic_lord"
+                        civilian="true" />
+    </Equipments>
+    </NPCCharacter>
+
+    <NPCCharacter id="lord_aestia_4b"
+                name="{=lord_aestia_4b.name}Eha*"
+                voice="softspoken"
+                age="53"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.finnic"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+    <BodyProperties version="4" age="22" weight="0.2793" build="0.1058"  key="0018240340002004E9C8C6858928A486B6F6292A8C97863638B1B58D7458894C00624603067226D9000000000000000000000000000000000000000050C42083"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="0" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="50" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+    </skills>
+    <Traits>
+        <Trait id="Mercy" value="0" />
+        <Trait id="Valor" value="0" />
+        <Trait id="Honor" value="0" />
+        <Trait id="Generosity" value="1" />
+        <Trait id="Calculating" value="0" />
+        <Trait id="Egalitarian" value="0" />
+        <Trait id="Oligarchic" value="2" />
+        <Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="finnic_lady" />
+      <EquipmentSet id="finnic_lady"
+                    civilian="true" />
+    </Equipments>
+    </NPCCharacter>
+
+    <NPCCharacter id="lord_aestia_4c"
+                name="{=lord_aestia_4c.name}Loit*"
+                voice="softspoken"
+                age="23"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.finnic"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+    <!-- Face key needs redoing, repurposed from female-->
+    <BodyProperties version="4" age="22" weight="0.4645" build="0.2022"  key="0005040980FC20013A6D6796A6676B3AC6396886964C842A7B58AA29536562590093760309477457000000000000000000000000000000000000000069347082"  />
+        </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="225" />
+    </skills>
+    <Traits>
+        <Trait id="Mercy" value="0" />
+        <Trait id="Valor" value="0" />
+        <Trait id="Honor" value="2" />
+        <Trait id="Generosity" value="1" />
+        <Trait id="Calculating" value="0" />
+        <Trait id="Egalitarian" value="0" />
+        <Trait id="Oligarchic" value="0" />
+        <Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+        <EquipmentSet id="finnic_lord" />
+        <EquipmentSet id="finnic_lord"
+                        civilian="true" />
+    </Equipments>
+    </NPCCharacter>
+
+    <NPCCharacter id="lord_aestia_4d"
+                name="{=lord_aestia_4d.name}Sõmer*"
+                voice="softspoken"
+                age="21"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.finnic"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+    <BodyProperties version="4" age="22" weight="0.2485" build="0.2022"  key="00056006C0FC20023A6D6796A6676B3AC6396886964C842A7B58AA29536562590063460306477457000000000000000000000000000000000000000068C42083"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+    </skills>
+    <Traits>
+        <Trait id="Mercy" value="1" />
+        <Trait id="Valor" value="1" />
+        <Trait id="Honor" value="1" />
+        <Trait id="Generosity" value="0" />
+        <Trait id="Calculating" value="0" />
+        <Trait id="Egalitarian" value="0" />
+        <Trait id="Oligarchic" value="0" />
+        <Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="finnic_lady" />
+      <EquipmentSet id="finnic_lady"
+                    civilian="true" />
+    </Equipments>
+    </NPCCharacter>
+
+    <NPCCharacter id="lord_aestia_5a"
+                name="{=lord_aestia_5a.name}Sälg*"
+                voice="softspoken"
+                age="31"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.finnic"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+    <!-- Face key needs redoing, repurposed from female-->
+    <BodyProperties version="4" age="22" weight="0.1465" build="0.5711"  key="0005380B80A0214E9955694B686BB79E85C823756C584674824A956A5B95993700A926030A89895600000000000000000000000000000000000000003B546082"  />
+        </face>
+    <skills>
+ <skill id="Engineering" value="225" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="0" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="275" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="175" />
+    </skills>
+    <Traits>
+        <Trait id="Mercy" value="-1" />
+        <Trait id="Valor" value="0" />
+        <Trait id="Honor" value="0" />
+        <Trait id="Generosity" value="-2" />
+        <Trait id="Calculating" value="0" />
+        <Trait id="Egalitarian" value="1" />
+        <Trait id="Oligarchic" value="0" />
+        <Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+        <EquipmentSet id="finnic_lord" />
+        <EquipmentSet id="finnic_lord"
+                        civilian="true" />
+    </Equipments>
+    </NPCCharacter>
+
+    <NPCCharacter id="lord_aestia_5b"
+                name="{=lord_aestia_5b.name}Töll*"
+                voice="softspoken"
+                age="28"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.finnic"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+    <!-- Face key needs redoing, repurposed from female-->
+    <BodyProperties version="4" age="22" weight="0.3025" build="0.4182"  key="0005C80B80A003489955694B686B979E8598237569584674824A956A59959937008656030869875600000000000000000000000000000000000000003B044082"  />
+        </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="150" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="175" />
+    </skills>
+    <Traits>
+        <Trait id="Mercy" value="0" />
+        <Trait id="Valor" value="0" />
+        <Trait id="Honor" value="1" />
+        <Trait id="Generosity" value="0" />
+        <Trait id="Calculating" value="-1" />
+        <Trait id="Egalitarian" value="1" />
+        <Trait id="Oligarchic" value="0" />
+        <Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+        <EquipmentSet id="finnic_lord" />
+        <EquipmentSet id="finnic_lord"
+                        civilian="true" />
+    </Equipments>
+    </NPCCharacter>
+
+
+
+
+</NPCCharacters>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+  <Hero id="lord_rum_1a" spouse="Hero.lord_rum_1b" faction="Faction.clan_rum_1" text="{=lord_rum_1a.text}Kilij Arslan was the Seljuq Sultan of Rum from 1092 until his death in 1107. He also re-established the Sultanate of Rum after the death of Malik Shah I of the Seljuk Empire, and defeated the Crusaders in three battles during the Crusade of 1101. Kilij Arslan was the first Muslim and Turkish commander to fight against the Crusaders, commanding his horse archers whilst still a teenager." />
+  <Hero id="lord_rum_1b" spouse="Hero.lord_rum_1a" faction="Faction.clan_rum_1" />
+  <Hero id="lord_rum_1c" father="Hero.lord_rum_1a" mother="Hero.lord_rum_1b" faction="Faction.clan_rum_1" />
+  <Hero id="lord_rum_1d" faction="Faction.clan_rum_1" />
+  <Hero id="lord_rum_2a" spouse="Hero.lord_rum_2b" faction="Faction.clan_rum_2" />
+  <Hero id="lord_rum_2b" spouse="Hero.lord_rum_2a" faction="Faction.clan_rum_2" />
+  
+  <Hero id="lord_rum_3a" spouse="Hero.lord_rum_3b" faction="Faction.clan_rum_3" />
+  <Hero id="lord_rum_3b" spouse="Hero.lord_rum_3a" faction="Faction.clan_rum_3" />
+  <Hero id="lord_rum_3c" father="Hero.lord_rum_3a" mother="Hero.lord_rum_3b" faction="Faction.clan_rum_3" />
+  <Hero id="lord_rum_3d" father="Hero.lord_rum_3a" mother="Hero.lord_rum_3b" faction="Faction.clan_rum_3" />
+  
+  <Hero id="lord_rum_4a" spouse="Hero.lord_rum_4b" faction="Faction.clan_rum_4" />
+  <Hero id="lord_rum_4b" spouse="Hero.lord_rum_4a" faction="Faction.clan_rum_4" />
+  <Hero id="lord_rum_4c" father="Hero.lord_rum_4a" mother="Hero.lord_rum_4b" faction="Faction.clan_rum_4" />
+  <Hero id="lord_rum_4d" father="Hero.lord_rum_4a" mother="Hero.lord_rum_4b" faction="Faction.clan_rum_4" />
+  
+  <Hero id="lord_rum_5a" spouse="Hero.lord_rum_5b" faction="Faction.clan_rum_5" />
+  <Hero id="lord_rum_5b" spouse="Hero.lord_rum_5a" faction="Faction.clan_rum_5" />
+  <Hero id="lord_rum_5c" father="Hero.lord_rum_5a" mother="Hero.lord_rum_5b" faction="Faction.clan_rum_5" />
+   
+   </Heroes>

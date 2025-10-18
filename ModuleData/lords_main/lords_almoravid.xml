@@ -1,0 +1,1320 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<NPCCharacters> 
+ 
+  <NPCCharacter id="lord_almoravid_1a"
+                name="{=Yusuf ibn Tashfin}Yusuf ibn Tashfin"
+                age="39"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+ <BodyProperties version="4" age="22.88" weight="0.4451" build="0.3924"  key="00297C0F002C3A08C73D78268847B277896A6A738977C62DB46264A26F756BDC0086760308897D570000000000000000000000000000000000000000390C40C2"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="200" />
+<skill id="Medicine" value="225" />
+<skill id="Leadership" value="300" />
+<skill id="Steward" value="250" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="225" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="75" />
+<skill id="OneHanded" value="200" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_king" />
+      <EquipmentSet id="aserai_king"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_1b"
+                name="{=Zaynab an-Nafzawiyyah}Zaynab an-Nafzawiyyah"
+                age="25"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.5" build="0.5"  key="0029C80FC000100DBA756445533377873CD1833B3101B44A21C3C5347CA32C260077760307BC35E8000000000000000000000000000000000000000042F41003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_queen" />
+      <EquipmentSet id="aserai_queen"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_1c"
+                name="{=Ali ibn Yusuf}Ali ibn Yusuf"
+                age="18"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.8419" build="0.5"  key="0026840D80B42284D4A5C4E32574683B59424A663BA9997738A83B377554AA5900D7D6030D16A23500000000000000000000000000000000000000006BBC5042"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="175" />
+	</skills>
+    <Traits>
+ <Trait id="Mercy" value="2" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_1d"
+                name="{=Kahina}Kahina"
+                age="18"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.3373" build="0.5"  key="0026840D80B4100DD4A5C4E32574683B59424A663BA9997738A83B377554AA59007756030716A23500000000000000000000000000000000000000006AF41003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="75" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_2a"
+                name="{=Yusuf}Yusuf"
+                age="35"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.6667" build="0.418"  key="001B6006D6440440EBC32F8ADA466478B96357973A2777CB668D595E1889A8590096A6030984A84900000000000000000000000000000000000000004F2C3082"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="200" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="275" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="250" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="300" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_2b"
+                name="{=Sakina}Sakina"
+                age="30"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.6725" build="0.3523"  key="002BB80340B4000AAC785B5D9A87797627686793BAC5842654D436A32B69797800C5A6030C75A7D60000000000000000000000000000000000000000419C0083"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="250" />
+<skill id="Trade" value="200" />
+<skill id="Charm" value="275" />
+<skill id="Roguery" value="300" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="125" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+   <NPCCharacter id="lord_almoravid_3a"
+                name="{=Abd al-Malik Ibn Samajūn}Abd al-Malik Ibn Samajūn"
+                age="35"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.3727" build="0.5448"  key="00297C0D802C01C2BC487CC87497BC98C25B2427A63B5767B476C9564705B39800686603068A699500000000000000000000000000000000000000004CCC6002"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="175" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="0" />
+<skill id="Charm" value="225" />
+<skill id="Roguery" value="275" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="175" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_3b"
+                name="{=Mughīra ibn Khālid}Mughīra ibn Khālid"
+                age="25"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+ <BodyProperties version="4" age="22.88" weight="0.3727" build="0.5448"  key="00297C0D802C200BBC487CC87497BC98C25B2427A63B5767B476C9564705B39800686603068A699500000000000000000000000000000000000000004CCC1003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="25" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="0" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="150" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_4a"
+                name="{=Wanudin ibn Yansilt}Wanudin ibn Yansilt"
+                age="45"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.6354" build="0.5448"  key="00298C0AC058394F866A767634989487464668A76635CD879BA947B8848537310088A603086763B80000000000000000000000000000000000000000290C80C2"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="200" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="300" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="125" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="275" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="175" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_4b"
+                name="{=Safiyya}Safiyya"
+                age="40"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+ <BodyProperties version="4" age="22.88" weight="0.6354" build="0.5448"  key="00298C0AC058200B866A767634989487464668A76635CD879BA947B8848537310088A603086763B80000000000000000000000000000000000000000290C1003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="150" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_5a"
+                name="{=Namir ibn Dawud}Namir ibn Dawud"
+                age="41"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+ <BodyProperties version="4" age="22.88" weight="0.6354" build="0.3509"  key="001B2C0D00E4394F8A37ECB657558C876835867C6AD893498B855A976D85B7750075A60307D5666B000000000000000000000000000000000000000040EC80C2"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="200" />
+<skill id="Leadership" value="250" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="225" />
+<skill id="Tactics" value="300" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="250" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="175" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_5b"
+                name="{=Tagwerramt}Tagwerramt"
+                age="33"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.6354" build="0.3509"  key="001B2C0D00E420018A37ECB657558C876835867C6AD893498B855A976D85B7750075A60307D5666B000000000000000000000000000000000000000040EC2083"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="50" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_6a"
+                name="{=Mazdali}Mazdali"
+                age="27"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.78" build="0.4065"  key="0023640D80A037DA7B7788BEC5597656357485C835D8A34CA4C773D79828A7A60086C60308A9D53400000000000000000000000000000000000000002B0C90C2"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="275" />
+<skill id="Steward" value="175" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="225" />
+<skill id="Trade" value="100" />
+<skill id="Tactics" value="275" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="275" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="175" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_6b"
+                name="{=Tafrara}Tafrara"
+                age="22"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+ <BodyProperties version="4" age="22.88" weight="0.78" build="0.4065"  key="0023640D80A020017B7788BEC5597656357485C835D8A34CA4C773D79828A7A60086C60308A9D53400000000000000000000000000000000000000002B0C2083"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="0" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="150" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="50" />
+<skill id="Tactics" value="25" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+ <Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_7a"
+                name="{=Abu Magalifa}Abu Magalifa"
+                age="29"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+ <BodyProperties version="4" age="22.88" weight="0.3536" build="0.3107"  key="002EB00D000017145872866478C2AB88D977A78785678AA8B643587964D8A9A900C556030C8565C700000000000000000000000000000000000000001B840002"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="300" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="150" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="275" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="275" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_7b"
+                name="{=Thiyya}Thiyya"
+                age="22"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.3536" build="0.3107"  key="002EB00D000020045872866478C2AB88D977A78785678AA8B643587964D8A9A900C556030C8565C700000000000000000000000000000000000000001B842083"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+ <NPCCharacter id="lord_almoravid_8a"
+                name="{=Amastan}Amastan"
+                age="32"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.4352" build="0.5"  key="003FFC0FC00010197CE3A452257586D27577866254C69643C4B647398C95A0370097760309A7497300000000000000000000000000000000000000003B3C7002"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="25" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="50" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="200" />
+<skill id="OneHanded" value="225" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_8b"
+                name="{=Tafrara}Tafrara"
+                age="30"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.4352" build="0.5"  key="0039FC0FC00010157CE3A452257586D27577866254C69643C4B647398C95A0370097760309A7497300000000000000000000000000000000000000003B3C4003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="25" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+  
+  <NPCCharacter id="lord_almoravid_9a"
+                name="{=Amadou ben Boubakar}Amadou ben Boubakar"
+                age="50"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.4352" build="0.5"  key="0039FC0FC00000157C8896696C67A6927577866254C69643C4B647398C95A0370097760309A7497300000000000000000000000000000000000000003B3C7002"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="0" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="150" />
+<skill id="Bow" value="300" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="150" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_9b"
+                name="{=Zegiga}Zegiga"
+                age="40"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.4352" build="0.5"  key="0039FC0FC000000D7CC679334997761B7577866254C69643C4B647398C95A0370097760309A7497300000000000000000000000000000000000000003B3C4003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="50" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter> 
+
+  <NPCCharacter id="lord_almoravid_9c"
+                name="{=Badis}Badis"
+                age="45"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.4352" build="0.5"  key="002EFC0FC00000137CC679334997761B7577866254C69643C4B647398C95A0370097760309A7497300000000000000000000000000000000000000003B3C7002"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="250" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="275" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="200" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_9d"
+                name="{=Thiyya}Thiyya"
+                age="25"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.4352" build="0.5"  key="002EFC0FC00000107CC679334997761B7577866254C69643C4B647398C95A0370097760309A7497300000000000000000000000000000000000000003B3C4003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>   
+  
+  <NPCCharacter id="lord_almoravid_10a"
+                name="{=Gwafa}Gwafa"
+                age="29"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.6273" build="0.5"  key="002EFC0FC00010027C74977878C676737577866254C69643C4B647398C95A0370047960304A7497300000000000000000000000000000000000000003A847002"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="175" />
+<skill id="Leadership" value="275" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="250" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_10b"
+                name="{=Tafrara}Tafrara"
+                age="25"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.6273" build="0.5"  key="0034FC0FC00000127C74977878C676737577866254C69643C4B647398C95A0370047960304A7497300000000000000000000000000000000000000003A844003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="0" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+  
+  <NPCCharacter id="lord_almoravid_11a"
+                name="{=Munatas}Munatas"
+                age="33"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.6273" build="0.5"  key="0036FC0FC00010187C68C7497775D4397776866254C696436894AB59A748329800D796030D29298200000000000000000000000000000000000000003BB470C2"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="225" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="125" />
+<skill id="Trade" value="200" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="150" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="200" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_almoravid_11b"
+                name="{=Sekkura}Sekkura"
+                age="27"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.6273" build="0.5"  key="003CFC0FC00000127C68C7497775D4397776866254C696436894AB59A748329800D796030D29298200000000000000000000000000000000000000003BB44003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="75" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter> 
+
+
+  
+</NPCCharacters>

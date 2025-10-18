@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Factions>
+
+  <Faction id="clan_georgian_1"
+           name="{=Bagrationi}Bagrationi"
+		   initial_home_settlement="Settlement.town_kutaisi"		   
+           tier="3"
+           owner="Hero.lord_georgian_1a"
+           culture="Culture.georgian"
+           super_faction="Kingdom.georgia"
+		   is_noble="true"
+           banner_key="11.149.19.1836.1836.779.782.1.0.-30.302.128.116.100.111.863.544.0.0.-143.125.128.116.437.483.919.763.0.0.17.505.128.116.341.1288.612.763.0.0.0.505.128.116.341.1288.105.759.0.0.0.505.128.116.341.1288.326.761.0.0.0.510.83.116.335.385.612.763.0.0.0.510.83.116.1285.385.612.763.0.0.-90.510.83.116.335.385.326.763.0.0.0.510.83.116.335.385.67.763.0.0.0" />	
+		   
+  <Faction id="clan_georgian_2"
+           name="{=Kakhaberidze}Kakhaberidze"
+		   initial_home_settlement="Settlement.castle_kurnoyat"		   
+           tier="3"
+           owner="Hero.lord_georgian_2a"
+           culture="Culture.georgian"
+           super_faction="Kingdom.georgia"
+		   is_noble="true"
+           banner_key="11.40.19.1836.1836.779.782.1.0.-30.510.142.116.1668.366.764.760.0.0.-180.510.142.116.1394.366.764.764.0.0.270.419.142.116.138.152.604.569.0.0.270.419.142.116.138.152.922.569.0.0.270.419.142.116.138.152.598.955.0.0.270.419.142.116.138.152.926.953.0.0.270" />	
+		   
+  <Faction id="clan_georgian_3"
+           name="{=Baghuashi}Baghuashi"
+		   initial_home_settlement="Settlement.town_kutaisi"		   
+           tier="3"
+           owner="Hero.lord_georgian_3a"
+           culture="Culture.georgian"
+           super_faction="Kingdom.georgia"
+		   is_noble="true"
+           banner_key="11.40.19.1836.1836.779.782.1.0.-30.304.145.116.690.324.755.571.0.0.0.511.145.116.104.130.753.1049.0.0.0.511.145.116.104.130.753.1079.0.0.0.511.145.116.104.130.753.1020.0.0.0.510.145.116.604.142.755.810.0.0.-90.304.145.116.559.262.930.755.0.0.-90.511.145.116.85.106.541.754.0.0.-90.511.145.116.85.106.517.754.0.0.-90.511.145.116.85.106.566.754.0.0.-90.510.145.116.490.115.736.756.0.0.-180.312.145.116.490.333.788.738.0.0.-48.309.145.116.417.443.744.748.0.1.-8" />	
+		   
+  <Faction id="clan_georgian_4"
+           name="{=Shaburidze}Shaburidze"
+		   initial_home_settlement="Settlement.town_kutaisi"		   
+           tier="3"
+           owner="Hero.lord_georgian_4a"
+           culture="Culture.georgian"
+           super_faction="Kingdom.georgia"
+		   is_noble="true"
+           banner_key="22.142.40.1836.1836.764.764.0.0.0.503.142.116.-2.-2.699.1210.0.1.355" />	
+		   
+  <Faction id="clan_georgian_5"
+           name="{=Orbeli}Orbeli"
+		   initial_home_settlement="Settlement.castle_nicopisia"		   
+           tier="3"
+           owner="Hero.lord_georgian_5a"
+           culture="Culture.georgian"
+           super_faction="Kingdom.georgia"
+		   is_noble="true"
+           banner_key="11.40.19.1836.1836.779.782.1.0.-30.510.116.116.537.366.765.760.0.0.-180.510.116.116.751.352.764.760.0.0.270.503.116.116.90.90.1003.761.0.0.-91.503.116.116.90.90.525.757.0.0.-91.503.116.116.90.90.764.440.0.0.-91.503.116.116.90.90.764.1082.0.0.-91.503.116.116.90.90.632.925.0.0.-91.503.116.116.90.90.888.925.0.0.-91.503.116.116.90.90.642.621.0.0.-91.503.116.116.90.90.892.613.0.0.-91" />	
+		   
+</Factions>

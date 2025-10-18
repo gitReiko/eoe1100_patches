@@ -4,7 +4,7 @@
   
     <!--cuman lords-->
 
-    <NPCCharacter id="lord_6_1"
+    <NPCCharacter id="lord_cuman_1a"
         name="{=Boniak}Boniak"
         voice="softspoken"
         age="38"
@@ -17,22 +17,24 @@
     <BodyProperties version="4" age="22.06" weight="0.5" build="0.5"  key="0015F80E40003005B8283B777C8A5496D3698B3ABDFE344CD22D3DD538898868007776030796723B00000000000000000000000000000000000000003EF41002"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="150" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="225" />
-        <skill id="Steward" value="200" />
-        <skill id="Trade" value="75" />
-        <skill id="Charm" value="175" />
-        <skill id="Roguery" value="250" />
-        <skill id="Scouting" value="250" />
-        <skill id="Tactics" value="200" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="275" />
-        <skill id="Throwing" value="225" />
-        <skill id="Bow" value="300" />
-        <skill id="Polearm" value="275" />
-        <skill id="TwoHanded" value="50" />
-        <skill id="OneHanded" value="200" />
+<skill id="Engineering" value="175" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="275" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="150" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="275" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="225" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-2" />
@@ -45,14 +47,14 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_king" />
-      <EquipmentSet id="cum_king"
+      <EquipmentSet id="khuzait_king" />
+      <EquipmentSet id="khuzait_king"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_2"
-        name="{=Konchakovna}Bilge*"
+    <NPCCharacter id="lord_cuman_1b"
+        name="{=Bilge}Bilge*"
         voice="softspoken"
         age="34"
         is_female="true"
@@ -64,21 +66,24 @@
     <BodyProperties version="4" age="22.06" weight="0.5" build="0.5"  key="0015F80E40003005B8283B777C8A5496D3698B3ABDFE344CD22D3DD538898868007776030796723B00000000000000000000000000000000000000003EF41003"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="50" />
-        <skill id="Medicine" value="125" />
-        <skill id="Leadership" value="125" />
-        <skill id="Steward" value="150" />
-        <skill id="Trade" value="125" />
-        <skill id="Charm" value="100" />
-        <skill id="Roguery" value="150" />
-        <skill id="Scouting" value="150" />
-        <skill id="Tactics" value="100" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="225" />
-        <skill id="Throwing" value="100" />
-        <skill id="Bow" value="175" />
-        <skill id="Polearm" value="125" />
-        <skill id="OneHanded" value="125" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="100" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="250" />
+<skill id="Polearm" value="150" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="150" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="1" />
@@ -91,14 +96,14 @@
         <Trait id="Authoritarian" value="2" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_queen" />
-      <EquipmentSet id="cum_queen"
+      <EquipmentSet id="khuzait_queen" />
+      <EquipmentSet id="khuzait_queen"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
   
-    <NPCCharacter id="lord_6_3"
-        name="{=lord_6_3.name}Kitan"
+    <NPCCharacter id="lord_cuman_1c"
+        name="{=lord_cuman_1c.name}Kitan"
         voice="softspoken"
         age="33"
         is_female="false"
@@ -110,21 +115,24 @@
     <BodyProperties version="4" age="22.06" weight="0.6882" build="0.7329"  key="001BE80FC02C2588A842B4665A88EA9438445B47D6A678866246778B949B4784008BA603082B6E8600000000000000000000000000000000000000003F046002"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="100" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="200" />
-        <skill id="Steward" value="125" />
-        <skill id="Trade" value="75" />
-        <skill id="Charm" value="150" />
-        <skill id="Roguery" value="100" />
-        <skill id="Scouting" value="200" />
-        <skill id="Tactics" value="150" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="225" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="200" />
-        <skill id="Polearm" value="225" />
-        <skill id="OneHanded" value="125" />
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="100" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="50" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="150" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="125" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="125" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="1" />
@@ -137,8 +145,8 @@
         <Trait id="Authoritarian" value="-2" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
@@ -156,21 +164,24 @@
     <BodyProperties version="4" age="22" weight="0.3873" build="0.4144"  key="0013F80C5400100EB8263B77798A547683C88B3ABDFE344CD22D3DD538898868008666030896723B00000000000000000000000000000000000000003F141002"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="150" />
-        <skill id="Steward" value="125" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="125" />
-        <skill id="Roguery" value="100" />
-        <skill id="Scouting" value="125" />
-        <skill id="Tactics" value="100" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="200" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="175" />
-        <skill id="Polearm" value="175" />
-        <skill id="OneHanded" value="100" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="75" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="100" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="175" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="25" />
+<skill id="OneHanded" value="100" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-1" />
@@ -183,8 +194,8 @@
         <Trait id="Authoritarian" value="-1" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
@@ -202,21 +213,24 @@
     <BodyProperties version="4" age="22" weight="0.3025" build="0.3565"  key="0015C40E40003642B58837777A8A5498C3698B3ABDFE6649B22D3D9598898868006556030696723B00000000000000000000000000000000000000003EBC1002"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="200" />
-        <skill id="Medicine" value="175" />
-        <skill id="Leadership" value="250" />
-        <skill id="Steward" value="200" />
-        <skill id="Trade" value="100" />
-        <skill id="Charm" value="150" />
-        <skill id="Roguery" value="175" />
-        <skill id="Scouting" value="275" />
-        <skill id="Tactics" value="225" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="275" />
-        <skill id="Throwing" value="200" />
-        <skill id="Bow" value="250" />
-        <skill id="Polearm" value="225" />
-        <skill id="OneHanded" value="150" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="150" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="300" />
+<skill id="Scouting" value="225" />
+<skill id="Tactics" value="300" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="225" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="200" />
+<skill id="Polearm" value="150" />
+<skill id="TwoHanded" value="75" />
+<skill id="OneHanded" value="225" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -229,8 +243,8 @@
         <Trait id="Authoritarian" value="-1" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
@@ -248,22 +262,24 @@
     <BodyProperties version="4" age="22" weight="0.3102" build="0.5957"  key="000DB80AC0002005B89838777C885499A3678B3ABAAB544CD22D33D588898848009956030956723B00000000000000000000000000000000000000003F341002"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="150" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="225" />
-        <skill id="Steward" value="200" />
-        <skill id="Trade" value="75" />
-        <skill id="Charm" value="175" />
-        <skill id="Roguery" value="250" />
-        <skill id="Scouting" value="250" />
-        <skill id="Tactics" value="200" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="275" />
-        <skill id="Throwing" value="225" />
-        <skill id="Bow" value="300" />
-        <skill id="Polearm" value="275" />
-        <skill id="TwoHanded" value="50" />
-        <skill id="OneHanded" value="200" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="250" />
+<skill id="Steward" value="75" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="225" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="275" />
+<skill id="Throwing" value="225" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="275" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-1" />
@@ -276,8 +292,8 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_king" />
-      <EquipmentSet id="cum_king"
+      <EquipmentSet id="khuzait_king" />
+      <EquipmentSet id="khuzait_king"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
@@ -295,22 +311,24 @@
     <BodyProperties version="4" age="22" weight="0.7577" build="0.287"  key="0015D00AC0000008B878377778888899B6648B7ABAAB544C922938A5B88988480074B6030746723800000000000000000000000000000000000000003EEC1002"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="150" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="225" />
-        <skill id="Steward" value="200" />
-        <skill id="Trade" value="75" />
-        <skill id="Charm" value="175" />
-        <skill id="Roguery" value="250" />
-        <skill id="Scouting" value="250" />
-        <skill id="Tactics" value="200" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="275" />
-        <skill id="Throwing" value="225" />
-        <skill id="Bow" value="300" />
-        <skill id="Polearm" value="275" />
-        <skill id="TwoHanded" value="50" />
-        <skill id="OneHanded" value="200" />
+<skill id="Engineering" value="175" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="300" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="225" />
+<skill id="Roguery" value="200" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="225" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="75" />
+<skill id="OneHanded" value="100" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-2" />
@@ -323,13 +341,13 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_king" />
-      <EquipmentSet id="cum_king"
+      <EquipmentSet id="khuzait_king" />
+      <EquipmentSet id="khuzait_king"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_4"
+    <NPCCharacter id="lord_cuman_2a"
         name="{=lord_6_4.name}Altunopa"
         voice="softspoken"
         age="45"
@@ -342,21 +360,24 @@
     <BodyProperties version="4" age="22.06" weight="0.0802" build="0.5"  key="001EEC0E4000200994643688C5648579D369A614765C88A9E225D9A7388988680057160305735A1D000000000000000000000000000000000000000050AC0082"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="100" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="200" />
-        <skill id="Steward" value="150" />
-        <skill id="Trade" value="125" />
-        <skill id="Charm" value="150" />
-        <skill id="Roguery" value="125" />
-        <skill id="Scouting" value="175" />
-        <skill id="Tactics" value="200" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="250" />
-        <skill id="Throwing" value="125" />
-        <skill id="Bow" value="250" />
-        <skill id="Polearm" value="275" />
-        <skill id="OneHanded" value="200" />
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="275" />
+<skill id="Scouting" value="225" />
+<skill id="Tactics" value="300" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="175" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="250" />
+<skill id="Polearm" value="150" />
+<skill id="TwoHanded" value="25" />
+<skill id="OneHanded" value="100" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -369,13 +390,13 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_51"
+    <NPCCharacter id="lord_cuman_2b"
         name="{=Aisilu}Aisilu*"
         voice="softspoken"
         age="40"
@@ -388,21 +409,24 @@
     <BodyProperties version="4" age="22.06" weight="0.0802" build="0.5"  key="001EEC0E4000200194643688C5648579D369A614765C88A9E225D9A7388988680057160305735A1D000000000000000000000000000000000000000050AC0083"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="75" />
-        <skill id="Steward" value="175" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="75" />
-        <skill id="Roguery" value="150" />
-        <skill id="Scouting" value="100" />
-        <skill id="Tactics" value="75" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="200" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="175" />
-        <skill id="Polearm" value="125" />
-        <skill id="OneHanded" value="100" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="50" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="125" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="200" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="2" />
@@ -415,14 +439,14 @@
         <Trait id="Authoritarian" value="2" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lady" />
-      <EquipmentSet id="cum_lady"
+      <EquipmentSet id="khuzait_lady" />
+      <EquipmentSet id="khuzait_lady"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_5"
-        name="{=lord_6_5.name}Tugorkan"
+    <NPCCharacter id="lord_cuman_3a"
+        name="{=lord_cuman_3a.name}Tugorkan"
         voice="softspoken"
         age="50"
         is_female="false"
@@ -434,21 +458,24 @@
     <BodyProperties version="4" age="22" weight="0.3988" build="0.5989"  key="00182C020000258694643688C5648579D369A614765C88A97A6A5489388988680049660304A6797A0000000000000000000000000000000000000000428C0082"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="150" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="250" />
-        <skill id="Steward" value="225" />
-        <skill id="Trade" value="100" />
-        <skill id="Charm" value="200" />
-        <skill id="Roguery" value="100" />
-        <skill id="Scouting" value="125" />
-        <skill id="Tactics" value="200" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="275" />
-        <skill id="Throwing" value="150" />
-        <skill id="Bow" value="275" />
-        <skill id="Polearm" value="250" />
-        <skill id="OneHanded" value="200" />
+<skill id="Engineering" value="200" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="275" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="200" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="200" />
+<skill id="Scouting" value="225" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="175" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="275" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="100" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -461,14 +488,14 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_6"
-        name="{=lord_6_6.name}Chayana*"
+    <NPCCharacter id="lord_cuman_3b"
+        name="{=lord_cuman_3b.name}Chayana*"
         voice="softspoken"
         age="46"
         is_female="true"
@@ -480,21 +507,24 @@
     <BodyProperties version="4" age="22" weight="0.3988" build="0.5989"  key="0018AC060000200694643688C5648579D369A614765C88A97A6A5489388988680049660304A6797A0000000000000000000000000000000000000000428C0083"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="50" />
-        <skill id="Medicine" value="50" />
-        <skill id="Leadership" value="75" />
-        <skill id="Steward" value="125" />
-        <skill id="Trade" value="100" />
-        <skill id="Charm" value="50" />
-        <skill id="Roguery" value="175" />
-        <skill id="Scouting" value="150" />
-        <skill id="Tactics" value="100" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="200" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="150" />
-        <skill id="Polearm" value="125" />
-        <skill id="OneHanded" value="100" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="175" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="125" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="100" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-1" />
@@ -507,8 +537,8 @@
         <Trait id="Authoritarian" value="1" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lady" />
-      <EquipmentSet id="cum_lady"
+      <EquipmentSet id="khuzait_lady" />
+      <EquipmentSet id="khuzait_lady"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
@@ -526,21 +556,24 @@
     <BodyProperties version="4" age="22" weight="0.2677" build="0.4028"  key="00157001400031067464368895648578D369A614765988A97A6A548958898868005646030576797A000000000000000000000000000000000000000042B41082"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="150" />
-        <skill id="Steward" value="100" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="175" />
-        <skill id="Roguery" value="75" />
-        <skill id="Scouting" value="100" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="175" />
-        <skill id="Throwing" value="50" />
-        <skill id="Bow" value="175" />
-        <skill id="Polearm" value="200" />
-        <skill id="OneHanded" value="125" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="250" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="125" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="50" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="125" />
+<skill id="TwoHanded" value="25" />
+<skill id="OneHanded" value="150" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -553,8 +586,8 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
@@ -572,20 +605,24 @@
     <BodyProperties version="4" age="22" weight="0.2677" build="0.3063"  key="00156401400020067464368895648578D369A614765988A97A6A548958898868005546030576797A000000000000000000000000000000000000000042A40083"  />
     </face>
 	<skills>
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="50" />
-        <skill id="Steward" value="150" />
-        <skill id="Trade" value="25" />
-        <skill id="Charm" value="50" />
-        <skill id="Roguery" value="200" />
-        <skill id="Scouting" value="150" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="250" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="200" />
-        <skill id="Polearm" value="75" />
-        <skill id="OneHanded" value="50" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="50" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="25" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-1" />
@@ -598,8 +635,8 @@
         <Trait id="Authoritarian" value="2" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lady" />
-      <EquipmentSet id="cum_lady"
+      <EquipmentSet id="khuzait_lady" />
+      <EquipmentSet id="khuzait_lady"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
@@ -617,21 +654,24 @@
     <BodyProperties version="4" age="22" weight="0.5378" build="0.3756"  key="0020D00980CC03DA7528BA48C9947B767461D69EABA988A94CB984867243636900968603096A9E580000000000000000000000000000000000000000693C9142"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="150" />
-        <skill id="Medicine" value="125" />
-        <skill id="Leadership" value="150" />
-        <skill id="Steward" value="225" />
-        <skill id="Trade" value="100" />
-        <skill id="Charm" value="125" />
-        <skill id="Roguery" value="150" />
-        <skill id="Scouting" value="150" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="225" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="225" />
-        <skill id="Polearm" value="225" />
-        <skill id="OneHanded" value="175" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="175" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="200" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="2" />
@@ -644,8 +684,8 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
@@ -663,21 +703,24 @@
     <BodyProperties version="4" age="22" weight="0.4491" build="0.341"  key="001B3806C0E42788C7A993B7496A82DA17A98BC517694AC69DE4C77A754A967A005576030561964300000000000000000000000000000000000000003AB44102"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="100" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="150" />
-        <skill id="Steward" value="100" />
-        <skill id="Trade" value="100" />
-        <skill id="Charm" value="125" />
-        <skill id="Roguery" value="100" />
-        <skill id="Scouting" value="175" />
-        <skill id="Tactics" value="100" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="250" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="250" />
-        <skill id="Polearm" value="175" />
-        <skill id="OneHanded" value="175" />
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="25" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="175" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="150" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="150" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -690,13 +733,13 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_7"
+    <NPCCharacter id="lord_cuman_4a"
         name="{=Sharukan}Sharukan"
         voice="softspoken"
         age="40"
@@ -709,21 +752,24 @@
     <BodyProperties version="4" age="22.06" weight="0.3988" build="0.5989"  key="0018EC0FC000369C946756A365B58A54D369A614765C88A97A6A5489388988680049660304A6797A0000000000000000000000000000000000000000428C0082"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="125" />
-        <skill id="Medicine" value="50" />
-        <skill id="Leadership" value="200" />
-        <skill id="Steward" value="150" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="150" />
-        <skill id="Roguery" value="75" />
-        <skill id="Scouting" value="100" />
-        <skill id="Tactics" value="150" />
-        <skill id="Athletics" value="100" />
-        <skill id="Riding" value="250" />
-        <skill id="Throwing" value="175" />
-        <skill id="Bow" value="250" />
-        <skill id="Polearm" value="225" />
-        <skill id="OneHanded" value="150" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="0" />
+<skill id="Charm" value="25" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="250" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-1" />
@@ -736,13 +782,13 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_8"
+    <NPCCharacter id="lord_cuman_4b"
         name="{=Jiajak}Jiajak*"
         voice="softspoken"
         age="35"
@@ -755,21 +801,24 @@
     <BodyProperties version="4" age="22.06" weight="0.3988" build="0.5989"  key="0018EC0FC000200C946756A365B58A54D369A614765C88A97A6A5489388988680049660304A6797A0000000000000000000000000000000000000000428C0083"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="175" />
-        <skill id="Leadership" value="75" />
-        <skill id="Steward" value="200" />
-        <skill id="Trade" value="75" />
-        <skill id="Charm" value="75" />
-        <skill id="Roguery" value="75" />
-        <skill id="Scouting" value="50" />
-        <skill id="Tactics" value="75" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="200" />
-        <skill id="Throwing" value="100" />
-        <skill id="Bow" value="200" />
-        <skill id="Polearm" value="150" />
-        <skill id="OneHanded" value="75" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="250" />
+<skill id="Polearm" value="100" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="100" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-2" />
@@ -782,14 +831,14 @@
         <Trait id="Authoritarian" value="2" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lady" />
-      <EquipmentSet id="cum_lady"
+      <EquipmentSet id="khuzait_lady" />
+      <EquipmentSet id="khuzait_lady"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_81"
-        name="{=lord_6_81.name}Atrak"
+    <NPCCharacter id="lord_cuman_4c"
+        name="{=lord_cuman_4c.name}Atrak"
         voice="softspoken"
         age="20"
         is_female="false"
@@ -801,21 +850,24 @@
     <BodyProperties version="4" age="22.06" weight="0.3988" build="0.5989"  key="0018EC0FC000169194C39939787B3679D369A614765C88A97A6A5489388988680049660304A6797A0000000000000000000000000000000000000000428C0082"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="50" />
-        <skill id="Leadership" value="125" />
-        <skill id="Steward" value="125" />
-        <skill id="Trade" value="75" />
-        <skill id="Charm" value="100" />
-        <skill id="Roguery" value="75" />
-        <skill id="Scouting" value="100" />
-        <skill id="Tactics" value="100" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="175" />
-        <skill id="Throwing" value="125" />
-        <skill id="Bow" value="175" />
-        <skill id="Polearm" value="175" />
-        <skill id="OneHanded" value="125" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="75" />
+<skill id="OneHanded" value="150" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-1" />
@@ -828,14 +880,14 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_cuman_4e"
-        name="{=lord_cuman_4e.name}Syrchan"
+    <NPCCharacter id="lord_cuman_4d"
+        name="{=lord_cuman_4d.name}Syrchan"
         voice="softspoken"
         age="18"
         is_female="false"
@@ -847,21 +899,24 @@
     <BodyProperties version="4" age="22" weight="0.314" build="0.5918"  key="0010EC0D800007959467568365958A56A365A614765C88A97A685A8988868868006956030676797A000000000000000000000000000000000000000042CC0082"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="100" />
-        <skill id="Steward" value="100" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="75" />
-        <skill id="Roguery" value="150" />
-        <skill id="Scouting" value="150" />
-        <skill id="Tactics" value="75" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="150" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="150" />
-        <skill id="Polearm" value="150" />
-        <skill id="OneHanded" value="75" />
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="75" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="50" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="150" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="150" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="100" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -874,13 +929,13 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_9"
+    <NPCCharacter id="lord_cuman_5a"
         name="{=Aepa}Aepa"
         voice="softspoken"
         age="36"
@@ -893,21 +948,24 @@
     <BodyProperties version="4" age="22.06" weight="0.3988" build="0.5989"  key="0018EC0FC000201594C39939787B3679D369A614765C88A97A6A5489388988680049660304A6797A0000000000000000000000000000000000000000428C0083"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="125" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="150" />
-        <skill id="Steward" value="175" />
-        <skill id="Trade" value="100" />
-        <skill id="Charm" value="100" />
-        <skill id="Roguery" value="100" />
-        <skill id="Scouting" value="125" />
-        <skill id="Tactics" value="225" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="200" />
-        <skill id="Throwing" value="125" />
-        <skill id="Bow" value="225" />
-        <skill id="Polearm" value="250" />
-        <skill id="OneHanded" value="175" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="250" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="100" />
+<skill id="TwoHanded" value="75" />
+<skill id="OneHanded" value="200" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="2" />
@@ -920,13 +978,13 @@
         <Trait id="Authoritarian" value="1" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_10"
+    <NPCCharacter id="lord_cuman_5b"
         name="{=Banat}Banat*"
         voice="softspoken"
         age="26"
@@ -939,21 +997,24 @@
     <BodyProperties version="4" age="22.06" weight="0.3988" build="0.5989"  key="0018EC0FC00020159458D949869681ABD369A614765C88A998AA856A3889886800496603045B718E0000000000000000000000000000000000000000428C0083"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="25" />
-        <skill id="Medicine" value="50" />
-        <skill id="Leadership" value="175" />
-        <skill id="Steward" value="150" />
-        <skill id="Trade" value="100" />
-        <skill id="Charm" value="225" />
-        <skill id="Roguery" value="150" />
-        <skill id="Scouting" value="100" />
-        <skill id="Tactics" value="75" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="175" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="150" />
-        <skill id="Polearm" value="150" />
-        <skill id="OneHanded" value="75" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="0" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="125" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="150" />
+<skill id="Throwing" value="175" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="250" />
+<skill id="Polearm" value="125" />
+<skill id="TwoHanded" value="25" />
+<skill id="OneHanded" value="125" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="1" />
@@ -966,8 +1027,8 @@
         <Trait id="Authoritarian" value="-2" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lady" />
-      <EquipmentSet id="cum_lady"
+      <EquipmentSet id="khuzait_lady" />
+      <EquipmentSet id="khuzait_lady"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
@@ -985,11 +1046,24 @@
     <BodyProperties version="4" age="22" weight="0.3218" build="0.4066"  key="001EC40FC000200694C39939787B3679D369A614765C88A97A6A5489388988680046560304A6797A000000000000000000000000000000000000000042840083"  />
     </face>
 	<skills>
-        <skill id="Steward" value="25" />
-        <skill id="Charm" value="25" />
-        <skill id="Roguery" value="15" />
-        <skill id="Scouting" value="15" />
-        <skill id="Athletics" value="20" />
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="25" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="1" />
@@ -1002,14 +1076,14 @@
         <Trait id="Authoritarian" value="2" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lady" />
-      <EquipmentSet id="cum_lady"
+      <EquipmentSet id="khuzait_lady" />
+      <EquipmentSet id="khuzait_lady"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_101"
-        name="{=lord_6_101.name}Itlar"
+    <NPCCharacter id="lord_cuman_6a"
+        name="{=lord_cuman_6a.name}Itlar"
         voice="softspoken"
         age="57"
         is_female="false"
@@ -1021,21 +1095,24 @@
     <BodyProperties version="4" age="22" weight="0.4877" build="0.4684"  key="0018AC08002C119387448769A96475CAB8DCA8977562578965D45B97A69BA8A40067760306CB646A00000000000000000000000000000000000000002EC49102"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="150" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="200" />
-        <skill id="Steward" value="125" />
-        <skill id="Trade" value="75" />
-        <skill id="Charm" value="150" />
-        <skill id="Roguery" value="50" />
-        <skill id="Scouting" value="75" />
-        <skill id="Tactics" value="150" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="250" />
-        <skill id="Throwing" value="150" />
-        <skill id="Bow" value="250" />
-        <skill id="Polearm" value="250" />
-        <skill id="OneHanded" value="200" />
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="50" />
+<skill id="Roguery" value="250" />
+<skill id="Scouting" value="250" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="300" />
+<skill id="Polearm" value="150" />
+<skill id="TwoHanded" value="25" />
+<skill id="OneHanded" value="200" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="1" />
@@ -1048,14 +1125,14 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_cuman_6b"
-        name="{=lord_cuman_6b.name}Asaduk"
+    <NPCCharacter id="lord_cuman_6c"
+        name="{=lord_cuman_6c.name}Asaduk"
         voice="softspoken"
         age="43"
         is_female="false"
@@ -1066,22 +1143,24 @@
     <face>
     <BodyProperties version="4" age="22" weight="0.3988" build="0.5989"  key="0013C804D00028D29458D949869681ABD369A614765C88A998AA856A3889886800496603045B718E0000000000000000000000000000000000000000428C0042"  />
     </face>
-	<skills>
-        <skill id="Engineering" value="100" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="150" />
-        <skill id="Steward" value="125" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="50" />
-        <skill id="Roguery" value="150" />
-        <skill id="Scouting" value="150" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="175" />
-        <skill id="Throwing" value="100" />
-        <skill id="Bow" value="200" />
-        <skill id="Polearm" value="225" />
-        <skill id="OneHanded" value="175" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="200" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="50" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="150" />
+<skill id="TwoHanded" value="25" />
+<skill id="OneHanded" value="125" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-1" />
@@ -1094,13 +1173,13 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_11"
+    <NPCCharacter id="lord_cuman_6d"
         name="{=Guzal}Guzal*"
         voice="softspoken"
         age="39"
@@ -1113,21 +1192,24 @@
     <BodyProperties version="4" age="22" weight="0.4259" build="0.3218"  key="0005A00280442007A58D67873A47179D6BB951C85F771783756B5BB7366128990075660307B9656E00000000000000000000000000000000000000002EDC1003"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="50" />
-        <skill id="Medicine" value="50" />
-        <skill id="Leadership" value="75" />
-        <skill id="Steward" value="125" />
-        <skill id="Trade" value="25" />
-        <skill id="Charm" value="25" />
-        <skill id="Roguery" value="100" />
-        <skill id="Scouting" value="150" />
-        <skill id="Tactics" value="50" />
-        <skill id="Athletics" value="100" />
-        <skill id="Riding" value="225" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="200" />
-        <skill id="Polearm" value="150" />
-        <skill id="OneHanded" value="75" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="25" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="100" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="150" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -1140,14 +1222,14 @@
         <Trait id="Authoritarian" value="1" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lady" />
-      <EquipmentSet id="cum_lady"
+      <EquipmentSet id="khuzait_lady" />
+      <EquipmentSet id="khuzait_lady"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_cuman_6d"
-        name="{=lord_cuman_6d.name}Sauk"
+    <NPCCharacter id="lord_cuman_6e"
+        name="{=lord_cuman_6e.name}Sauk"
         voice="softspoken"
         age="55"
         is_female="false"
@@ -1159,21 +1241,24 @@
     <BodyProperties version="4" age="22" weight="0.3175" build="0.5369"  key="0018A006C0CC290688B787C7772D583DBA65348A6A7B78A69789E6287C89B395007856030733896400000000000000000000000000000000000000004CE48042"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="125" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="150" />
-        <skill id="Steward" value="100" />
-        <skill id="Trade" value="75" />
-        <skill id="Charm" value="125" />
-        <skill id="Roguery" value="250" />
-        <skill id="Scouting" value="175" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="100" />
-        <skill id="Riding" value="250" />
-        <skill id="Throwing" value="150" />
-        <skill id="Bow" value="275" />
-        <skill id="Polearm" value="175" />
-        <skill id="OneHanded" value="125" />
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="25" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="275" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="125" />
+<skill id="TwoHanded" value="75" />
+<skill id="OneHanded" value="100" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-1" />
@@ -1186,14 +1271,14 @@
         <Trait id="Authoritarian" value="2" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_cuman_6e"
-        name="{=lord_cuman_6e.name}Kytan"
+    <NPCCharacter id="lord_cuman_6f"
+        name="{=lord_cuman_6f.name}Kytan"
         voice="softspoken"
         age="54"
         is_female="false"
@@ -1205,21 +1290,24 @@
     <BodyProperties version="4" age="22" weight="0.3302" build="0.4684"  key="0013A808C02C09146298676E3C3AA4797AB99A7647BE26B863A77A6D428A6597007756030732666600000000000000000000000000000000000000001CFC1082"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="100" />
-        <skill id="Medicine" value="50" />
-        <skill id="Leadership" value="175" />
-        <skill id="Steward" value="125" />
-        <skill id="Trade" value="100" />
-        <skill id="Charm" value="150" />
-        <skill id="Roguery" value="75" />
-        <skill id="Scouting" value="75" />
-        <skill id="Tactics" value="100" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="225" />
-        <skill id="Throwing" value="125" />
-        <skill id="Bow" value="225" />
-        <skill id="Polearm" value="225" />
-        <skill id="OneHanded" value="200" />
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="50" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="25" />
+<skill id="OneHanded" value="100" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -1232,14 +1320,14 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_12"
-        name="{=lord_6_12.name}Sugr"
+    <NPCCharacter id="lord_cuman_7a"
+        name="{=lord_cuman_7a.name}Sugr"
         voice="softspoken"
         age="34"
         is_female="false"
@@ -1251,21 +1339,24 @@
     <BodyProperties version="4" age="22.06" weight="0.3988" build="0.5989"  key="0018EC0FC0000854947B8795549836C8D369A614765C88A94C75769A3889886800496603048B9B980000000000000000000000000000000000000000428C00C2"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="125" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="200" />
-        <skill id="Steward" value="175" />
-        <skill id="Trade" value="100" />
-        <skill id="Charm" value="150" />
-        <skill id="Roguery" value="100" />
-        <skill id="Scouting" value="150" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="250" />
-        <skill id="Throwing" value="100" />
-        <skill id="Bow" value="200" />
-        <skill id="Polearm" value="275" />
-        <skill id="OneHanded" value="150" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="200" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="75" />
+<skill id="OneHanded" value="200" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-2" />
@@ -1278,13 +1369,13 @@
         <Trait id="Authoritarian" value="-2" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_13"
+    <NPCCharacter id="lord_cuman_7b"
         name="{=Jibek}Jibek*"
         voice="softspoken"
         age="37"
@@ -1297,21 +1388,24 @@
     <BodyProperties version="4" age="22.06" weight="0.6931" build="0.3041"  key="002BEC0FC000000194D36F94ABA23D50D369A614765C88A94C75769A3889886800B5A6030B8B9B98000000000000000000000000000000000000000027840083"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="125" />
-        <skill id="Steward" value="175" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="100" />
-        <skill id="Roguery" value="100" />
-        <skill id="Scouting" value="100" />
-        <skill id="Tactics" value="50" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="175" />
-        <skill id="Throwing" value="50" />
-        <skill id="Bow" value="175" />
-        <skill id="Polearm" value="150" />
-        <skill id="OneHanded" value="100" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="50" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="125" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="125" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-1" />
@@ -1324,14 +1418,14 @@
         <Trait id="Authoritarian" value="-2" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lady" />
-      <EquipmentSet id="cum_lady"
+      <EquipmentSet id="khuzait_lady" />
+      <EquipmentSet id="khuzait_lady"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_15"
-        name="{=lord_6_15.name}Sakz"
+    <NPCCharacter id="lord_cuman_8a"
+        name="{=lord_cuman_8a.name}Sakz"
         voice="softspoken"
         age="59"
         is_female="false"
@@ -1343,21 +1437,24 @@
     <BodyProperties version="4" age="22.06" weight="0.6931" build="0.3041"  key="002BEC0FC00038439487BF95C7857724D369A614765C88A94C75769A3889886800B5A6030B8B9B980000000000000000000000000000000000000000278400C2"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="150" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="250" />
-        <skill id="Steward" value="225" />
-        <skill id="Trade" value="125" />
-        <skill id="Charm" value="225" />
-        <skill id="Roguery" value="75" />
-        <skill id="Scouting" value="100" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="250" />
-        <skill id="Throwing" value="150" />
-        <skill id="Bow" value="250" />
-        <skill id="Polearm" value="225" />
-        <skill id="OneHanded" value="200" />
+<skill id="Engineering" value="200" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="300" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="150" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="250" />
+<skill id="Scouting" value="225" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="250" />
+<skill id="Polearm" value="150" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="200" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="2" />
@@ -1370,13 +1467,13 @@
         <Trait id="Authoritarian" value="2" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_15_1"
+    <NPCCharacter id="lord_cuman_8b"
         name="{=Makhabat}Makhabat*"
         voice="softspoken"
         age="38"
@@ -1389,21 +1486,24 @@
     <BodyProperties version="4" age="22.06" weight="0.4203" build="0.8117"  key="0018EC0FC00000039487BF95C7857724D369A614765C88A94C75769A38898868004C6603048B9B98000000000000000000000000000000000000000016940083"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="100" />
-        <skill id="Steward" value="150" />
-        <skill id="Trade" value="25" />
-        <skill id="Charm" value="50" />
-        <skill id="Roguery" value="75" />
-        <skill id="Scouting" value="150" />
-        <skill id="Tactics" value="50" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="175" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="200" />
-        <skill id="Polearm" value="150" />
-        <skill id="OneHanded" value="75" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="75" />
+<skill id="Trade" value="0" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="225" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="50" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-1" />
@@ -1416,14 +1516,14 @@
         <Trait id="Authoritarian" value="-2" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lady" />
-      <EquipmentSet id="cum_lady"
+      <EquipmentSet id="khuzait_lady" />
+      <EquipmentSet id="khuzait_lady"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_15_2"
-        name="{=lord_6_15_2.name}Urusoba"
+    <NPCCharacter id="lord_cuman_9a"
+        name="{=lord_cuman_9a.name}Urusoba"
         voice="softspoken"
         age="27"
         is_female="false"
@@ -1435,21 +1535,24 @@
     <BodyProperties version="4" age="22.06" weight="0.4203" build="0.8117"  key="0018EC0FC00038489487BF95C7857724D369A614765C88A94C75769A38898868004C6603048B9B980000000000000000000000000000000000000000169400C2"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="100" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="150" />
-        <skill id="Steward" value="150" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="125" />
-        <skill id="Roguery" value="100" />
-        <skill id="Scouting" value="200" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="200" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="200" />
-        <skill id="Polearm" value="200" />
-        <skill id="OneHanded" value="125" />
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="25" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="250" />
+<skill id="Polearm" value="150" />
+<skill id="TwoHanded" value="25" />
+<skill id="OneHanded" value="125" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -1462,13 +1565,13 @@
         <Trait id="Authoritarian" value="-1" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
 
-    <NPCCharacter id="lord_6_16"
+    <NPCCharacter id="lord_cuman_9b"
         name="{=Suyuna}Suyuna*"
         voice="softspoken"
         age="38"
@@ -1481,21 +1584,24 @@
     <BodyProperties version="4" age="22.06" weight="0.4203" build="0.8117"  key="0018EC0FC00000049487BF95C7857724D369A614765C88A94C75769A38898868004C6603048B9B98000000000000000000000000000000000000000016940083"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="50" />
-        <skill id="Medicine" value="50" />
-        <skill id="Leadership" value="125" />
-        <skill id="Steward" value="125" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="100" />
-        <skill id="Roguery" value="100" />
-        <skill id="Scouting" value="125" />
-        <skill id="Tactics" value="75" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="150" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="175" />
-        <skill id="Polearm" value="125" />
-        <skill id="OneHanded" value="50" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="25" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="125" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="50" />
+<skill id="Riding" value="150" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="250" />
+<skill id="Polearm" value="125" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="125" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="2" />
@@ -1508,8 +1614,8 @@
         <Trait id="Authoritarian" value="1" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lady" />
-      <EquipmentSet id="cum_lady"
+      <EquipmentSet id="khuzait_lady" />
+      <EquipmentSet id="khuzait_lady"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
@@ -1527,21 +1633,24 @@
     <BodyProperties version="4" age="22" weight="0.341" build="0.5"  key="0015980E40003003B82466757886847693668B3ABDD9544C722A399538898868009756030956723800000000000000000000000000000000000000003F2C1002"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="125" />
-        <skill id="Medicine" value="125" />
-        <skill id="Leadership" value="150" />
-        <skill id="Steward" value="200" />
-        <skill id="Trade" value="75" />
-        <skill id="Charm" value="100" />
-        <skill id="Roguery" value="75" />
-        <skill id="Scouting" value="125" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="200" />
-        <skill id="Throwing" value="125" />
-        <skill id="Bow" value="225" />
-        <skill id="Polearm" value="250" />
-        <skill id="OneHanded" value="175" />
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="250" />
+<skill id="Tactics" value="275" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="150" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="125" />
+<skill id="TwoHanded" value="75" />
+<skill id="OneHanded" value="150" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -1554,8 +1663,8 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
@@ -1573,21 +1682,24 @@
     <BodyProperties version="4" age="22" weight="0.3796" build="0.2639"  key="0015D00E40440001A917D465668B6AC277D8576617565647366A4B63634978A20094660309C2879700000000000000000000000000000000000000005B244083"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="50" />
-        <skill id="Medicine" value="150" />
-        <skill id="Leadership" value="75" />
-        <skill id="Steward" value="125" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="100" />
-        <skill id="Roguery" value="100" />
-        <skill id="Scouting" value="125" />
-        <skill id="Tactics" value="75" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="200" />
-        <skill id="Throwing" value="125" />
-        <skill id="Bow" value="225" />
-        <skill id="Polearm" value="125" />
-        <skill id="OneHanded" value="100" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="25" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="75" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="175" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="200" />
+<skill id="Polearm" value="125" />
+<skill id="TwoHanded" value="75" />
+<skill id="OneHanded" value="100" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -1600,8 +1712,8 @@
         <Trait id="Authoritarian" value="1" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lady" />
-      <EquipmentSet id="cum_lady"
+      <EquipmentSet id="khuzait_lady" />
+      <EquipmentSet id="khuzait_lady"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
@@ -1619,21 +1731,24 @@
     <BodyProperties version="4" age="22" weight="0.341" build="0.3951"  key="001BAC0E40001004B82466757786847863688B3ABDA9544C752A35958587686800A656030A76733800000000000000000000000000000000000000003F441002"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="50" />
-        <skill id="Leadership" value="125" />
-        <skill id="Steward" value="150" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="100" />
-        <skill id="Roguery" value="50" />
-        <skill id="Scouting" value="100" />
-        <skill id="Tactics" value="100" />
-        <skill id="Athletics" value="100" />
-        <skill id="Riding" value="200" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="175" />
-        <skill id="Polearm" value="200" />
-        <skill id="OneHanded" value="125" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="50" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="125" />
+<skill id="TwoHanded" value="25" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="1" />
@@ -1646,8 +1761,8 @@
         <Trait id="Authoritarian" value="-2" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
@@ -1665,21 +1780,24 @@
     <BodyProperties version="4" age="22" weight="0.217" build="0.5129"  key="001EAC0C40E42A057348C8B538579778AB547BA8D5757BCD6867C476A272A48D00B836030B8AA47A00000000000000000000000000000000000000003F647102"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="100" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="150" />
-        <skill id="Steward" value="150" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="100" />
-        <skill id="Roguery" value="175" />
-        <skill id="Scouting" value="150" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="250" />
-        <skill id="Throwing" value="150" />
-        <skill id="Bow" value="200" />
-        <skill id="Polearm" value="225" />
-        <skill id="OneHanded" value="175" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="250" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="200" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="275" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="25" />
+<skill id="OneHanded" value="225" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -1692,8 +1810,8 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lord" />
-      <EquipmentSet id="cum_lord"
+      <EquipmentSet id="khuzait_lord" />
+      <EquipmentSet id="khuzait_lord"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>
@@ -1711,21 +1829,24 @@
     <BodyProperties version="4" age="22" weight="0.4144" build="0.5802"  key="000ABC06C044300EDBCC673867A797888D534A8564C5C76DA54AC9AAA25A3B8C0069660306B777BA000000000000000000000000000000000000000064CC2083"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="50" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="100" />
-        <skill id="Steward" value="100" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="75" />
-        <skill id="Roguery" value="125" />
-        <skill id="Scouting" value="125" />
-        <skill id="Tactics" value="75" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="175" />
-        <skill id="Throwing" value="100" />
-        <skill id="Bow" value="175" />
-        <skill id="Polearm" value="125" />
-        <skill id="OneHanded" value="75" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="50" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="175" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="250" />
+<skill id="Polearm" value="125" />
+<skill id="TwoHanded" value="25" />
+<skill id="OneHanded" value="150" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="1" />
@@ -1738,8 +1859,8 @@
         <Trait id="Authoritarian" value="0" />
     </Traits>
     <Equipments>
-      <EquipmentSet id="cum_lady" />
-      <EquipmentSet id="cum_lady"
+      <EquipmentSet id="khuzait_lady" />
+      <EquipmentSet id="khuzait_lady"
                     civilian="true" />
     </Equipments>
     </NPCCharacter>

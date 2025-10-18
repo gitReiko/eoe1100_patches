@@ -1,0 +1,952 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<NPCCharacters>
+
+  <NPCCharacter id="lord_castile_1a"
+                name="{=Alfonso VI}Alfonso VI"
+                voice="softspoken"
+                age="60"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.5" build="0.5"  key="001BB80D0000300D7C7664876753888A7577866254C69643C4B647398C95A0370077760307A7497300000000000000000000000000000000000000003AF47002"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="250" />
+<skill id="Medicine" value="175" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="250" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="200" />
+<skill id="Riding" value="275" />
+<skill id="Throwing" value="150" />
+<skill id="Crossbow" value="150" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="300" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="empire_king" />
+      <EquipmentSet id="empire_king"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_castile_1b"
+                name="{=Zaida}Zaida"
+                default_group="Cavalry"
+                age="30"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.5" build="0.5"  key="001BB80D0000300D7C7664876753888A7577866254C69643C4B647398C95A0370077760307A7497300000000000000000000000000000000000000003AF44003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="25" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="empire_queen" />
+      <EquipmentSet id="empire_queen"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_castile_1c"
+                name="{=Theresa}Theresa"
+                default_group="Cavalry"
+                age="20"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.3565" build="0.5"  key="0020B80F000020107CBBB794BAAA29C17577866254C69643C4B647398C95A0370077560307A7497300000000000000000000000000000000000000003AF44003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="25" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lady" />
+      <EquipmentSet id="empire_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+ 
+   <NPCCharacter id="lord_castile_2a"
+                name="{=Raymond}Raymond"
+                voice="softspoken"
+                age="30"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.5368" build="0.1867"  key="0008200400E4220345C987B3E9ABA4D28A759466E7A79E48AA6754C765A768490073860307866777000000000000000000000000000000000000000036EC6102"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="275" />
+<skill id="Steward" value="275" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="275" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lord" />
+      <EquipmentSet id="empire_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_castile_2b"
+                name="{=Urraca}Urraca"
+                default_group="Cavalry"
+                age="21"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.5368" build="0.1867"  key="0008200400E4300D45C987B3E9ABA4D28A759466E7A79E48AA6754C765A768490073860307866777000000000000000000000000000000000000000036EC4003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="150" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lady" />
+      <EquipmentSet id="empire_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_castile_3a"
+                name="{=Álvar}Álvar"
+                voice="softspoken"
+                age="30"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.1385" build="0.5561"  key="0015CC0F008836532B99D13C4687BB546CBC66689B4B2AA5EA897A94CA578A4D00882603088689C7000000000000000000000000000000000000000048FC4102"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="200" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="225" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="225" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="225" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lord" />
+      <EquipmentSet id="empire_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_castile_3b"
+                name="{=Mayor Pérez}Mayor Pérez"
+                default_group="Cavalry"
+                age="26"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.1385" build="0.5561"  key="0015CC0F0088300D2B99D13C4687BB546CBC66689B4B2AA5EA897A94CA578A4D00882603088689C7000000000000000000000000000000000000000048FC4003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="0" />
+<skill id="Medicine" value="175" />
+<skill id="Leadership" value="0" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lady" />
+      <EquipmentSet id="empire_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+<!--
+  <NPCCharacter id="lord_castile_4a"
+                name="{=Gonzalo}Gonzalo"
+                voice="softspoken"
+                age="29"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.8621" build="0.692"  key="0008540D00FC06C471C58862455796636B196B786B8568594AD6AA6967388987004AD60304A6A757000000000000000000000000000000000000000036849102"  />
+    </face>
+	<skills>
+	<skill id="Leadership" value="112" />
+<skill id="Scouting" value="147" />
+<skill id="Tactics" value="124" />
+<skill id="Athletics" value="168" />
+<skill id="Riding" value="77" />
+<skill id="Throwing" value="155" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="66" />
+<skill id="Polearm" value="87" />
+<skill id="TwoHanded" value="74" />
+<skill id="OneHanded" value="156" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lord" />
+      <EquipmentSet id="empire_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_castile_4b"
+                name="{=Mayor Pérez}Mayor Muñoz"
+                default_group="Cavalry"
+                age="28"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.8621" build="0.692"  key="0008540D00FC300D71C58862455796636B196B786B8568594AD6AA6967388987004AD60304A6A757000000000000000000000000000000000000000036844003"  />
+    </face>
+    <skills>
+	<skill id="Engineering" value="187" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="67" />
+<skill id="Steward" value="51" />
+<skill id="Trade" value="185" />
+<skill id="Charm" value="152" />
+<skill id="Roguery" value="130" />
+<skill id="Scouting" value="196" />
+<skill id="Crafting" value="65" />
+	</skills>
+    <Traits>
+ <Trait id="Mercy" value="1" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lady" />
+      <EquipmentSet id="empire_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  -->
+  <NPCCharacter id="lord_castile_5a"
+                name="{=Henry}Henry"
+                voice="softspoken"
+                age="34"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.5415" build="0.2448"  key="0008740B80E421033BBC6A7E44E775D676693E773B7E7E64762844893AB685330024860302A9A48A000000000000000000000000000000000000000038540082"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="300" />
+<skill id="Steward" value="300" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="300" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lord" />
+      <EquipmentSet id="empire_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_castile_5b"
+                name="{=Teresa}Teresa"
+                default_group="Cavalry"
+                age="20"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.5415" build="0.2448"  key="0008740B80E430103BBC6A7E44E775D676693E773B7E7E64762844893AB685330024860302A9A48A000000000000000000000000000000000000000038544003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="150" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+      <Trait id="Politician"
+             value="4" />
+      <Trait id="Manager"
+             value="6" />
+      <Trait id="Generosity"
+             value="1" />
+      <Trait id="Mercy"
+             value="1" />
+      <Trait id="Honor"
+             value="-1" />
+      <Trait id="Calculating"
+             value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lady" />
+      <EquipmentSet id="empire_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_castile_6a"
+                name="{=El Cid}El Cid"
+                voice="softspoken"
+                age="57"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.5415" build="0.2448"  key="0008740B80E421033BBC6A7E44E775D676693E773B7E7E64762844893AB685330024860302A9A48A000000000000000000000000000000000000000038540082"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="175" />
+<skill id="Medicine" value="225" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="250" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="300" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="150" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="200" />
+<skill id="OneHanded" value="250" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lord" />
+      <EquipmentSet id="empire_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+  
+  <NPCCharacter id="lord_castile_6b"
+                name="{=Jimena}Jimena"
+                default_group="Cavalry"
+                age="54"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.4769" build="0.4181"  key="001EE40200B430075A78BA6B49A97B7A7D9B6B756B5E778678AA978D9959814700967603098CA79700000000000000000000000000000000000000002F3C2083"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="50" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lady" />
+      <EquipmentSet id="empire_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_castile_6c"
+                name="{=Cristina}Cristina"
+                default_group="Cavalry"
+                age="25"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.4769" build="0.4181"  key="001EE40800B430025A78BA6B49A97B7A7D9B6B756B5E778678AA978D9959814700967603098CA79700000000000000000000000000000000000000002F3C2083"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="0" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lady" />
+      <EquipmentSet id="empire_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_castile_7a"
+                name="{=Fernando García}Fernando García"
+                voice="softspoken"
+                age="19"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.5415" build="0.2448"  key="0008740B80E421033BBC6A7E44E775D676693E773B7E7E64762844893AB685330024860302A9A48A000000000000000000000000000000000000000038540082"  />
+    </face>
+<skills>
+<skill id="Engineering" value="225" />
+<skill id="Medicine" value="200" />
+<skill id="Leadership" value="275" />
+<skill id="Steward" value="275" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="275" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="175" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lord" />
+      <EquipmentSet id="empire_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_castile_7b"
+                name="{=Tegridia}Tegridia"
+                default_group="Cavalry"
+                age="18"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.5415" build="0.2448"  key="0008740B80E430103BBC6A7E44E775D676693E773B7E7E64762844893AB685330024860302A9A48A000000000000000000000000000000000000000038544003"  />
+    </face>
+<skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="75" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lady" />
+      <EquipmentSet id="empire_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+<!--
+  <NPCCharacter id="lord_castile_8a"
+                name="{=Sancho}Sancho"
+                voice="softspoken"
+                age="24"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.5415" build="0.2448"  key="0008740B80E421033BBC6A7E44E775D676693E773B7E7E64762844893AB685330024860302A9A48A000000000000000000000000000000000000000038540082"  />
+    </face>
+<skills>
+<skill id="Leadership" value="56" />
+<skill id="Scouting" value="141" />
+<skill id="Tactics" value="94" />
+<skill id="Athletics" value="167" />
+<skill id="Riding" value="102" />
+<skill id="Throwing" value="49" />
+<skill id="Crossbow" value="5" />
+<skill id="Bow" value="137" />
+<skill id="Polearm" value="145" />
+<skill id="TwoHanded" value="171" />
+<skill id="OneHanded" value="52" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="0" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lord" />
+      <EquipmentSet id="empire_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_castile_8b"
+                name="{=Estrella}Estrella"
+                default_group="Cavalry"
+                age="22"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.5415" build="0.2448"  key="0008740B80E430103BBC6A7E44E775D676693E773B7E7E64762844893AB685330024860302A9A48A000000000000000000000000000000000000000038544003"  />
+    </face>
+<skills>
+<skill id="Engineering" value="27" />
+<skill id="Medicine" value="98" />
+<skill id="Leadership" value="15" />
+<skill id="Steward" value="3" />
+<skill id="Trade" value="97" />
+<skill id="Charm" value="45" />
+<skill id="Roguery" value="54" />
+<skill id="Scouting" value="39" />
+<skill id="Crafting" value="98" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="0" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lady" />
+      <EquipmentSet id="empire_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>   
+  
+  <NPCCharacter id="lord_castile_9b"
+                name="{=Don Martín}Don Martín"
+                voice="softspoken"
+                age="24"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.5415" build="0.2448"  key="0008740B80E421033BBC6A7E44E775D676693E773B7E7E64762844893AB685330024860302A9A48A000000000000000000000000000000000000000038540082"  />
+    </face>
+<skills>
+<skill id="Engineering" value="5" />
+<skill id="Medicine" value="95" />
+<skill id="Leadership" value="31" />
+<skill id="Steward" value="14" />
+<skill id="Trade" value="13" />
+<skill id="Charm" value="4" />
+<skill id="Roguery" value="5" />
+<skill id="Scouting" value="88" />
+<skill id="Crafting" value="2" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="1" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lord" />
+      <EquipmentSet id="empire_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_castile_9a"
+                name="{=María Ramírez}María Ramírez"
+                default_group="Cavalry"
+                age="45"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.empire"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.5415" build="0.2448"  key="0008740B80E430103BBC6A7E44E775D676693E773B7E7E64762844893AB685330024860302A9A48A000000000000000000000000000000000000000038544003"  />
+    </face>
+<skills>
+<skill id="Leadership" value="187" />
+<skill id="Scouting" value="173" />
+<skill id="Tactics" value="170" />
+<skill id="Athletics" value="51" />
+<skill id="Riding" value="64" />
+<skill id="Throwing" value="22" />
+<skill id="Crossbow" value="187" />
+<skill id="Bow" value="14" />
+<skill id="Polearm" value="135" />
+<skill id="TwoHanded" value="65" />
+<skill id="OneHanded" value="141" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="1" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="empire_lady" />
+      <EquipmentSet id="empire_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>   
+-->
+</NPCCharacters>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+   <Hero id="lord_swedish_1a" spouse="Hero.lord_swedish_1b" faction="Faction.clan_swedish_1" text="{=lord_swedish_1a.text}Inge the Elder was a king of Sweden. While scant sources do not allow us to paint a full picture of his term of kingship, he is known to have led a turbulent but at length successful reign of more than two decades. He stands out as a devout Christian who founded the first abbey in Sweden and acted harshly against pagan practices. The kingdom was still an unstable realm based on alliances of noblemen, and Inge's main power base was in Västergötland and Östergötland." />
+   <Hero id="lord_swedish_1b" spouse="Hero.lord_swedish_1a" faction="Faction.clan_swedish_1" />
+   
+   <Hero id="lord_swedish_2a" spouse="Hero.lord_swedish_2b" faction="Faction.clan_swedish_2" />
+   <Hero id="lord_swedish_2b" spouse="Hero.lord_swedish_2a" faction="Faction.clan_swedish_2" />
+   
+   <Hero id="lord_swedish_3a" spouse="Hero.lord_swedish_3b" faction="Faction.clan_swedish_3" />
+   <Hero id="lord_swedish_3b" spouse="Hero.lord_swedish_3a" faction="Faction.clan_swedish_3" />
+   
+   <Hero id="lord_swedish_4a" spouse="Hero.lord_swedish_4b" faction="Faction.clan_swedish_4" />
+   <Hero id="lord_swedish_4b" spouse="Hero.lord_swedish_4a" faction="Faction.clan_swedish_4" />
+   
+   <Hero id="lord_swedish_5a" spouse="Hero.lord_swedish_5b" faction="Faction.clan_swedish_5" />
+   <Hero id="lord_swedish_5b" spouse="Hero.lord_swedish_5a" faction="Faction.clan_swedish_5" />
+   
+   <Hero id="lord_swedish_6a" spouse="Hero.lord_swedish_6b" faction="Faction.clan_swedish_6" />
+   <Hero id="lord_swedish_6b" spouse="Hero.lord_swedish_6a" faction="Faction.clan_swedish_6" />
+ 
+   <Hero id="lord_swedish_7a" spouse="Hero.lord_swedish_7b" faction="Faction.clan_swedish_7" />
+   <Hero id="lord_swedish_7b" spouse="Hero.lord_swedish_7a" faction="Faction.clan_swedish_7" />
+<!--
+   <Hero id="lord_swedish_8a" spouse="Hero.lord_swedish_8b" faction="Faction.clan_swedish_8" />
+   <Hero id="lord_swedish_8b" spouse="Hero.lord_swedish_8a" faction="Faction.clan_swedish_8" />
+
+   <Hero id="lord_swedish_9a" spouse="Hero.lord_swedish_9b" faction="Faction.clan_swedish_9" />
+   <Hero id="lord_swedish_9b" spouse="Hero.lord_swedish_9a" faction="Faction.clan_swedish_9" />
+
+   <Hero id="lord_swedish_10a" spouse="Hero.lord_swedish_10b" faction="Faction.clan_swedish_10" />
+   <Hero id="lord_swedish_10b" spouse="Hero.lord_swedish_10a" faction="Faction.clan_swedish_10" />   
+-->
+</Heroes>

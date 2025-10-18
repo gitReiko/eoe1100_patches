@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+   <Hero id="lord_irish_1a" spouse="Hero.lord_irish_1b" faction="Faction.clan_irish_1" text="{=lord_irish_1a.text}Muircheartach Ua Briain, son of Toirdelbach Ua Briain and great-grandson of Brian Boru, was King of Munster and later self-declared High King of Ireland." />
+   <Hero id="lord_irish_1b" spouse="Hero.lord_irish_1a" faction="Faction.clan_irish_1" text="{=lord_irish_1b.text}Derb Forgaill was the daughter of Lethlobar Ua Laidcnén, King of Airgíalla. She was married to Muirchertach Ua Briain, High King of Ireland, and together they had two sons." />
+   <Hero id="lord_irish_1c" father="Hero.lord_irish_1a" mother="Hero.lord_irish_1b" faction="Faction.clan_irish_1" />
+   <Hero id="lord_irish_1d" father="Hero.lord_irish_1a" mother="Hero.lord_irish_1b" faction="Faction.clan_irish_1" />
+   
+   <Hero id="lord_irish_2a" spouse="Hero.lord_irish_2b" faction="Faction.clan_irish_2" text="{=lord_irish_2a.text}Eochaid mac Duinn Sléibe was King of Ulster from 1099–1108" />
+   <Hero id="lord_irish_2b" spouse="Hero.lord_irish_2a" faction="Faction.clan_irish_2" />
+   
+   <Hero id="lord_irish_3a" spouse="Hero.lord_irish_3b" faction="Faction.clan_irish_3" />
+   <Hero id="lord_irish_3b" spouse="Hero.lord_irish_3a" faction="Faction.clan_irish_3" />
+   
+   <Hero id="lord_irish_4a" spouse="Hero.lord_irish_4b" faction="Faction.clan_irish_4" />
+   <Hero id="lord_irish_4b" spouse="Hero.lord_irish_4a" faction="Faction.clan_irish_4" />
+   
+   <Hero id="lord_irish_5a" spouse="Hero.lord_irish_5b" faction="Faction.clan_irish_5" />
+   <Hero id="lord_irish_5b" spouse="Hero.lord_irish_5a" faction="Faction.clan_irish_5" />
+
+   <Hero id="lord_irish_6a" spouse="Hero.lord_irish_6b" faction="Faction.clan_irish_6" />
+   <Hero id="lord_irish_6b" spouse="Hero.lord_irish_6a" faction="Faction.clan_irish_6" />
+   <Hero id="lord_irish_6c" father="Hero.lord_irish_6a" mother="Hero.lord_irish_6b" faction="Faction.clan_irish_6" />
+
+<!--
+   <Hero id="lord_irish_7a" spouse="Hero.lord_irish_7b" faction="Faction.clan_irish_7" />
+   <Hero id="lord_irish_7b" spouse="Hero.lord_irish_7a" faction="Faction.clan_irish_7" />
+
+   <Hero id="lord_irish_8a" spouse="Hero.lord_irish_8b" faction="Faction.clan_irish_8" />
+   <Hero id="lord_irish_8b" spouse="Hero.lord_irish_8a" faction="Faction.clan_irish_8" />
+
+   <Hero id="lord_irish_9a" spouse="Hero.lord_irish_9b" faction="Faction.clan_irish_9" />
+   <Hero id="lord_irish_9b" spouse="Hero.lord_irish_9a" faction="Faction.clan_irish_9" />
+
+   <Hero id="lord_irish_10a" spouse="Hero.lord_irish_10b" faction="Faction.clan_irish_10" />
+   <Hero id="lord_irish_10b" spouse="Hero.lord_irish_10a" faction="Faction.clan_irish_10" />   
+-->
+</Heroes>

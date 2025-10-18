@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+   <Hero id="lord_scottish_1a" spouse="Hero.lord_scottish_1b" faction="Faction.clan_scottish_1" />
+   <Hero id="lord_scottish_1b" spouse="Hero.lord_scottish_1a" faction="Faction.clan_scottish_1" />
+   <Hero id="lord_scottish_1c" faction="Faction.clan_scottish_1" text="{=lord_5_22.text}Edgar or Étgar mac Maíl Choluim, nicknamed Probus, the Valiant, was King of Scotland from 1097 to 1107. He was the fourth son of Malcolm III and Margaret of Wessex but the first to be considered eligible for the throne after the death of his father." />
+   <Hero id="lord_scottish_1d" faction="Faction.clan_scottish_1" />
+   
+   <Hero id="lord_scottish_2a" spouse="Hero.lord_scottish_2b" faction="Faction.clan_scottish_2" />
+   <Hero id="lord_scottish_2b" spouse="Hero.lord_scottish_2a" faction="Faction.clan_scottish_2" />
+   
+   <Hero id="lord_scottish_3a" spouse="Hero.lord_scottish_3b" faction="Faction.clan_scottish_3" />
+   <Hero id="lord_scottish_3b" spouse="Hero.lord_scottish_3a" faction="Faction.clan_scottish_3" />
+   
+   <Hero id="lord_scottish_4a" spouse="Hero.lord_scottish_4b" faction="Faction.clan_scottish_4" />
+   <Hero id="lord_scottish_4b" spouse="Hero.lord_scottish_4a" faction="Faction.clan_scottish_4" />
+   
+   <Hero id="lord_scottish_5a" spouse="Hero.lord_scottish_5b" faction="Faction.clan_scottish_5" />
+   <Hero id="lord_scottish_5b" spouse="Hero.lord_scottish_5a" faction="Faction.clan_scottish_5" />
+ 
+   <Hero id="lord_scottish_6a" spouse="Hero.lord_scottish_6b" faction="Faction.clan_scottish_6" />
+   <Hero id="lord_scottish_6b" spouse="Hero.lord_scottish_6a" faction="Faction.clan_scottish_6" />
+
+<!--
+   <Hero id="lord_scottish_7a" spouse="Hero.lord_scottish_7b" faction="Faction.clan_scottish_7" />
+   <Hero id="lord_scottish_7b" spouse="Hero.lord_scottish_7a" faction="Faction.clan_scottish_7" />
+
+   <Hero id="lord_scottish_8a" spouse="Hero.lord_scottish_8b" faction="Faction.clan_scottish_8" />
+   <Hero id="lord_scottish_8b" spouse="Hero.lord_scottish_8a" faction="Faction.clan_scottish_8" />
+
+   <Hero id="lord_scottish_9a" spouse="Hero.lord_scottish_9b" faction="Faction.clan_scottish_9" />
+   <Hero id="lord_scottish_9b" spouse="Hero.lord_scottish_9a" faction="Faction.clan_scottish_9" />
+
+   <Hero id="lord_scottish_10a" spouse="Hero.lord_scottish_10b" faction="Faction.clan_scottish_10" />
+   <Hero id="lord_scottish_10b" spouse="Hero.lord_scottish_10a" faction="Faction.clan_scottish_10" />   
+-->
+</Heroes>

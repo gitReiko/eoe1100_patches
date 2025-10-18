@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+   <Hero id="lord_norway_1a" spouse="Hero.lord_norway_1b" faction="Faction.clan_norway_1" text="{=lord_norway_1a.text}Magnus Olafsson, better known as Magnus Barefoot, was King of Norway from 1093 until his death in 1103. His reign was marked by aggressive military campaigns and conquest, particularly in the Norse-dominated parts of the British Isles, where he extended his rule to the Kingdom of the Isles and Dublin." />
+   <Hero id="lord_norway_1b" spouse="Hero.lord_norway_1a" faction="Faction.clan_norway_1" />
+   
+   <Hero id="lord_norway_2a" spouse="Hero.lord_norway_2b" faction="Faction.clan_norway_2" />
+   <Hero id="lord_norway_2b" spouse="Hero.lord_norway_2a" faction="Faction.clan_norway_2" />
+   <Hero id="lord_norway_2c" father="Hero.lord_norway_2a" mother="Hero.lord_norway_2b" faction="Faction.clan_norway_2" />
+   <Hero id="lord_norway_2d" father="Hero.lord_norway_2a" mother="Hero.lord_norway_2b" faction="Faction.clan_norway_2" />
+   
+   <Hero id="lord_norway_3a" spouse="Hero.lord_norway_3b" faction="Faction.clan_norway_3" />
+   <Hero id="lord_norway_3b" spouse="Hero.lord_norway_3a" faction="Faction.clan_norway_3" />
+   
+   <Hero id="lord_norway_4a" spouse="Hero.lord_norway_4b" faction="Faction.clan_norway_4" />
+   <Hero id="lord_norway_4b" spouse="Hero.lord_norway_4a" faction="Faction.clan_norway_4" />
+   
+   <Hero id="lord_norway_5a" spouse="Hero.lord_norway_5b" faction="Faction.clan_norway_5" />
+   <Hero id="lord_norway_5b" spouse="Hero.lord_norway_5a" faction="Faction.clan_norway_5" />
+
+   <Hero id="lord_norway_6a" spouse="Hero.lord_norway_6b" faction="Faction.clan_norway_6" />
+   <Hero id="lord_norway_6b" spouse="Hero.lord_norway_6a" faction="Faction.clan_norway_6" />
+<!--
+   <Hero id="lord_norway_7a" spouse="Hero.lord_norway_7b" faction="Faction.clan_norway_7" />
+   <Hero id="lord_norway_7b" spouse="Hero.lord_norway_7a" faction="Faction.clan_norway_7" />
+
+   <Hero id="lord_norway_8a" spouse="Hero.lord_norway_8b" faction="Faction.clan_norway_8" />
+   <Hero id="lord_norway_8b" spouse="Hero.lord_norway_8a" faction="Faction.clan_norway_8" />
+
+   <Hero id="lord_norway_9a" spouse="Hero.lord_norway_9b" faction="Faction.clan_norway_9" />
+   <Hero id="lord_norway_9b" spouse="Hero.lord_norway_9a" faction="Faction.clan_norway_9" />
+
+   <Hero id="lord_norway_10a" spouse="Hero.lord_norway_10b" faction="Faction.clan_norway_10" />
+   <Hero id="lord_norway_10b" spouse="Hero.lord_norway_10a" faction="Faction.clan_norway_10" />   
+-->
+</Heroes>

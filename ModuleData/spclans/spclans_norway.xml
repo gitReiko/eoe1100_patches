@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Factions>
+
+  <Faction id="clan_norway_1"
+           name="{=Hardrada}Hardrada"
+		   initial_home_settlement="Settlement.town_oslo"			   
+           tier="3"
+           owner="Hero.lord_norway_1a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.sturgia"
+		   is_noble="true"
+           banner_key="11.142.19.2287.2287.779.782.1.0.-30.307.128.142.416.645.584.696.1.0.0.140.143.142.542.645.777.831.1.0.0" />	
+
+  <Faction id="clan_norway_2"
+           name="{=Agmundsson}Agmundsson"
+		   initial_home_settlement="Settlement.town_bergen"			   
+           tier="3"
+           owner="Hero.lord_norway_2a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.sturgia"
+		   is_noble="true"
+           banner_key="11.119.19.1836.1836.779.782.1.0.-30.339.84.116.373.391.608.665.0.0.43.339.84.116.373.391.899.665.0.0.43.339.84.116.373.391.761.926.0.0.43" />
+
+  <Faction id="clan_norway_3"
+           name="{=Skakke}Skakke"
+		   initial_home_settlement="Settlement.town_stavanger"			   
+           tier="3"
+           owner="Hero.lord_norway_3a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.sturgia"
+		   is_noble="true"
+           banner_key="11.83.19.1836.1836.779.782.1.0.-30.306.84.116.383.654.793.769.0.0.47.306.84.116.383.654.739.765.0.1.312.340.84.116.210.220.763.551.0.0.0" />		
+
+  <Faction id="clan_norway_4"
+           name="{=Skjalgsson}Skjalgsson"
+		   initial_home_settlement="Settlement.town_arendal"			   
+           tier="2"
+           owner="Hero.lord_norway_4a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.sturgia"
+		   is_noble="true"
+           banner_key="11.119.19.1836.1836.779.782.1.0.-30.510.84.116.1982.610.764.764.0.0.47.510.84.116.1974.610.764.764.0.1.312" />
+		   
+  <Faction id="clan_norway_5"
+           name="{=Paulsson}Paulsson"
+		   initial_home_settlement="Settlement.town_oslo"			   
+           tier="2"
+           owner="Hero.lord_norway_5a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.sturgia"
+		   is_noble="true"
+           banner_key="11.143.19.1399.1438.779.782.1.0.89.510.83.116.1861.626.769.755.0.0.0.510.83.116.1363.626.636.745.0.0.-90" />
+
+  <Faction id="clan_norway_6"
+           name="{=Finsson}Finsson"
+		   initial_home_settlement="Settlement.town_oslo"			   
+           tier="2"
+           owner="Hero.lord_norway_6a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.sturgia"
+		   is_noble="true"
+           banner_key="11.83.19.1836.1836.779.782.1.0.-30.140.84.116.599.558.755.805.1.0.0.302.19.116.386.474.717.533.1.0.-237.503.131.116.34.38.561.635.1.0.-237.510.123.116.70.100.602.607.1.0.-147" />
+<!-- removed clans 
+  <Faction id="clan_norway_7"
+           name="{=Godwin}Godwin"
+		   initial_home_settlement="Settlement.town_oslo"			   
+           tier="5"
+           owner="Hero.lord_norway_7a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.sturgia"
+		   is_noble="true"
+           banner_key="11.83.19.1836.1836.779.782.1.0.-30.505.84.116.691.144.763.613.0.0.0.505.84.116.691.144.763.908.0.0.0.419.84.116.134.125.647.1050.1.0.0.419.84.116.134.125.870.1050.1.0.0.419.84.116.134.125.649.467.1.0.0.419.84.116.134.125.872.467.1.0.0.419.84.116.134.125.543.761.1.0.0.419.84.116.134.125.767.761.1.0.0.419.84.116.134.125.986.759.1.0.0" />	
+
+  <Faction id="clan_norway_8"
+           name="{=Sveinsson}Sveinsson"
+		   initial_home_settlement="Settlement.town_oslo"			   
+           tier="5"
+           owner="Hero.lord_norway_8a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.sturgia"
+		   is_noble="true"
+           banner_key="11.138.19.1836.1836.779.782.1.0.-30.505.127.116.907.1338.1175.753.0.0.0.507.127.116.139.284.828.601.0.0.-91.507.127.116.139.284.830.444.0.0.-91.507.127.116.139.284.828.763.0.0.-91.507.127.116.139.284.830.926.0.0.-91.507.127.116.139.284.830.1086.0.0.-91" />	
+
+  <Faction id="clan_norway_9"
+           name="{=Kalisson}Kalisson"
+		   initial_home_settlement="Settlement.town_oslo"			   
+           tier="5"
+           owner="Hero.lord_norway_9a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.sturgia"
+		   is_noble="true"
+           banner_key="11.138.19.1836.1836.779.782.1.0.-30.505.127.116.907.1338.1175.753.0.0.0.507.127.116.139.284.828.601.0.0.-91.507.127.116.139.284.830.444.0.0.-91.507.127.116.139.284.828.763.0.0.-91.507.127.116.139.284.830.926.0.0.-91.507.127.116.139.284.830.1086.0.0.-91" />		
+
+  <Faction id="clan_norway_10"
+           name="{=Haukadalur}Haukadalur"
+		   initial_home_settlement="Settlement.town_oslo"			   
+           tier="5"
+           owner="Hero.lord_norway_10a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.sturgia"
+		   is_noble="true"
+           banner_key="11.138.19.1836.1836.779.782.1.0.-30.118.127.116.534.623.780.771.1.0.0" />			   
+-->
+</Factions>

@@ -1,0 +1,815 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<NPCCharacters> 
+
+  <NPCCharacter id="lord_hammadid_1a"
+                name="{=Al-Mansur ibn al-Nasir}Al-Mansur ibn al-Nasir"
+                age="27"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+ <BodyProperties version="4" age="22.88" weight="0.8506" build="0.467"  key="00317C0AC02C0A4458559447A3887B58934354A2A7779A766389564943767B6000C7D6030C7529B7000000000000000000000000000000000000000053942082"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="275" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="250" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="300" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="200" />
+<skill id="Polearm" value="125" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="175" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_king" />
+      <EquipmentSet id="aserai_king"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_hammadid_1b"
+                name="{=Dassin}Dassin"
+                age="21"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+ <BodyProperties version="4" age="22.88" weight="0.5457" build="0.467"  key="00297C0AC02C000458559447A3887B58934354A2A7779A766389564943767B6000478603047529B700000000000000000000000000000000000000002A8C2083"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="25" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_queen" />
+      <EquipmentSet id="aserai_queen"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_hammadid_2a"
+                name="{=al-Afdal}al-Afdal"
+                age="35"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+ <BodyProperties version="4" age="22.88" weight="0.4001" build="0.467"  key="002EB00D177021985559749477867438B7C35B489988E47A6885B899D897C59800876603089BC6A30000000000000000000000000000000000000000631C2082"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="275" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="225" />
+<skill id="Scouting" value="225" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="200" />
+<skill id="Polearm" value="125" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="200" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_hammadid_2b"
+                name="{=Illi}Illi"
+                age="30"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.88" weight="0.4001" build="0.467"  key="002EB00D007000045559749477867438B7C35B489988E47A6885B899D897C59800876603089BC6A30000000000000000000000000000000000000000631C2083"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="0" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="75" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="250" />
+<skill id="Charm" value="275" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="0" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_hammadid_3a"
+                name="{=al-Amir}al-Amir"
+                age="41"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.2222" build="0.5"  key="002BFC0FC00010187CB8868B5B7766367776866254C696436894AB59A7483298008736030829298200000000000000000000000000000000000000003B0C70C2"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="275" />
+<skill id="Steward" value="250" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="225" />
+<skill id="Scouting" value="250" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="275" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="225" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_hammadid_3b"
+                name="{=Lunja}Lunja"
+                age="36"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.2222" build="0.5"  key="002BFC0FC00000127CB8868B5B7766367776866254C696436894AB59A7483298008736030829298200000000000000000000000000000000000000003B0C4003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_hammadid_4a"
+                name="{=Abd al Mu'min}Abd al Mu'min"
+                age="31"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.2222" build="0.5"  key="003FFC0FC000101A7CB8868B5B7766362534866254C69643974AC5694A687B7A008736030879A7B500000000000000000000000000000000000000003B0C7002"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="250" />
+<skill id="Tactics" value="275" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="250" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_hammadid_4b"
+                name="{=Markunda}Markunda"
+                age="33"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.2222" build="0.5"  key="0034FC0FC00000017CB8868B5B7766362534866254C69643974AC5694A687B7A008736030879A7B500000000000000000000000000000000000000003B0C4003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="0" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="0" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="300" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="0" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="125" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_hammadid_5a"
+                name="{=Tamim}Tamim"
+                age="50"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.6505" build="0.5"  key="0039FC0FC00020007C6A8856C9698669557A866254C6964354AAC987D7988B540087A603085C492900000000000000000000000000000000000000003B0C7042"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="175" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="0" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="275" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="175" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_hammadid_5b"
+                name="{=Safiyya}Safiyya"
+                age="45"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.6505" build="0.5"  key="0039FC0FC000000E7C6A8856C9698669557A866254C6964354AAC987D7988B540087A603085C492900000000000000000000000000000000000000003B0C4003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="0" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="75" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="50" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+
+  <NPCCharacter id="lord_hammadid_6a"
+                name="{=Sufian}Sufian"
+                age="51"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.6505" build="0.9699"  key="0039FC0FC000101A7C919AC8262B766CD839866254C69643D8ACAB8BCABC83C700CFA6030C5847D900000000000000000000000000000000000000003BA47082"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="275" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="150" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="225" />
+<skill id="Polearm" value="150" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="200" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_hammadid_6b"
+                name="{=Kahina}Kahina"
+                age="45"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.6505" build="0.2917"  key="0031FC0FC000000C7C919AC8262B766CD839866254C69643D8ACAB8BCABC83C70054A603055847D900000000000000000000000000000000000000003AAC4003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="0" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="25" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+
+  <NPCCharacter id="lord_hammadid_7a"
+                name="{=Ridha}Ridha"
+                age="33"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.6505" build="0.2917"  key="0031FC0FC000101A7C919AC8262B766CD839866254C69643D8ACAB8BCABC83C70054A603055847D900000000000000000000000000000000000000003AAC7082"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="50" />
+<skill id="Trade" value="200" />
+<skill id="Charm" value="225" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="275" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="50" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="250" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="150" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_hammadid_7b"
+                name="{=Lalla}Lalla"
+                age="28"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.2245" build="0.4167"  key="0031FC0FC00010107C3729759696AA836B7A866254C69643A8B3B6D6AB598899009636030935D75A00000000000000000000000000000000000000003B1C4103"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="25" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="50" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+
+<NPCCharacter id="lord_hammadid_8a"
+                name="{=Usaden}Usaden"
+                age="26"
+                voice="softspoken"
+                default_group="HorseArcher"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.2245" build="0.4167"  key="0031FC0FC00010197C3729759696AA836B7A866254C69643A8B3B6D6AB598899009636030935D75A00000000000000000000000000000000000000003B1C7082"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="250" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="200" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="300" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="50" />
+<skill id="Riding" value="275" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="275" />
+<skill id="Polearm" value="150" />
+<skill id="TwoHanded" value="75" />
+<skill id="OneHanded" value="100" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lord" />
+      <EquipmentSet id="aserai_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_hammadid_8b"
+                name="{=Dassin}Dassin"
+                age="22"
+                voice="softspoken"
+                is_female="true"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.aserai"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.24" weight="0.2245" build="0.4167"  key="003CFC0FC00010117C3729759696AA836B7A866254C69643A8B3B6D6AB598899009636030935D75A00000000000000000000000000000000000000003B1C4103"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="50" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="aserai_lady" />
+      <EquipmentSet id="aserai_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>   
+
+
+  
+</NPCCharacters>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Factions>
+
+  <Faction id="clan_armenian_1"
+           name="{=Rubenid}Rubenid"
+		   initial_home_settlement="Settlement.town_tarsus"		   
+           tier="3"
+           owner="Hero.lord_armenian_1a"
+           culture="Culture.armenian"
+           super_faction="Kingdom.armenia"
+		   is_noble="true"
+           banner_key="11.127.89.1616.1594.777.764.1.0.0.140.83.116.629.629.753.778.1.0.0.340.25.116.138.138.781.473.1.0.-7" />
+		   
+  <Faction id="clan_armenian_2"
+           name="{=Vasil}Vasil"
+		   initial_home_settlement="Settlement.town_tarsus"			   
+           tier="3"
+           owner="Hero.lord_armenian_2a"
+           culture="Culture.armenian"
+           super_faction="Kingdom.armenia"
+		   is_noble="true"
+           banner_key="11.13.146.1438.1245.775.782.1.0.-1.105.46.116.632.729.764.725.1.1.0.503.46.116.219.214.754.954.1.1.359.503.13.116.198.193.754.954.1.1.359.501.46.116.153.211.752.933.1.1.0.501.46.116.150.207.752.971.1.0.-181.510.46.116.271.295.754.736.1.1.-91.510.46.116.271.205.754.736.1.1.-91.510.46.116.271.98.754.736.1.1.-91.510.46.116.185.231.755.688.1.1.-1.510.46.116.185.167.755.688.1.1.-1.510.46.116.185.68.755.688.1.1.-1.503.46.116.32.31.754.686.1.1.359" />
+
+  <Faction id="clan_armenian_3"
+           name="{=Artsruni}Artsruni"
+		   initial_home_settlement="Settlement.town_tarsus"			   
+           tier="3"
+           owner="Hero.lord_armenian_3a"
+           culture="Culture.armenian"
+           super_faction="Kingdom.armenia"
+		   is_noble="true"
+           banner_key="11.142.19.1836.1836.779.782.1.0.-30.429.39.116.108.181.754.1014.1.1.-180.410.39.116.178.181.834.942.1.1.0.410.39.116.178.181.674.944.1.1.0.503.39.116.108.105.765.568.1.0.0.503.142.116.69.67.765.568.1.0.0.118.39.116.417.479.914.705.1.0.-12.118.39.116.417.479.618.705.1.1.10.209.39.116.299.343.908.692.1.1.209.209.39.116.299.343.628.687.1.0.150.504.39.116.119.105.659.537.0.0.-336.504.39.116.119.105.879.543.0.1.324" /> 
+
+  <Faction id="clan_armenian_4"
+           name="{=Pahlavuni}Pahlavuni"
+		   initial_home_settlement="Settlement.town_tarsus"			   
+           tier="3"
+           owner="Hero.lord_armenian_4a"
+           culture="Culture.armenian"
+           super_faction="Kingdom.armenia"
+		   is_noble="true"
+           banner_key="1.121.146.1289.1116.775.782.1.0.-1.510.84.116.710.199.921.759.0.0.270.510.84.116.267.199.921.759.0.0.0.510.84.116.125.199.921.1082.0.0.0.510.84.116.125.199.919.440.0.0.0.510.84.116.125.199.816.755.0.0.-90.510.84.116.125.199.1027.757.0.0.-90.510.84.116.73.123.999.579.0.0.-90.510.84.116.73.123.999.579.0.0.-179.510.84.116.73.123.848.579.0.0.-90.510.84.116.73.123.848.579.0.0.-179.510.84.116.73.123.844.946.0.0.-90.510.84.116.73.123.844.946.0.0.-179.510.84.116.73.123.1001.946.0.0.-90.510.84.116.73.123.1001.946.0.0.-179.140.145.116.452.521.618.783.1.0.-1" /> 		
+
+  <Faction id="clan_armenian_5"
+           name="{=Zakarian}Zakarian"
+		   initial_home_settlement="Settlement.town_tarsus"			   
+           tier="3"
+           owner="Hero.lord_armenian_5a"
+           culture="Culture.armenian"
+           super_faction="Kingdom.armenia"
+		   is_noble="true"
+           banner_key="11.127.146.1438.1245.775.782.1.0.-1.141.145.116.452.521.650.667.1.1.18.149.145.116.355.409.874.851.1.0.341" /> 		   
+
+</Factions>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+   <Hero id="lord_aragon_1a" spouse="Hero.lord_aragon_1b" faction="Faction.clan_aragon_1" text="{=lord_aragon_1a.text}Peter I was King of Aragon and also Pamplona from 1094 until his death in 1104. Peter was the eldest son of Sancho Ramírez, from whom he inherited the crowns of Aragon and Pamplona, and Isabella of Urgell. He was named in honour of Saint Peter, because of his father's special devotion to the Holy See, to which he had made his kingdom a vassal. Peter continued his father's close alliance with the Church and pursued his military thrust south against bordering Al-Andalus taifas with great success, allying with Rodrigo Díaz de Vivar, known as El Cid, the ruler of Valencia, against the Almoravids." />
+   <Hero id="lord_aragon_1b" spouse="Hero.lord_aragon_1a" faction="Faction.clan_aragon_1" />
+   <Hero id="lord_aragon_1c" faction="Faction.clan_aragon_1" />
+   <Hero id="lord_aragon_1d" mother="Hero.lord_aragon_1b" father="Hero.lord_aragon_1a" faction="Faction.clan_aragon_1" />
+   
+   <Hero id="lord_aragon_2a" spouse="Hero.lord_aragon_2b" faction="Faction.clan_aragon_2" />
+   <Hero id="lord_aragon_2b" spouse="Hero.lord_aragon_2a" mother="Hero.lord_castile_6b" faction="Faction.clan_aragon_2" />
+   
+   <Hero id="lord_aragon_3a" spouse="Hero.lord_aragon_3b" faction="Faction.clan_aragon_3" />
+   <Hero id="lord_aragon_3b" spouse="Hero.lord_aragon_3a" faction="Faction.clan_aragon_3" />  
+   <Hero id="lord_aragon_3c" father="Hero.lord_aragon_3a" mother="Hero.lord_aragon_3b" faction="Faction.clan_aragon_3" />
+ 
+   <Hero id="lord_aragon_4a" spouse="Hero.lord_aragon_4b" faction="Faction.clan_aragon_4" />
+   <Hero id="lord_aragon_4b" spouse="Hero.lord_aragon_4a" faction="Faction.clan_aragon_4" />  
+   <Hero id="lord_aragon_4c" mother="Hero.lord_aragon_4b" father="Hero.lord_aragon_4a" faction="Faction.clan_aragon_4" />
+   <Hero id="lord_aragon_4d" mother="Hero.lord_aragon_4b" father="Hero.lord_aragon_4a" faction="Faction.clan_aragon_4" />     
+   
+   <Hero id="lord_aragon_5a" spouse="Hero.lord_aragon_5b" faction="Faction.clan_aragon_5" />
+   <Hero id="lord_aragon_5b" spouse="Hero.lord_aragon_5a" faction="Faction.clan_aragon_5" /> 
+
+<!-- removed 
+   <Hero id="lord_aragon_6a" spouse="Hero.lord_aragon_6b" faction="Faction.clan_aragon_6" />
+   <Hero id="lord_aragon_6b" spouse="Hero.lord_aragon_6a" faction="Faction.clan_aragon_6" /> 
+
+   <Hero id="lord_aragon_7a" spouse="Hero.lord_aragon_7b" faction="Faction.clan_aragon_7" />
+   <Hero id="lord_aragon_7b" spouse="Hero.lord_aragon_7a" faction="Faction.clan_aragon_7" /> 
+   
+   <Hero id="lord_aragon_8a" spouse="Hero.lord_aragon_8b" faction="Faction.clan_aragon_8" />
+   <Hero id="lord_aragon_8b" spouse="Hero.lord_aragon_8a" faction="Faction.clan_aragon_8" /> 
+
+   <Hero id="lord_aragon_9a" spouse="Hero.lord_aragon_9b" faction="Faction.clan_aragon_9" />
+   <Hero id="lord_aragon_9b" spouse="Hero.lord_aragon_9a" faction="Faction.clan_aragon_9" /> 
+
+   <Hero id="lord_aragon_10a" spouse="Hero.lord_aragon_10b" faction="Faction.clan_aragon_10" />
+   <Hero id="lord_aragon_10b" spouse="Hero.lord_aragon_10a" faction="Faction.clan_aragon_10" />    
+ -->
+</Heroes>

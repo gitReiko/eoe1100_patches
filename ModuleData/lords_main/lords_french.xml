@@ -1,0 +1,1455 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<NPCCharacters>
+
+  <NPCCharacter id="lord_french_1a"
+                name="{=Philip I}Philip I"
+                age="48"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.23" weight="0.5" build="0.5"  key="000A200FC000308BB9DC5578A9235C77537D86629511323BDCB177278A84F667007776030748B49500000000000000000000000000000000000000003EFC5002"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="225" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="275" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_king" />
+      <EquipmentSet id="vlandia_king"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_1b"
+                name="{=Bertrade de Montfort}Bertrade de Montfort"
+                age="30"
+                voice="ironic"
+                is_female="true"
+                culture="Culture.vlandia"
+                is_hero="true"
+                default_group="Cavalry"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.06" weight="0.2795" build="0.4757"  key="0018900D80E430066D9296757376526E997587DAC35A67583A7479C48288615900C746030CA6785D00000000000000000000000000000000000000004F9C4003"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="vlandia_queen" />
+      <EquipmentSet id="vlandia_queen"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>	
+  
+  <NPCCharacter id="lord_french_1c"
+                name="{=Hugh}Hugh"
+                age="43"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.6367" build="0.718"  key="0008B80B8FA00242417B795C473A9A285A5AAB583BAA5AAAB7B8779B778C3AB900ABA6030ABB2899000000000000000000000000000000000000000049447102"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="200" />
+<skill id="Medicine" value="175" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="200" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="275" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="225" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_1d"
+                name="{=Adelaide}Adelaide"
+                age="31"
+                voice="ironic"
+                is_female="true"
+                culture="Culture.vlandia"
+                is_hero="true"
+                default_group="Cavalry"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.6367" build="0.718"  key="0008B80B8FA00002417B795C473A9A285A5AAB583BAA5AAAB7B8779B778C3AB900ABA6030ABB28990000000000000000000000000000000000000000494440C3"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="vlandia_lady" />
+      <EquipmentSet id="vlandia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>	
+ 
+  <NPCCharacter id="lord_french_2a"
+                name="{=Alan IV}Alan IV"
+                age="37"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.7362" build="0.6375"  key="0015440D00B425007D54B3386783475AA477A5A7A8B94B83D9BE716B94A83AAC002AB6030288479C00000000000000000000000000000000000000002E4C0042"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="300" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="50" />
+<skill id="Roguery" value="200" />
+<skill id="Scouting" value="250" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="225" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_2b"
+                name="{=Ermengarde of Anjou}Ermengarde of Anjou"
+                age="32"
+                voice="ironic"
+                is_female="true"
+                culture="Culture.vlandia"
+                is_hero="true"
+                default_group="Cavalry"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.7362" build="0.7252"  key="0008980D1F44200D87B84BCC5DA65C8AA449495AA5879588643967AA98A5A2A4006BB60306786896000000000000000000000000000000000000000026BC4003"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="25" />
+<skill id="Medicine" value="25" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="250" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="25" />
+<skill id="Tactics" value="25" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="vlandia_lady" />
+      <EquipmentSet id="vlandia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_french_2c"
+                name="{=Matthew II}Matthew II"
+                age="36"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.4244" build="0.4861"  key="0008740540FC034B7A7BAD7C1547848A358B45C8A587677B6F674B46B73686B800276603027DB7A600000000000000000000000000000000000000004A345042"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="50" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="150" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+  
+  <NPCCharacter id="lord_french_3a"
+                name="{=Fulk IV}Fulk IV"
+                age="57"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.4244" build="0.4209"  key="0008A80540B410DB6BA87672C92B669465865B76A9868AD528A99BC5BCCB265D00A666030A8797A600000000000000000000000000000000000000004B443042"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="175" />
+<skill id="Leadership" value="300" />
+<skill id="Steward" value="300" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="50" />
+<skill id="Roguery" value="275" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="225" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="200" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_3b"
+                name="{=Bertrade de Montfort}Bertrade de Montfort"
+                age="32"
+                voice="ironic"
+                is_female="true"
+                culture="Culture.vlandia"
+                is_hero="true"
+                default_group="Cavalry"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+ <BodyProperties version="4" age="22.92" weight="0.4244" build="0.4209"  key="0008A8055FB4200D6BA87672C92B669465865B76A9868AD528A99BC5BCCB265D00A666030A8797A600000000000000000000000000000000000000004B444003"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="0" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="25" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="vlandia_lady" />
+      <EquipmentSet id="vlandia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_4a"
+                name="{=William IX}William IX"
+                age="29"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.5763" build="0.5657"  key="000850098014118F9274864EE24B4B9DAE8A97B773864A6D8CA92475FC78CBEB004896030472645500000000000000000000000000000000000000004A7C1142"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="50" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="175" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_4b"
+                name="{=Philippa of Toulouse}Philippa of Toulouse"
+                age="27"
+                voice="ironic"
+                is_female="true"
+                culture="Culture.vlandia"
+                is_hero="true"
+                default_group="Cavalry"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.3468" build="0.5345"  key="001E88008070200F9784926D74754ABA56782D1887774376572487C8B55BA4A6007856030793112800000000000000000000000000000000000000005EE410C3"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="0" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="75" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="25" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="vlandia_lady" />
+      <EquipmentSet id="vlandia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_5a"
+                name="{=William V}William V"
+                age="18"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.3468" build="0.5345"  key="000888008070118F9784926D74754ABA56782D1887774376572487C8B55BA4A6007856030793112800000000000000000000000000000000000000005EE41142"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="200" />
+<skill id="Leadership" value="250" />
+<skill id="Steward" value="250" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="250" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="275" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="275" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_5b"
+                name="{=Vitapoy de Benauges}Vitapoy de Benauges"
+                age="18"
+                voice="ironic"
+                is_female="true"
+                culture="Culture.vlandia"
+                is_hero="true"
+                default_group="Cavalry"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.6523" build="0.6714"  key="000A4C001FE4300469575C9C778E4B7E7848B94EB7A777A53579D8B97877D6B9008AA603087E9B7200000000000000000000000000000000000000005F1C3083"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="0" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="50" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="vlandia_lady" />
+      <EquipmentSet id="vlandia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_6a"
+                name="{=William VI}William VI"
+                age="18"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.6523" build="0.477"  key="0008D400802C05CB1B9AB43CAC8977E8923CB28857AA716A357BA2C9B47BC67C0097A6030989744900000000000000000000000000000000000000002B241042"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="175" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_6b"
+                name="{=Emma}Emma"
+                age="18"
+                voice="ironic"
+                is_female="true"
+                culture="Culture.vlandia"
+                is_hero="true"
+                default_group="Cavalry"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.6523" build="0.477"  key="0008D4009F2C30041B9AB43CAC8977E8923CB28857AA716A357BA2C9B47BC67C0097A6030989744900000000000000000000000000000000000000002B243083"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="vlandia_lady" />
+      <EquipmentSet id="vlandia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_7a"
+                name="{=Robert II}Robert II"
+                age="35"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+ <BodyProperties version="4" age="22.92" weight="0.6523" build="0.477"  key="0000A40E4014310DB85197E75C64E8A433997B47EC46794B572987669A5684A70067A6030664BA9A00000000000000000000000000000000000000002ADC40C2"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="175" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="275" />
+<skill id="Scouting" value="275" />
+<skill id="Tactics" value="300" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="200" />
+<skill id="OneHanded" value="250" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_7b"
+                name="{=Clementia}Clementia"
+                age="22"
+                voice="ironic"
+                is_female="true"
+                culture="Culture.vlandia"
+                is_hero="true"
+                default_group="Cavalry"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.6523" build="0.477"  key="0000A40E5F143004B85197E75C64E8A433997B47EC46794B572987669A5684A70067A6030664BA9A00000000000000000000000000000000000000002ADC3083"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="25" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="225" />
+<skill id="Charm" value="200" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="25" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="vlandia_lady" />
+      <EquipmentSet id="vlandia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_8a"
+                name="{=Odo}Odo"
+                age="40"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.2764" build="0.2144"  key="0008500D00CC308F74A496B85A9B67CECB4B22CC963648958867792BAE86924600634603064E7398000000000000000000000000000000000000000072BC1042"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="225" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="200" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="225" />
+<skill id="Tactics" value="275" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="200" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_8b"
+                name="{=Sibylla of Burgundy}Sibylla of Burgundy"
+                age="40"
+                voice="ironic"
+                is_female="true"
+                culture="Culture.vlandia"
+                is_hero="true"
+                default_group="Cavalry"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.2764" build="0.2144"  key="0008500D1FCC300474A496B85A9B67CECB4B22CC963648958867792BAE86924600634603064E7398000000000000000000000000000000000000000072BC3083"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="0" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="vlandia_lady" />
+      <EquipmentSet id="vlandia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_8c"
+                name="{=Robert}Robert"
+                age="41"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.7808" build="0.3152"  key="0008400B80FC344C5AA6688657352E4847D3467674B78C745869775472A4766A0055C603059876AB000000000000000000000000000000000000000066B46102"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="50" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="225" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_9a"
+                name="{=William V}William V"
+                age="32"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.4486" build="0.5128"  key="0008A40F00E4338B88968A5D7775186DB72E7CB67ACBEA84E277787D86A744560068760306D7388E000000000000000000000000000000000000000034D49042"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="150" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_9b"
+                name="{=Ermensenda}Ermensenda"
+                age="30"
+                voice="ironic"
+                is_female="true"
+                culture="Culture.vlandia"
+                is_hero="true"
+                default_group="Cavalry"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.3222" build="0.5128"  key="0008240E4088000151B6785D9C8C9758A5BA487E9D29BC9897AE69A26A5BC44B007856030734A44900000000000000000000000000000000000000002AFC3083"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="75" />
+<skill id="Trade" value="200" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="25" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="vlandia_lady" />
+      <EquipmentSet id="vlandia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_10a"
+                name="{=Raymond IV}Raymond IV"
+                age="59"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.6677" build="0.523"  key="00084004C02C394CC586DA6748BA494AC2EA4DA8D786597C8718BD78A76879B40098A6030965BA3500000000000000000000000000000000000000006D341042"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="275" />
+<skill id="TwoHanded" value="75" />
+<skill id="OneHanded" value="150" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_10b"
+                name="{=Elvira of Castile}Elvira of Castile"
+                age="18"
+                voice="ironic"
+                is_female="true"
+                culture="Culture.vlandia"
+                is_hero="true"
+                default_group="Cavalry"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.15" build="0.7737"  key="0020500FC0E4100528D96374476D4544959B59A793C6BB792BE25854876A7738008C2603087C4A9B0000000000000000000000000000000000000000351C4083"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="75" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="vlandia_lady" />
+      <EquipmentSet id="vlandia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_11a"
+                name="{=Bernard Ato IV}Bernard Ato IV"
+                age="36"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.15" build="0.7737"  key="0008500FC0E4394C28D96374476D4544959B59A793C6BB792BE25854876A7738008C2603087C4A9B0000000000000000000000000000000000000000351C1042"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="300" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="200" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_11b"
+                name="{=Cecilia}Cecilia"
+                age="36"
+                voice="ironic"
+                is_female="true"
+                culture="Culture.vlandia"
+                is_hero="true"
+                default_group="Cavalry"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.9103" build="0.0671"  key="000D980340E41005CA3D654AB5B6A46465D394A874D875ED4B74A8BADBA234150091E6030977486B000000000000000000000000000000000000000025344083"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="vlandia_lady" />
+      <EquipmentSet id="vlandia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_11c"
+                name="{=Roger I}Roger I"
+                age="18"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.92" weight="0.6495" build="0.2832"  key="0008180D00B4019AE855A59BD456556B7A88875B8AAE9B775A231A799901AAA60084A60308C5B784000000000000000000000000000000000000000065145042"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="175" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="150" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_french_12a"
+                name="{=Stephen}Stephen"
+                age="55"
+                voice="ironic"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.vlandia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.02" weight="0.5648" build="0.6875"  key="000A6C08000020CBB9476A869B48D4B3537D86629511323BDCB177278A84F66700BA86030B48B49500000000000000000000000000000000000000003F645002"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="225" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="50" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="200" />
+<skill id="OneHanded" value="175" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="vlandia_lord" />
+      <EquipmentSet id="vlandia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_french_12b"
+                name="{=Adela}Adela"
+                age="33"
+                voice="ironic"
+                is_female="true"
+                culture="Culture.vlandia"
+                is_hero="true"
+                default_group="Cavalry"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.02" weight="0.2662" build="0.4977"  key="00006C000000200DB967956AC8A94568537D86629511323BDCB177278A84F667008746030848B49500000000000000000000000000000000000000003F044003"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="225" />
+<skill id="Leadership" value="75" />
+<skill id="Steward" value="50" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="vlandia_lady" />
+      <EquipmentSet id="vlandia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+</NPCCharacters>

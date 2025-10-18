@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+   <Hero id="lord_castile_1a" spouse="Hero.lord_castile_1b" faction="Faction.clan_castile_1" text="{=lord_castile_1a.text}Alfonso VI, nicknamed the Brave, was king of León, Galicia, and Castile. After the conquest of Toledo in 1085, Alfonso proclaimed himself victoriosissimo rege in Toleto, et in Hispania et Gallecia. This conquest, along with El Cid's taking of Valencia would greatly expand the territory and influence of the Leonese/Castilian realm, but also provoked an Almoravid invasion that Alfonso would spend the remainder of his reign resisting." />
+   <Hero id="lord_castile_1b" spouse="Hero.lord_castile_1a" faction="Faction.clan_castile_1" />
+   <Hero id="lord_castile_1c" father="Hero.lord_castile_1a" mother="Hero.lord_castile_1b" faction="Faction.clan_castile_1" />
+   
+   <Hero id="lord_castile_2a" spouse="Hero.lord_castile_2b" faction="Faction.clan_castile_2" />
+   <Hero id="lord_castile_2b" spouse="Hero.lord_castile_2a" father="Hero.lord_castile_1a" mother="Hero.lord_castile_1b" faction="Faction.clan_castile_2" />
+   
+   <Hero id="lord_castile_3a" spouse="Hero.lord_castile_3b" faction="Faction.clan_castile_3" />
+   <Hero id="lord_castile_3b" spouse="Hero.lord_castile_3a" faction="Faction.clan_castile_3" />
+
+<!--
+   <Hero id="lord_castile_4a" spouse="Hero.lord_castile_4b" faction="Faction.clan_castile_4" />
+   <Hero id="lord_castile_4b" spouse="Hero.lord_castile_4a" faction="Faction.clan_castile_4" />
+--> 
+   <Hero id="lord_castile_5a" spouse="Hero.lord_castile_5b" faction="Faction.clan_castile_5" />
+   <Hero id="lord_castile_5b" spouse="Hero.lord_castile_5a" faction="Faction.clan_castile_5" />
+   
+   <Hero id="lord_castile_6a" alive="false" spouse="Hero.lord_castile_6b" faction="Faction.clan_castile_6" text="{=lord_castile_6a.text}Rodrigo Díaz de Vivar was a Castilian knight and ruler in medieval Spain. Fighting both with Christian and Muslim armies during his lifetime, he earned the Arabic honorific as-Sayyid, which would evolve into El Çid, and the Spanish honorific El Campeador. As the head of his loyal knights, he came to dominate the Levante of the Iberian Peninsula at the end of the 11th century. He reclaimed the Taifa of Valencia from Moorish control for a brief period during the Reconquista, ruling the Principality of Valencia from 17 June 1094 until his death in 1099. His wife, Jimena Díaz, inherited the city and maintained it until 1102 when it was reconquered by the Moors." /> 
+   <Hero id="lord_castile_6b" spouse="Hero.lord_castile_6a" faction="Faction.clan_castile_6" />    
+   <Hero id="lord_castile_6c" father="Hero.lord_castile_6a" mother="Hero.lord_castile_6b" faction="Faction.clan_castile_6" /> 
+  
+   <Hero id="lord_castile_7a" spouse="Hero.lord_castile_7b" faction="Faction.clan_castile_7" />
+   <Hero id="lord_castile_7b" spouse="Hero.lord_castile_7a" faction="Faction.clan_castile_7" />
+<!--
+   <Hero id="lord_castile_8a" spouse="Hero.lord_castile_8b" faction="Faction.clan_castile_8" />
+   <Hero id="lord_castile_8b" spouse="Hero.lord_castile_8a" faction="Faction.clan_castile_8" />
+
+   <Hero id="lord_castile_9a" spouse="Hero.lord_castile_9b" faction="Faction.clan_castile_9" />
+   <Hero id="lord_castile_9b" spouse="Hero.lord_castile_9a" faction="Faction.clan_castile_9" />
+-->
+</Heroes>

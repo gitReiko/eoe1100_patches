@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+   <Hero id="lord_venice_1a" spouse="Hero.lord_venice_1b" faction="Faction.clan_venice_1" text="{=lord_venice_1a.text}Vital I Michiel was a Doge of Venice; he was the 33rd traditional Doge of the Republic of Venice. A member of one of the so-called “twelve apostolic” families." />
+   <Hero id="lord_venice_1b" spouse="Hero.lord_venice_1a" faction="Faction.clan_venice_1" />
+   <Hero id="lord_venice_1c" father="Hero.lord_venice_1a" mother="Hero.lord_venice_1b" faction="Faction.clan_venice_1" /> 
+   
+   <Hero id="lord_venice_2a" spouse="Hero.lord_venice_2b" faction="Faction.clan_venice_2" />
+   <Hero id="lord_venice_2b" spouse="Hero.lord_venice_2a" faction="Faction.clan_venice_2" />
+   
+   <Hero id="lord_venice_3a" faction="Faction.clan_venice_3" />
+   
+   <Hero id="lord_venice_4a" spouse="Hero.lord_venice_4b" faction="Faction.clan_venice_4" />
+   <Hero id="lord_venice_4b" spouse="Hero.lord_venice_4a" faction="Faction.clan_venice_4" />
+   
+   <Hero id="lord_venice_5a" spouse="Hero.lord_venice_5b" faction="Faction.clan_venice_5" />
+   <Hero id="lord_venice_5b" spouse="Hero.lord_venice_5a" faction="Faction.clan_venice_5" />
+
+<!--
+   <Hero id="lord_venice_6a" spouse="Hero.lord_venice_6b" faction="Faction.clan_venice_6" />
+   <Hero id="lord_venice_6b" spouse="Hero.lord_venice_6a" faction="Faction.clan_venice_6" />
+ 
+   <Hero id="lord_venice_7a" spouse="Hero.lord_venice_7b" faction="Faction.clan_venice_7" />
+   <Hero id="lord_venice_7b" spouse="Hero.lord_venice_7a" faction="Faction.clan_venice_7" />
+ 
+   <Hero id="lord_venice_8a" spouse="Hero.lord_venice_8b" faction="Faction.clan_venice_8" />
+   <Hero id="lord_venice_8b" spouse="Hero.lord_venice_8a" faction="Faction.clan_venice_8" />
+
+   <Hero id="lord_venice_9a" spouse="Hero.lord_venice_9b" faction="Faction.clan_venice_9" />
+   <Hero id="lord_venice_9b" spouse="Hero.lord_venice_9a" faction="Faction.clan_venice_9" />
+
+   <Hero id="lord_venice_10a" spouse="Hero.lord_venice_10b" faction="Faction.clan_venice_10" />
+   <Hero id="lord_venice_10b" spouse="Hero.lord_venice_10a" faction="Faction.clan_venice_10" />   
+-->
+</Heroes>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+   <Hero id="lord_danish_1a" spouse="Hero.lord_danish_1b" faction="Faction.clan_danish_1" text="{=lord_danish_1a.text}Eric I, also known as Eric the Good, was a son of Sweyn II King of Denmark. Eric was elected as a king at the several landsting assemblies in 1095. Eric was well liked by the people and the famines that plagued Denmark during Olaf Hunger's reign had ceased. For many it seemed a sign from God that Eric was the right king for Denmark." />
+   <Hero id="lord_danish_1b" spouse="Hero.lord_danish_1a" faction="Faction.clan_danish_1" />
+   <Hero id="lord_danish_1c" faction="Faction.clan_danish_1" />
+   <Hero id="lord_danish_1d" father="Hero.lord_danish_1a" mother="Hero.lord_danish_1b" faction="Faction.clan_danish_1" />
+   <Hero id="lord_danish_2a" spouse="Hero.lord_danish_2b" faction="Faction.clan_danish_2" />
+   <Hero id="lord_danish_2b" spouse="Hero.lord_danish_2a" faction="Faction.clan_danish_2" />
+   <Hero id="lord_danish_2c" faction="Faction.clan_danish_2" />
+   <Hero id="lord_danish_2d" father="Hero.lord_danish_2a" mother="Hero.lord_danish_2b" faction="Faction.clan_danish_2" />
+   <Hero id="lord_danish_3a" spouse="Hero.lord_danish_3b" faction="Faction.clan_danish_3" />
+   <Hero id="lord_danish_3b" spouse="Hero.lord_danish_3a" faction="Faction.clan_danish_3" />
+   <Hero id="lord_danish_4a" spouse="Hero.lord_danish_4b" faction="Faction.clan_danish_4" />
+   <Hero id="lord_danish_4b" spouse="Hero.lord_danish_4a" faction="Faction.clan_danish_4" />
+   <Hero id="lord_danish_4c" faction="Faction.clan_danish_4" />
+   <Hero id="lord_danish_5a" spouse="Hero.lord_danish_5b" faction="Faction.clan_danish_5" />
+   <Hero id="lord_danish_5b" spouse="Hero.lord_danish_5a" faction="Faction.clan_danish_5" />
+
+   <Hero id="lord_danish_6a" spouse="Hero.lord_danish_6b" faction="Faction.clan_danish_6" />
+   <Hero id="lord_danish_6b" spouse="Hero.lord_danish_6a" faction="Faction.clan_danish_6" />
+   
+   <Hero id="lord_danish_7a" spouse="Hero.lord_danish_7b" faction="Faction.clan_danish_7" />
+   <Hero id="lord_danish_7b" spouse="Hero.lord_danish_7a" faction="Faction.clan_danish_7" />
+<!--
+   <Hero id="lord_danish_8a" spouse="Hero.lord_danish_8b" faction="Faction.clan_danish_8" />
+   <Hero id="lord_danish_8b" spouse="Hero.lord_danish_8a" faction="Faction.clan_danish_8" />
+
+   <Hero id="lord_danish_9a" spouse="Hero.lord_danish_9b" faction="Faction.clan_danish_9" />
+   <Hero id="lord_danish_9b" spouse="Hero.lord_danish_9a" faction="Faction.clan_danish_9" />
+
+   <Hero id="lord_danish_10a" spouse="Hero.lord_danish_10b" faction="Faction.clan_danish_10" />
+   <Hero id="lord_danish_10b" spouse="Hero.lord_danish_10a" faction="Faction.clan_danish_10" />   
+-->
+</Heroes>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+   <Hero id="lord_armenian_1a" spouse="Hero.lord_armenian_1b" faction="Faction.clan_armenian_1" text="{=lord_armenian_1a.text}Thoros I was the third lord of Armenian Cilicia. Thoros was the elder son of Constantine I, and it is likely that his mother was the great-granddaughter of Bardas Phokas. His alliance with the leaders of the First Crusade helped him rule his feudal holdings with commanding authority. Thoros ejected the Byzantine garrisons from the fortifications at Anazarbus and Sis, making the latter his capital. He was continually plagued by the nomadic Turks who were harassing him from the north, but was consitently able to drive them back." />  
+   <Hero id="lord_armenian_1b" spouse="Hero.lord_armenian_1a" faction="Faction.clan_armenian_1" />
+   <Hero id="lord_armenian_1c" spouse="Hero.lord_armenian_1d" faction="Faction.clan_armenian_1" />
+   <Hero id="lord_armenian_1d" spouse="Hero.lord_armenian_1c" faction="Faction.clan_armenian_1" />
+   
+   <Hero id="lord_armenian_2a" spouse="Hero.lord_armenian_2b" faction="Faction.clan_armenian_2" />
+   <Hero id="lord_armenian_2b" spouse="Hero.lord_armenian_2a" faction="Faction.clan_armenian_2" />
+   <Hero id="lord_armenian_2c" father="Hero.lord_armenian_2a" mother="Hero.lord_armenian_2b" faction="Faction.clan_armenian_2" />
+   <Hero id="lord_armenian_2d" father="Hero.lord_armenian_2a" mother="Hero.lord_armenian_2b" faction="Faction.clan_armenian_2" />
+   
+   <Hero id="lord_armenian_3a" spouse="Hero.lord_armenian_3b" faction="Faction.clan_armenian_3" />
+   <Hero id="lord_armenian_3b" spouse="Hero.lord_armenian_3a" faction="Faction.clan_armenian_3" />
+   
+   <Hero id="lord_armenian_4a" spouse="Hero.lord_armenian_4b" faction="Faction.clan_armenian_4" />
+   <Hero id="lord_armenian_4b" spouse="Hero.lord_armenian_4a" faction="Faction.clan_armenian_4" />
+   
+   <Hero id="lord_armenian_5a" spouse="Hero.lord_armenian_5b" faction="Faction.clan_armenian_5" />
+   <Hero id="lord_armenian_5b" spouse="Hero.lord_armenian_5a" faction="Faction.clan_armenian_5" />
+   
+   </Heroes>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+   <Hero id="lord_georgian_1a" spouse="Hero.lord_georgian_1b" faction="Faction.clan_georgian_1" />
+   <Hero id="lord_georgian_1b" spouse="Hero.lord_georgian_1a" faction="Faction.clan_georgian_1" /> 
+   <Hero id="lord_georgian_1c" father="Hero.lord_georgian_1a" mother="Hero.lord_georgian_1b" faction="Faction.clan_georgian_1" />
+   <Hero id="lord_georgian_1d" father="Hero.lord_georgian_1a" mother="Hero.lord_georgian_1b" faction="Faction.clan_georgian_1" />  
+
+   <Hero id="lord_georgian_2a" spouse="Hero.lord_georgian_2b" faction="Faction.clan_georgian_2" />
+   <Hero id="lord_georgian_2b" spouse="Hero.lord_georgian_2a" faction="Faction.clan_georgian_2" />
+   <Hero id="lord_georgian_2c" father="Hero.lord_georgian_2a" mother="Hero.lord_georgian_2b" faction="Faction.clan_georgian_2" />  
+
+   <Hero id="lord_georgian_3a" spouse="Hero.lord_georgian_3b" faction="Faction.clan_georgian_3" />
+   <Hero id="lord_georgian_3b" spouse="Hero.lord_georgian_3a" faction="Faction.clan_georgian_3" />  
+
+   <Hero id="lord_georgian_4a" spouse="Hero.lord_georgian_4b" faction="Faction.clan_georgian_4" />
+   <Hero id="lord_georgian_4b" spouse="Hero.lord_georgian_4a" faction="Faction.clan_georgian_4" />  
+
+   <Hero id="lord_georgian_5a" spouse="Hero.lord_georgian_5b" faction="Faction.clan_georgian_5" />
+   <Hero id="lord_georgian_5b" spouse="Hero.lord_georgian_5a" faction="Faction.clan_georgian_5" /> 
+   
+   </Heroes>

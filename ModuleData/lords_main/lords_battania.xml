@@ -1,0 +1,1092 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<NPCCharacters>
+
+	<NPCCharacter id="lord_irish_1a"
+				  name="{=Murtaugh}Murtaugh"
+				  age="50"
+				  voice="softspoken"
+				  is_female="false"
+				  default_group="Cavalry"
+				  is_hero="true"
+				  culture="Culture.battania"
+				  occupation="Lord">
+	    <face>
+<BodyProperties version="4" age="22.14" weight="0.5" build="0.5"  key="000000054000244E79766434475CDCBA43EE866255A096777441DA49838B604600C776030CA7B7A500000000000000000000000000000000000000003D9C0002"  />
+
+		</face>
+		<skills>
+<skill id="Engineering" value="200" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="300" />
+<skill id="Crafting" value="150" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="275" />
+		</skills>
+		<Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="-2" />
+		</Traits>
+		<Equipments>
+          <EquipmentRoster />
+          <EquipmentSet id="battania_king" />
+          <EquipmentSet id="battania_king" civilian="true" />
+        </Equipments>
+	</NPCCharacter>
+	
+  <NPCCharacter id="lord_irish_1b"
+                name="{=Derb Forgaill}Derb Forgaill"
+                age="40"
+                voice="softspoken"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="28" weight="0.5" build="0.5"  key="000000054000200D79766434475CDCBAC34E866255A096777441DA49838BF6A50077760307A7B7A500000000000000000000000000000000000000003CFC0003"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="battania_queen" />
+      <EquipmentSet id="battania_queen"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+    <NPCCharacter id="lord_irish_1c"
+				  name="{=Domnall Gerrlámhach}Domnall Gerrlámhach"
+				  age="25"
+				  voice="softspoken"
+				  is_female="false"
+				  default_group="Cavalry"
+				  is_hero="true"
+				  culture="Culture.battania"
+				  occupation="Lord">
+	    <face>
+<BodyProperties version="4" age="22.14" weight="0.5" build="0.5"  key="000000054000234E79766434475CDCBA43EE866255A096777441DA49838B604600C776030CA7B7A500000000000000000000000000000000000000003D9C0002"  />
+		</face>
+		<skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="200" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="175" />
+		</skills>
+		<Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="2" />
+		</Traits>
+		<Equipments>
+          <EquipmentRoster />
+          <EquipmentSet id="battania_lord" />
+          <EquipmentSet id="battania_lord" civilian="true" />
+        </Equipments>
+	</NPCCharacter>
+	
+  <NPCCharacter id="lord_irish_1d"
+                name="{=Blathmuine}Blathmuine"
+                age="18"
+                voice="softspoken"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.14" weight="0.5" build="0.5"  key="000000000000200E79766434475CDCBA43EE866255A096777441DA49838B60460097760309A7B7A500000000000000000000000000000000000000003D3C0003"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="battania_lady" />
+      <EquipmentSet id="battania_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+<NPCCharacter id="lord_irish_2a"
+				  name="{=Duinn Sléibe}Duinn Sléibe"
+				  age="66"
+				  voice="softspoken"
+				  is_female="false"
+				  default_group="Cavalry"
+				  is_hero="true"
+				  culture="Culture.battania"
+				  occupation="Lord">
+	    <face>
+<BodyProperties version="4" age="30" weight="0.2061" build="0.1373"  key="000A740FC01419C2BBE24C87D1893550A258986978CC688B7986A779C76F366C00D236030D6CD9A700000000000000000000000000000000000000003DA47042"  />
+		</face>
+		<skills>
+<skill id="Engineering" value="250" />
+<skill id="Medicine" value="175" />
+<skill id="Leadership" value="250" />
+<skill id="Steward" value="250" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="225" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="275" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="225" />
+		</skills>
+		<Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="-1" />
+		</Traits>
+		<Equipments>
+          <EquipmentRoster />
+          <EquipmentSet id="battania_lord" />
+          <EquipmentSet id="battania_lord" civilian="true" />
+        </Equipments>
+	</NPCCharacter>
+	
+  <NPCCharacter id="lord_irish_2b"
+                name="{=Caitlín}Caitlín"
+                age="45"
+                voice="softspoken"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="23" weight="0.2061" build="0.1373"  key="000A740FC014200DBBE24C87D1893550A258986978CC688B7986A779C76F366C00D236030D6CD9A700000000000000000000000000000000000000003DA40003"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="25" />
+<skill id="Medicine" value="175" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="25" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="battania_lady" />
+      <EquipmentSet id="battania_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+	
+    <NPCCharacter id="lord_irish_3a"
+				  name="{=Domnall}Domnall"
+				  age="40"
+				  voice="softspoken"
+				  is_female="false"
+				  default_group="Cavalry"
+				  is_hero="true"
+				  culture="Culture.battania"
+				  occupation="Lord">
+	    <face>
+<BodyProperties version="4" age="22.6" weight="0.3972" build="0.6431"  key="000D500F00581042C5985627C5493576D6859BB41B93847B6B5A9886CC895677008A66030874B6D600000000000000000000000000000000000000003D1C7002"  />
+		</face>
+		<skills>
+<skill id="Engineering" value="225" />
+<skill id="Medicine" value="225" />
+<skill id="Leadership" value="300" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="175" />
+		</skills>
+		<Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="0" />
+		</Traits>
+		<Equipments>
+          <EquipmentRoster />
+          <EquipmentSet id="battania_lord" />
+          <EquipmentSet id="battania_lord" civilian="true" />
+        </Equipments>
+	</NPCCharacter>
+	
+  <NPCCharacter id="lord_irish_3b"
+                name="{=Maeve}Maeve"
+                age="30"
+                voice="softspoken"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.6" weight="0.3073" build="0.5645"  key="00087C06002C1002849723C69369898A4DDE99446AA9471B8887B4C83872D584007856030776772A000000000000000000000000000000000000000020DC20C3"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="150" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="25" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="battania_lady" />
+      <EquipmentSet id="battania_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_irish_4a"
+                name="{=Donnchad}Donnchad"
+                age="30"
+                voice="earnest"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+      <BodyProperties version="4"
+                      weight="0.6005"
+                      build="0.6567"
+                      key="00052807000004432871092255527C67584A76DC34C1D85475798E598229351302DA90240D68175300000000000000000000000000000000000000006FC02082" />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="300" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="200" />
+<skill id="Roguery" value="300" />
+<skill id="Scouting" value="225" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="275" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="300" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="battania_lord" />
+      <EquipmentSet id="battania_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>   
+  
+  <NPCCharacter id="lord_irish_4b"
+                name="{=Énna}Énna"
+                age="27"
+                voice="softspoken"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.14" weight="0.5" build="0.5"  key="00000000000030017992878DAC56996943EE866255A096777441DA49838B60460097760309A7B7A500000000000000000000000000000000000000003D3C0003"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="25" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="battania_lady" />
+      <EquipmentSet id="battania_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_irish_5a"
+                name="{=Domnall}Domnall"
+                age="25"
+                voice="earnest"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.14" weight="0.5" build="0.5"  key="000000000000234E7992878DAC56996943EE866255A096777441DA49838B604600B776030BA7B7A500000000000000000000000000000000000000003D640002"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="50" />
+<skill id="Roguery" value="225" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="150" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="275" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="175" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="battania_lord" />
+      <EquipmentSet id="battania_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>   
+  
+  <NPCCharacter id="lord_irish_5b"
+                name="{=Mór ingen}Mór ingen"
+                age="20"
+                voice="softspoken"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.14" weight="0.5" build="0.5"  key="0000000D0000100B799C623BC88C3E5743EE866255A096777441DA49838B604600B776030BA7B7A500000000000000000000000000000000000000003D640003"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+</skills>
+    <Traits>
+
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="battania_lady" />
+      <EquipmentSet id="battania_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_irish_6a"
+                name="{=Ruaidrí}Ruaidrí"
+                age="50"
+                voice="earnest"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.05" weight="0.5" build="0.5"  key="0000000540002003797C643B1C899A8A9B68866255A096774D4951EDD869B4C500777603078D6B7300000000000000000000000000000000000000003CFC0002"  />
+    </face>
+<skills>
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="200" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="275" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="175" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="0" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="battania_lord" />
+      <EquipmentSet id="battania_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>   
+  
+  <NPCCharacter id="lord_irish_6b"
+                name="{=Mór Ní}Mór Ní"
+                age="45"
+                voice="softspoken"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.05" weight="0.4329" build="0.3611"  key="000500000000300A79289A54D6A523853655866255A0967792765729795A59B90075660307C4875600000000000000000000000000000000000000003CEC0083"  />
+    </face>
+<skills>
+<skill id="Engineering" value="25" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="150" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="0" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="battania_lady" />
+      <EquipmentSet id="battania_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter> 
+
+  <NPCCharacter id="lord_irish_6c"
+                name="{=Domnall}Domnall"
+                age="25"
+                voice="earnest"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.05" weight="0.5" build="0.5"  key="0000000540002003797C643B1C899A8A9B68866255A096774D4951EDD869B4C500777603078D6B7300000000000000000000000000000000000000003CFC0002"  />
+    </face>
+<skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="50" />
+<skill id="Scouting" value="50" />
+<skill id="Tactics" value="225" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="150" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="battania_lord" />
+      <EquipmentSet id="battania_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+  <!--
+  <NPCCharacter id="lord_irish_7a"
+                name="{=Brian}Brian"
+                age="31"
+                voice="earnest"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.05" weight="0.5" build="0.5"  key="000000078000210679496C8895A295679B68866255A096774D4951EDD869B4C500A776030A8D6B7300000000000000000000000000000000000000003D440002"  />
+    </face>
+<skills>
+<skill id="Leadership" value="42" />
+<skill id="Scouting" value="48" />
+<skill id="Tactics" value="116" />
+<skill id="Athletics" value="72" />
+<skill id="Riding" value="19" />
+<skill id="Throwing" value="199" />
+<skill id="Crossbow" value="52" />
+<skill id="Bow" value="31" />
+<skill id="Polearm" value="169" />
+<skill id="TwoHanded" value="51" />
+<skill id="OneHanded" value="181" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="battania_lord" />
+      <EquipmentSet id="battania_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>   
+  
+  <NPCCharacter id="lord_irish_7b"
+                name="{=Síomha}Síomha"
+                age="29"
+                voice="softspoken"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.05" weight="0.4329" build="0.3611"  key="00050007800020077985DC98763851841975866255A0967798A45B73765B7D8B0075660307B968B600000000000000000000000000000000000000003CEC00C3"  />
+    </face>
+<skills>
+<skill id="Engineering" value="62" />
+<skill id="Medicine" value="73" />
+<skill id="Leadership" value="61" />
+<skill id="Steward" value="44" />
+<skill id="Trade" value="5" />
+<skill id="Charm" value="94" />
+<skill id="Roguery" value="76" />
+<skill id="Scouting" value="1" />
+<skill id="Crafting" value="77" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="battania_lady" />
+      <EquipmentSet id="battania_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+  
+  <NPCCharacter id="lord_irish_8a"
+                name="{=Tadhg}Tadhg"
+                age="37"
+                voice="earnest"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.05" weight="0.5" build="0.5"  key="00000007800003497986425537C2659D9564866255A0967796475ABDC29B5D6800A776030A84567B00000000000000000000000000000000000000003D440142"  />
+    </face>
+<skills>
+<skill id="Leadership" value="124" />
+<skill id="Scouting" value="28" />
+<skill id="Tactics" value="15" />
+<skill id="Athletics" value="66" />
+<skill id="Riding" value="177" />
+<skill id="Throwing" value="197" />
+<skill id="Crossbow" value="186" />
+<skill id="Bow" value="18" />
+<skill id="Polearm" value="67" />
+<skill id="TwoHanded" value="19" />
+<skill id="OneHanded" value="144" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="battania_lord" />
+      <EquipmentSet id="battania_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>   
+  
+  <NPCCharacter id="lord_irish_8b"
+                name="{=Deirdre}Deirdre"
+                age="32"
+                voice="softspoken"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.05" weight="0.4329" build="0.3611"  key="0005000980002004791465A5B9A83366D958866255A09677EB673B749BB5573A007566030783534300000000000000000000000000000000000000003CEC0103"  />
+    </face>
+<skills>
+<skill id="Engineering" value="28" />
+<skill id="Medicine" value="98" />
+<skill id="Leadership" value="78" />
+<skill id="Steward" value="19" />
+<skill id="Trade" value="30" />
+<skill id="Charm" value="85" />
+<skill id="Roguery" value="72" />
+<skill id="Scouting" value="21" />
+<skill id="Crafting" value="63" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="battania_lady" />
+      <EquipmentSet id="battania_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+  
+  <NPCCharacter id="lord_irish_9a"
+                name="{=Gilla Patráic Ruadh}Gilla Patráic Ruadh"
+                age="45"
+                voice="earnest"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.05" weight="0.5" build="0.5"  key="0000000B8000038F7986425537C2659D9564866255A0967796475ABDC29B5D6800A776030A84567B00000000000000000000000000000000000000003D440142"  />
+    </face>
+<skills>
+<skill id="Leadership" value="176" />
+<skill id="Scouting" value="72" />
+<skill id="Tactics" value="170" />
+<skill id="Athletics" value="95" />
+<skill id="Riding" value="195" />
+<skill id="Throwing" value="10" />
+<skill id="Crossbow" value="135" />
+<skill id="Bow" value="194" />
+<skill id="Polearm" value="14" />
+<skill id="TwoHanded" value="43" />
+<skill id="OneHanded" value="26" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="battania_lord" />
+      <EquipmentSet id="battania_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>   
+  
+  <NPCCharacter id="lord_irish_9b"
+                name="{=Rathnait}Rathnait"
+                age="32"
+                voice="softspoken"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.05" weight="0.4329" build="0.3611"  key="0005000B80000002797823A3A18698D69564866255A0967796475ABDC29B5D68007566030784567B00000000000000000000000000000000000000003CEC0103"  />
+    </face>
+<skills>
+<skill id="Engineering" value="96" />
+<skill id="Medicine" value="96" />
+<skill id="Leadership" value="66" />
+<skill id="Steward" value="68" />
+<skill id="Trade" value="47" />
+<skill id="Charm" value="17" />
+<skill id="Roguery" value="8" />
+<skill id="Scouting" value="58" />
+<skill id="Crafting" value="39" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="battania_lady" />
+      <EquipmentSet id="battania_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+  
+  <NPCCharacter id="lord_irish_10a"
+                name="{=Domnall}Domnall"
+                age="52"
+                voice="earnest"
+                default_group="Cavalry"
+                is_hero="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.05" weight="0.5" build="0.5"  key="000000020000341C798856C73D3665D69564866255A0967796475ABDC29B5D6800A776030A84567B00000000000000000000000000000000000000003D440142"  />
+    </face>
+<skills>
+<skill id="Leadership" value="143" />
+<skill id="Scouting" value="164" />
+<skill id="Tactics" value="126" />
+<skill id="Athletics" value="34" />
+<skill id="Riding" value="168" />
+<skill id="Throwing" value="93" />
+<skill id="Crossbow" value="9" />
+<skill id="Bow" value="28" />
+<skill id="Polearm" value="194" />
+<skill id="TwoHanded" value="108" />
+<skill id="OneHanded" value="166" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="1" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="battania_lord" />
+      <EquipmentSet id="battania_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>   
+  
+  <NPCCharacter id="lord_irish_10b"
+                name="{=Gráinne}Gráinne"
+                age="48"
+                voice="softspoken"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.battania"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.05" weight="0.4329" build="0.3611"  key="0005000200003015798856C73D3665D69564866255A0967796475ABDC29B5D68007566030784567B00000000000000000000000000000000000000003CEC0103"  />
+    </face>
+<skills>
+<skill id="Engineering" value="45" />
+<skill id="Medicine" value="72" />
+<skill id="Leadership" value="46" />
+<skill id="Steward" value="92" />
+<skill id="Trade" value="49" />
+<skill id="Charm" value="18" />
+<skill id="Roguery" value="51" />
+<skill id="Scouting" value="35" />
+<skill id="Crafting" value="1" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="1" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="battania_lady" />
+      <EquipmentSet id="battania_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+-->
+</NPCCharacters>

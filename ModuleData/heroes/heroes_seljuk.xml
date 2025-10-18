@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+  <Hero id="lord_seljuk_1a" spouse="Hero.lord_seljuk_1b" faction="Faction.clan_seljuk_1" text="{=lord_seljuk_1a.text}Berkyaruq was the fifth sultan of the Seljuk Empire from 1094 to 1105. The son and successor of Malik-Shah I, he reigned during the opening stages of the decline and fragmentation of the empire, which marked the rise of Turkoman atabegates and principalities, which would eventually stretch from Kirman to Anatolia and Syria. His reign was marked by internal strife, mainly against other Seljuk princes. By his death in 1105, his authority had largely vanished. His infant son Malik-Shah II briefly succeeded him, until he was killed by Berkyaruq's half-brother and rival Muhammad I Tapar." />
+  <Hero id="lord_seljuk_1b" spouse="Hero.lord_seljuk_1a" faction="Faction.clan_seljuk_1" />
+  <Hero id="lord_seljuk_1c" father="Hero.lord_seljuk_1a" mother="Hero.lord_seljuk_1b" faction="Faction.clan_seljuk_1" />
+  <Hero id="lord_seljuk_1e" spouse="Hero.lord_seljuk_1f" faction="Faction.clan_seljuk_1" />
+  <Hero id="lord_seljuk_1f" spouse="Hero.lord_seljuk_1e" faction="Faction.clan_seljuk_1" />
+  <Hero id="lord_seljuk_1g" spouse="Hero.lord_seljuk_1h" faction="Faction.clan_seljuk_1" />
+  <Hero id="lord_seljuk_1h" spouse="Hero.lord_seljuk_1g" faction="Faction.clan_seljuk_1" />
+  <Hero id="lord_seljuk_1i" spouse="Hero.lord_seljuk_1j" faction="Faction.clan_seljuk_1" />
+  <Hero id="lord_seljuk_1j" spouse="Hero.lord_seljuk_1i" faction="Faction.clan_seljuk_1" />
+  
+  <Hero id="lord_seljuk_2a" spouse="Hero.lord_seljuk_2b" faction="Faction.clan_seljuk_2" />
+  <Hero id="lord_seljuk_2b" spouse="Hero.lord_seljuk_2a" faction="Faction.clan_seljuk_2" />
+  
+  <Hero id="lord_seljuk_3a" spouse="Hero.lord_seljuk_3b" faction="Faction.clan_seljuk_3" />
+  <Hero id="lord_seljuk_3b" spouse="Hero.lord_seljuk_3a" faction="Faction.clan_seljuk_3" />
+  
+  <Hero id="lord_seljuk_4a" spouse="Hero.lord_seljuk_4b" faction="Faction.clan_seljuk_4" />
+  <Hero id="lord_seljuk_4b" spouse="Hero.lord_seljuk_4a" faction="Faction.clan_seljuk_4" />
+  
+  <Hero id="lord_seljuk_5a" spouse="Hero.lord_seljuk_5b" faction="Faction.clan_seljuk_5" />
+  <Hero id="lord_seljuk_5b" spouse="Hero.lord_seljuk_5a" faction="Faction.clan_seljuk_5" />
+  
+  <Hero id="lord_seljuk_6a" spouse="Hero.lord_seljuk_6b" faction="Faction.clan_seljuk_6" />
+  <Hero id="lord_seljuk_6b" spouse="Hero.lord_seljuk_6a" faction="Faction.clan_seljuk_6" />
+  
+  <Hero id="lord_seljuk_7a" spouse="Hero.lord_seljuk_7b" faction="Faction.clan_seljuk_7" />
+  <Hero id="lord_seljuk_7b" spouse="Hero.lord_seljuk_7a" faction="Faction.clan_seljuk_7" />
+<!--  
+  <Hero id="lord_seljuk_8a" spouse="Hero.lord_seljuk_8b" faction="Faction.clan_seljuk_8" />
+  <Hero id="lord_seljuk_8b" spouse="Hero.lord_seljuk_8a" faction="Faction.clan_seljuk_8" />
+  <Hero id="lord_seljuk_8c" father="Hero.lord_seljuk_8a" mother="Hero.lord_seljuk_8b" faction="Faction.clan_seljuk_8" />
+-->  
+  <Hero id="lord_seljuk_9a" spouse="Hero.lord_seljuk_9b" faction="Faction.clan_seljuk_9" />
+  <Hero id="lord_seljuk_9b" spouse="Hero.lord_seljuk_9a" faction="Faction.clan_seljuk_9" />
+  <Hero id="lord_seljuk_9c" father="Hero.lord_seljuk_9a" mother="Hero.lord_seljuk_9b" faction="Faction.clan_seljuk_9" />
+  
+  <Hero id="lord_seljuk_10a" spouse="Hero.lord_seljuk_10b" faction="Faction.clan_seljuk_10" />
+  <Hero id="lord_seljuk_10b" spouse="Hero.lord_seljuk_10a" faction="Faction.clan_seljuk_10" />
+  <Hero id="lord_seljuk_10c" father="Hero.lord_seljuk_10a" mother="Hero.lord_seljuk_10b" faction="Faction.clan_seljuk_10" />
+  <Hero id="lord_seljuk_10d" faction="Faction.clan_seljuk_10" />
+
+  <Hero id="lord_seljuk_11a" spouse="Hero.lord_seljuk_11b" faction="Faction.clan_seljuk_11" />
+  <Hero id="lord_seljuk_11b" spouse="Hero.lord_seljuk_11a" faction="Faction.clan_seljuk_11" />
+  
+  <Hero id="lord_seljuk_12a" spouse="Hero.lord_seljuk_12b" faction="Faction.clan_seljuk_12" />
+  <Hero id="lord_seljuk_12b" spouse="Hero.lord_seljuk_12a" faction="Faction.clan_seljuk_12" />
+  
+  <Hero id="lord_seljuk_13a" spouse="Hero.lord_seljuk_13b" faction="Faction.clan_seljuk_13" />
+  <Hero id="lord_seljuk_13b" spouse="Hero.lord_seljuk_13a" faction="Faction.clan_seljuk_13" />
+  <Hero id="lord_seljuk_13c" spouse="Hero.lord_seljuk_13d" faction="Faction.clan_seljuk_13" />
+  <Hero id="lord_seljuk_13d" spouse="Hero.lord_seljuk_13c" faction="Faction.clan_seljuk_13" />
+  <Hero id="lord_seljuk_13e" father="Hero.lord_seljuk_13c" mother="Hero.lord_seljuk_13d" faction="Faction.clan_seljuk_13" /> 
+ 
+  <Hero id="lord_seljuk_14a" spouse="Hero.lord_seljuk_14b" faction="Faction.clan_seljuk_14" />
+  <Hero id="lord_seljuk_14b" spouse="Hero.lord_seljuk_14a" faction="Faction.clan_seljuk_14" />
+  <Hero id="lord_seljuk_14c" father="Hero.lord_seljuk_14a" mother="Hero.lord_seljuk_14b" faction="Faction.clan_seljuk_14" /> 
+ 
+   </Heroes>

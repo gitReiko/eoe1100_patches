@@ -1,0 +1,967 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<NPCCharacters> 
+
+  <NPCCharacter id="lord_swedish_1a"
+                name="{=Inge the Elder}Inge the Elder"
+                default_group="Cavalry"
+                age="60"
+                voice="softspoken"
+                is_hero="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+  <BodyProperties version="4" age="22.21" weight="0.6557" build="0.6004"  key="00239802008821892481994A8B878639B3D99614C48A94286877964B74D858550099A603098235C40000000000000000000000000000000000000000533420C2"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="250" />
+<skill id="Medicine" value="200" />
+<skill id="Leadership" value="275" />
+<skill id="Steward" value="300" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="225" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="175" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_king" />
+      <EquipmentSet id="sturgia_king"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_swedish_1b"
+                name="{=Helena}Helena"
+                age="40"
+                voice="curt"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+  <BodyProperties version="4" age="22.21" weight="0.6557" build="0.6004"  key="00089802008810012481994A8B878639B3D99614C48A94286877964B74D858550099A603098235C40000000000000000000000000000000000000000533440C3"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="0" />
+<skill id="Tactics" value="25" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="150" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="0" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_queen" />
+      <EquipmentSet id="sturgia_queen"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_swedish_2a"
+                name="{=Filip}Filip"
+                default_group="Cavalry"
+                age="50"
+                voice="softspoken"
+                is_hero="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+   <BodyProperties version="4" age="22.21" weight="0.2787" build="0.4532"  key="0005780140FC14C52996DD292A9AAB83B96886A48B8577C6778776594A9D8A5A00A746030A547BA30000000000000000000000000000000000000000535C2002"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="225" />
+<skill id="Leadership" value="300" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="275" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lord" />
+      <EquipmentSet id="sturgia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_swedish_2b"
+                name="{=Ingegerd}Ingegerd"
+                age="54"
+                voice="curt"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+  <BodyProperties version="4" age="22.21" weight="0.2787" build="0.4532"  key="0005780140FC10012996DD292A9AAB83B96886A48B8577C6778776594A9D8A5A00A746030A547BA30000000000000000000000000000000000000000535C40C3"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lady" />
+      <EquipmentSet id="sturgia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_swedish_3a"
+                name="{=Sverker the Elder}Sverker the Elder"
+                default_group="Cavalry"
+                age="39"
+                voice="softspoken"
+                is_hero="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+ <BodyProperties version="4" age="22.21" weight="0.0682" build="0.6028"  key="001078054088060E76C4DCB74859776555480BB66548B8B37A493285359D51870089160308E77DE50000000000000000000000000000000000000000530C2102"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="200" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="300" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="300" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lord" />
+      <EquipmentSet id="sturgia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_swedish_3b"
+                name="{=Ulfhild}Ulfhild"
+                age="35"
+                voice="curt"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+ <BodyProperties version="4" age="22.21" weight="0.6462" build="0.4301"  key="0013780280CC200FA5799CB4C397B369C4687B567598B8289577B76A89EA85660056A60305AB368D000000000000000000000000000000000000000034A40083"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="75" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="150" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="25" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lady" />
+      <EquipmentSet id="sturgia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_swedish_4a"
+                name="{=Måns}Måns"
+                default_group="Cavalry"
+                age="31"
+                voice="softspoken"
+                is_hero="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.21" weight="0.3707" build="0.8586"  key="0002780AC014051A277DCA9B7A6E8B479B8878A676279A78A749C9764683848500BD66030B8386980000000000000000000000000000000000000000356C2042"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="300" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="300" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="200" />
+<skill id="OneHanded" value="300" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lord" />
+      <EquipmentSet id="sturgia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_swedish_4b"
+                name="{=Anja Grimaldi}Anja Grimaldi"
+                age="25"
+                voice="curt"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+  <BodyProperties version="4" age="22.21" weight="0.3707" build="0.8586"  key="0002780AC014200F277DCA9B7A6E8B479B8878A676279A78A749C97646838485009D660309838698000000000000000000000000000000000000000035340083"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="0" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lady" />
+      <EquipmentSet id="sturgia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_swedish_5a"
+                name="{=Ragnvald}Ragnvald"
+                default_group="Cavalry"
+                age="21"
+                voice="softspoken"
+                is_hero="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+ <BodyProperties version="4" age="22.21" weight="0.557" build="0.6518"  key="001368054088388658CA9AB8A46C75A759784775386BAAA67D14481B7C3B9A57008A860308A4C695000000000000000000000000000000000000000038FC0002"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="150" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lord" />
+      <EquipmentSet id="sturgia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_swedish_5b"
+                name="{=Maria}Maria"
+                age="20"
+                voice="curt"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+  <BodyProperties version="4" age="22.21" weight="0.557" build="0.6518"  key="001368054088200F58CA9AB8A46C75A759784775386BAAA67D14481B7C3B9A57008A860308A4C695000000000000000000000000000000000000000038FC0083"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="0" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="225" />
+<skill id="Charm" value="225" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="25" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lady" />
+      <EquipmentSet id="sturgia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_swedish_6a"
+                name="{=Awair}Awair"
+                default_group="Cavalry"
+                age="25"
+                voice="softspoken"
+                is_hero="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.15" weight="0.5394" build="0.5162"  key="00052C02800024037D2246B3B397A93962A888AA1544C7355463A78B96D7996B00988603097847C500000000000000000000000000000000000000003D244082"  />
+    </face>
+<skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="50" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="175" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="250" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="-2" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lord" />
+      <EquipmentSet id="sturgia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_swedish_6b"
+                name="{=Karin}Karin"
+                age="22"
+                voice="curt"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.15" weight="0.4699" build="0.4398"  key="00052C02800030017D2246B3B397A93962A888AA1544C7355463A78B96D7996B00777603077847C500000000000000000000000000000000000000003CF440C3"  />
+    </face>
+<skills>
+<skill id="Engineering" value="0" />
+<skill id="Medicine" value="275" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="25" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="-2" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lady" />
+      <EquipmentSet id="sturgia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_swedish_7a"
+                name="{=Folke the Fat}Folke the Fat"
+                default_group="Cavalry"
+                age="45"
+                voice="softspoken"
+                is_hero="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.15" weight="1" build="0.5162"  key="00052C0FC00024027D2246B3B397A93962A888AA1544C7355463A78B96D7996B0098F603097847C500000000000000000000000000000000000000003D244082"  />
+    </face>
+<skills>
+<skill id="Engineering" value="225" />
+<skill id="Medicine" value="175" />
+<skill id="Leadership" value="300" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="225" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="300" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="300" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="275" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lord" />
+      <EquipmentSet id="sturgia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_swedish_7b"
+                name="{=Ingred}Ingred"
+                age="35"
+                voice="curt"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.15" weight="0.4699" build="0.4398"  key="00052C040000300B7D2246B3B397A9395CD988AA1544C735E983678237D579D7007776030758848500000000000000000000000000000000000000003CF44103"  />
+    </face>
+<skills>
+<skill id="Engineering" value="25" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="75" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="225" />
+<skill id="Scouting" value="25" />
+<skill id="Tactics" value="25" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lady" />
+      <EquipmentSet id="sturgia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+<!--
+  <NPCCharacter id="lord_swedish_8a"
+                name="{=Ragnvaldr}Ragnvaldr"
+                default_group="Cavalry"
+                age="35"
+                voice="softspoken"
+                is_hero="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.15" weight="0.4537" build="0.588"  key="00052C0FC00023447D2246B3B397A93962A888AA1544C7355463A78B96D7996B00997603097847C500000000000000000000000000000000000000003D244082"  />
+    </face>
+<skills>
+<skill id="Leadership" value="55" />
+<skill id="Scouting" value="184" />
+<skill id="Tactics" value="141" />
+<skill id="Athletics" value="126" />
+<skill id="Riding" value="122" />
+<skill id="Throwing" value="70" />
+<skill id="Crossbow" value="43" />
+<skill id="Bow" value="184" />
+<skill id="Polearm" value="24" />
+<skill id="TwoHanded" value="189" />
+<skill id="OneHanded" value="194" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-2" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lord" />
+      <EquipmentSet id="sturgia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_swedish_8b"
+                name="{=Signe}Signe"
+                age="22"
+                voice="curt"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.15" weight="0.4699" build="0.4398"  key="00052C07800030047D7717633974977A849488AA1544C735E98367828489A976007776030758848500000000000000000000000000000000000000003CF44103"  />
+    </face>
+<skills>
+<skill id="Engineering" value="81" />
+<skill id="Medicine" value="20" />
+<skill id="Leadership" value="13" />
+<skill id="Steward" value="79" />
+<skill id="Trade" value="10" />
+<skill id="Charm" value="90" />
+<skill id="Roguery" value="96" />
+<skill id="Scouting" value="82" />
+<skill id="Crafting" value="19" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-2" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lady" />
+      <EquipmentSet id="sturgia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+  
+  <NPCCharacter id="lord_swedish_9a"
+                name="{=Jedvard Bonde}Jedvard Bonde"
+                default_group="Cavalry"
+                age="25"
+                voice="softspoken"
+                is_hero="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.15" weight="0.4537" build="0.588"  key="00052C060000240B7D2246B3B397A93962A888AA1544C7355463A78B96D7996B00997603097847C500000000000000000000000000000000000000003D244082"  />
+    </face>
+<skills>
+<skill id="Leadership" value="27" />
+<skill id="Scouting" value="183" />
+<skill id="Tactics" value="182" />
+<skill id="Athletics" value="54" />
+<skill id="Riding" value="167" />
+<skill id="Throwing" value="126" />
+<skill id="Crossbow" value="184" />
+<skill id="Bow" value="32" />
+<skill id="Polearm" value="9" />
+<skill id="TwoHanded" value="183" />
+<skill id="OneHanded" value="118" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="-2" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lord" />
+      <EquipmentSet id="sturgia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_swedish_9b"
+                name="{=Cecilia}Cecilia Svensdotter"
+                age="19"
+                voice="curt"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.15" weight="0.4699" build="0.4398"  key="00052C0FC00030037D7717633974977A849488AA1544C735E98367828489A976007776030758848500000000000000000000000000000000000000003CF44103"  />
+    </face>
+<skills>
+<skill id="Engineering" value="87" />
+<skill id="Medicine" value="63" />
+<skill id="Leadership" value="7" />
+<skill id="Steward" value="58" />
+<skill id="Trade" value="19" />
+<skill id="Charm" value="44" />
+<skill id="Roguery" value="81" />
+<skill id="Scouting" value="54" />
+<skill id="Crafting" value="68" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="-2" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lady" />
+      <EquipmentSet id="sturgia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+  
+  <NPCCharacter id="lord_swedish_10a"
+                name="{=Håkan}Håkan"
+                default_group="Cavalry"
+                age="30"
+                voice="softspoken"
+                is_hero="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.15" weight="0.4537" build="0.588"  key="00052C06000024447D2246B3B397A93962A888AA1544C7355463A78B96D7996B00997603097847C500000000000000000000000000000000000000003D244082"  />
+    </face>
+<skills>
+<skill id="Leadership" value="105" />
+<skill id="Scouting" value="79" />
+<skill id="Tactics" value="74" />
+<skill id="Athletics" value="91" />
+<skill id="Riding" value="62" />
+<skill id="Throwing" value="65" />
+<skill id="Crossbow" value="1" />
+<skill id="Bow" value="146" />
+<skill id="Polearm" value="172" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="141" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="0" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lord" />
+      <EquipmentSet id="sturgia_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+  <NPCCharacter id="lord_swedish_10b"
+                name="{=Karin}Karin"
+                age="25"
+                voice="curt"
+                default_group="Cavalry"
+                is_hero="true"
+                is_female="true"
+                culture="Culture.sturgia"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.15" weight="0.4699" build="0.4398"  key="00052C04000020077D5879C366A665BC849488AA1544C735E98367828489A976007776030758848500000000000000000000000000000000000000003CF44103"  />
+    </face>
+<skills>
+<skill id="Engineering" value="45" />
+<skill id="Medicine" value="32" />
+<skill id="Leadership" value="5" />
+<skill id="Steward" value="3" />
+<skill id="Trade" value="48" />
+<skill id="Charm" value="64" />
+<skill id="Roguery" value="78" />
+<skill id="Scouting" value="65" />
+<skill id="Crafting" value="57" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="0" />
+</Traits>
+    <Equipments>
+      <EquipmentRoster />
+      <EquipmentSet id="sturgia_lady" />
+      <EquipmentSet id="sturgia_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+-->
+</NPCCharacters>

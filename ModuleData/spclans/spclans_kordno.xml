@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Factions>
+
+   <Faction id="clan_kordno_1"
+       name="{=clan_kordno_1.name}Kordno Duchy"
+	   initial_home_settlement="Settlement.castle_kordno"  	   
+       tier="3"
+       is_noble="true"
+       owner="Hero.lord_kordno_1a"
+       culture="Culture.suzdalian"
+       super_faction="Kingdom.kordno"
+       banner_key="11.119.48.1836.1836.767.764.1.0.0.505.33.116.171.171.764.763.0.0.44.505.119.116.104.104.764.763.0.0.44.510.33.116.30.180.793.736.0.1.45.510.33.116.30.180.735.792.0.1.45.510.33.116.30.180.733.736.0.0.315.510.33.116.30.180.791.792.0.0.315.510.33.116.146.220.900.712.0.0.45.510.33.116.99.220.935.678.0.0.315.510.33.116.146.220.631.712.0.1.315.510.33.116.99.220.595.678.0.1.45.510.33.116.146.220.718.889.0.0.-135.510.33.116.99.220.682.923.0.0.135.510.33.116.146.220.811.887.0.1.135.510.33.116.99.220.847.921.0.1.225.510.33.116.146.220.894.812.0.1.135.510.33.116.146.220.634.812.0.0.225.510.33.116.170.220.715.630.0.1.135.510.33.116.70.220.687.574.0.0.225.510.33.116.170.220.814.630.0.0.225.510.33.116.70.220.843.574.0.1.135" text="{=clan_kordno_1.text}Representing the Kordno Duchy. The pattern of the banner is taken from the Vyatiches temple ring. The color is from the modern coat of arms of the city, which according to one version is Kordno." 
+       color="FF456dff" color2="FFefece5" 
+       />
+
+   <Faction id="clan_kordno_2"
+       name="{=clan_kordno_2.name}Zvenigorod Duchy"
+	   initial_home_settlement="Settlement.town_zvenigorod"  	   
+       tier="3"
+       is_noble="true"
+       owner="Hero.lord_kordno_2a"
+       culture="Culture.suzdalian"
+       super_faction="Kingdom.kordno"
+       banner_key="11.119.48.1836.1836.767.764.1.0.0.505.31.116.171.171.764.763.0.0.44.505.119.116.104.104.764.763.0.0.44.510.33.116.146.220.764.614.0.0.90.510.33.116.99.220.764.599.0.0.0.510.33.116.146.220.764.914.0.1.90.510.33.116.70.220.803.914.0.1.180.510.33.116.146.220.914.764.0.1.180.510.33.116.99.220.928.764.0.1.270.510.33.116.30.180.793.736.0.1.45.510.33.116.30.180.735.792.0.1.45.510.33.116.30.180.733.736.0.0.315.510.33.116.30.180.791.792.0.0.315.510.33.116.146.220.627.814.0.1.224.510.33.116.70.220.599.786.0.1.314" text="{=clan_kordno_2.text}Representing the Zvenigorod Duchy. The pattern of the banner is taken from the Vyatiches temple ring. The color is from the modern coat of arms of the city, which according to one version is Kordno." 
+       color="FFffd745" color2="FFefece5" 
+       />
+
+   <Faction id="clan_kordno_3"
+       name="{=clan_kordno_3.name}Serensk Duchy"
+	   initial_home_settlement="Settlement.town_serensk" 	   
+       tier="3"
+       is_noble="true"
+       owner="Hero.lord_kordno_3a"
+       culture="Culture.suzdalian"
+       super_faction="Kingdom.kordno"
+       banner_key="11.119.48.1836.1836.767.764.1.0.0.510.33.116.520.220.764.764.0.0.0.510.33.116.220.220.924.764.0.0.90.510.33.116.220.220.604.764.0.0.90.510.33.116.520.220.764.764.0.0.90.510.33.116.220.220.764.604.0.0.180.510.33.116.220.220.764.924.0.0.180" text="{=clan_kordno_3.text}Representing the Serensk Duchy. The pattern of the banner is taken from the Vyatiches temple ring. The color is from the modern coat of arms of the city, which according to one version is Kordno." 
+       color="FF456dff" color2="FFffd745" 
+       />
+
+   <Faction id="clan_kordno_4"
+       name="{=clan_kordno_4.name}Tula Duchy"
+	   initial_home_settlement="Settlement.castle_tula" 		   
+       tier="3"
+       is_noble="true"
+       owner="Hero.lord_kordno_4a"
+       culture="Culture.suzdalian"
+       super_faction="Kingdom.kordno"
+       banner_key="11.119.48.1836.1836.767.764.1.0.0.510.33.116.520.220.764.764.0.0.0.510.33.116.200.220.903.764.0.0.90.505.33.116.125.125.903.764.0.0.90.505.119.116.66.66.903.764.0.0.90.510.33.116.200.220.625.764.0.0.90.505.33.116.125.125.625.764.0.0.90.505.119.116.66.66.625.764.0.0.90.510.33.116.520.220.764.763.0.0.-91.510.33.116.200.220.763.902.0.0.-1.505.33.116.125.125.763.902.0.0.-1.505.119.116.66.66.763.902.0.0.-1.510.33.116.200.220.764.624.0.0.-1.505.33.116.125.125.764.624.0.0.-1.505.119.116.66.66.764.624.0.0.-1" text="{=clan_kordno_4.text}Representing the Tula Duchy. The clan coat of arms is a variation of the Baltic goddess Māra crosses. The color is from the modern coat of arms of the city, which according to one version is Kordno." 
+       color="FFffd745" color2="FF456dff" 
+       />
+
+   <Faction id="clan_kordno_5"
+       name="{=clan_kordno_5.name}Tarusa Duchy"
+	   initial_home_settlement="Settlement.castle_tarusa" 		   
+       tier="3"
+       is_noble="true"
+       owner="Hero.lord_kordno_5a"
+       culture="Culture.suzdalian"
+       super_faction="Kingdom.kordno"
+       banner_key="11.119.48.1836.1836.767.764.1.0.0.505.33.116.171.171.764.763.0.0.44.505.119.116.104.104.764.763.0.0.44.510.33.116.146.220.764.614.0.0.90.510.33.116.99.220.764.599.0.0.0.510.33.116.146.220.764.914.0.1.90.510.33.116.99.220.764.929.0.1.180.510.33.116.146.220.914.764.0.1.180.510.33.116.99.220.928.764.0.1.270.510.33.116.90.220.655.764.0.1.180.510.33.116.30.180.793.736.0.1.45.510.33.116.30.180.735.792.0.1.45.510.33.116.30.180.733.736.0.0.315.510.33.116.30.180.791.792.0.0.315" text="{=clan_kordno_5.text}Representing the Tarusa Duchy. The pattern of the banner is taken from the Vyatiches temple ring. The color is from the modern coat of arms of the city, which according to one version is Kordno." 
+       color="FFefece5" color2="FF456dff" 
+       />
+
+
+		   
+</Factions>

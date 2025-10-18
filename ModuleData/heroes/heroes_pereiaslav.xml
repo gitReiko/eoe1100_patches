@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+  <Hero id="lord_pereiaslav_1a" spouse="Hero.lord_pereiaslav_1g" faction="Faction.clan_pereiaslav_1" text="{=lord_pereiaslav_1a.text}todo" />
+  <Hero id="lord_pereiaslav_1b" faction="Faction.clan_pereiaslav_1"  />
+  <Hero id="lord_pereiaslav_1c" father="Hero.lord_pereiaslav_1a" mother="Hero.lord_pereiaslav_1b" faction="Faction.clan_pereiaslav_1" />
+  <Hero id="lord_pereiaslav_1d" father="Hero.lord_pereiaslav_1a" mother="Hero.lord_pereiaslav_1b" faction="Faction.clan_pereiaslav_1" />
+  <Hero id="lord_pereiaslav_1e" father="Hero.lord_pereiaslav_1a" mother="Hero.lord_pereiaslav_1b" faction="Faction.clan_pereiaslav_1" />
+  <Hero id="lord_pereiaslav_1f" father="Hero.lord_pereiaslav_1a" mother="Hero.lord_pereiaslav_1b" faction="Faction.clan_pereiaslav_1" />
+  <Hero id="lord_pereiaslav_1g" spouse="Hero.lord_pereiaslav_1a" faction="Faction.clan_pereiaslav_1"  />
+  <Hero id="lord_pereiaslav_1h" father="Hero.lord_pereiaslav_1a" mother="Hero.lord_pereiaslav_1g" faction="Faction.clan_pereiaslav_1" />
+  <Hero id="lord_pereiaslav_1i" faction="Faction.clan_pereiaslav_1"  />
+
+
+  <Hero id="lord_pereiaslav_2a" spouse="Hero.lord_pereiaslav_2b" faction="Faction.clan_pereiaslav_2" />
+  <Hero id="lord_pereiaslav_2b" spouse="Hero.lord_pereiaslav_2a" faction="Faction.clan_pereiaslav_2" />
+  <Hero id="lord_pereiaslav_2c" father="Hero.lord_pereiaslav_2a" mother="Hero.lord_pereiaslav_2b" faction="Faction.clan_pereiaslav_2" />
+  <Hero id="lord_pereiaslav_2d" father="Hero.lord_pereiaslav_2a" mother="Hero.lord_pereiaslav_2b" faction="Faction.clan_pereiaslav_2" />
+  <Hero id="lord_pereiaslav_2e" father="Hero.lord_pereiaslav_2a" mother="Hero.lord_pereiaslav_2b" faction="Faction.clan_pereiaslav_2" />
+  <Hero id="lord_pereiaslav_2f" father="Hero.lord_pereiaslav_2a" mother="Hero.lord_pereiaslav_2b" faction="Faction.clan_pereiaslav_2" />
+  <Hero id="lord_pereiaslav_2g" faction="Faction.clan_pereiaslav_2" />
+  <Hero id="lord_pereiaslav_2h" faction="Faction.clan_pereiaslav_2" />
+  <Hero id="lord_pereiaslav_2i" faction="Faction.clan_pereiaslav_2" />
+  
+
+  <Hero id="lord_pereiaslav_3a" father="Hero.lord_pereiaslav_1a" faction="Faction.clan_pereiaslav_3" />
+  <Hero id="lord_pereiaslav_3b" faction="Faction.clan_pereiaslav_3" />
+  <Hero id="lord_pereiaslav_3c" faction="Faction.clan_pereiaslav_3" />
+  <Hero id="lord_pereiaslav_3d" faction="Faction.clan_pereiaslav_3" />
+
+
+  <Hero id="lord_pereiaslav_4a" father="Hero.lord_pereiaslav_1a" faction="Faction.clan_pereiaslav_4" />
+  <Hero id="lord_pereiaslav_4b" faction="Faction.clan_pereiaslav_4" />
+  <Hero id="lord_pereiaslav_4c" faction="Faction.clan_pereiaslav_4" />
+  <Hero id="lord_pereiaslav_4d" faction="Faction.clan_pereiaslav_4" />
+  <Hero id="lord_pereiaslav_4e" faction="Faction.clan_pereiaslav_4" />
+
+
+  <Hero id="lord_pereiaslav_5a" faction="Faction.clan_pereiaslav_5" />
+  <Hero id="lord_pereiaslav_5b" spouse="Hero.lord_pereiaslav_5c" father="Hero.lord_pereiaslav_5a" faction="Faction.clan_pereiaslav_5" />
+  <Hero id="lord_pereiaslav_5c" spouse="Hero.lord_pereiaslav_5b" faction="Faction.clan_pereiaslav_5" />
+  <Hero id="lord_pereiaslav_5d" father="Hero.lord_pereiaslav_5b" mother="Hero.lord_pereiaslav_5c" faction="Faction.clan_pereiaslav_5" />
+
+
+  <Hero id="lord_pereiaslav_6a" faction="Faction.clan_pereiaslav_6" />
+  <Hero id="lord_pereiaslav_6b" spouse="Hero.lord_pereiaslav_6c" father="Hero.lord_pereiaslav_6a" faction="Faction.clan_pereiaslav_6" />
+  <Hero id="lord_pereiaslav_6c" spouse="Hero.lord_pereiaslav_6b" faction="Faction.clan_pereiaslav_6" />
+  <Hero id="lord_pereiaslav_6d" father="Hero.lord_pereiaslav_6a" faction="Faction.clan_pereiaslav_6" />
+
+
+  <Hero id="lord_pereiaslav_7a" spouse="Hero.lord_pereiaslav_7b" faction="Faction.clan_pereiaslav_7" />
+  <Hero id="lord_pereiaslav_7b" spouse="Hero.lord_pereiaslav_7a" faction="Faction.clan_pereiaslav_7" />
+  <Hero id="lord_pereiaslav_7c" father="Hero.lord_pereiaslav_7a" mother="Hero.lord_pereiaslav_7b" faction="Faction.clan_pereiaslav_7" />
+  <Hero id="lord_pereiaslav_7d" faction="Faction.clan_pereiaslav_7" />
+
+
+  <Hero id="lord_pereiaslav_8a" spouse="Hero.lord_pereiaslav_8b" faction="Faction.clan_pereiaslav_8" />
+  <Hero id="lord_pereiaslav_8b" spouse="Hero.lord_pereiaslav_8a" faction="Faction.clan_pereiaslav_8" />
+  <Hero id="lord_pereiaslav_8с" father="Hero.lord_pereiaslav_8a" mother="Hero.lord_pereiaslav_8b" faction="Faction.clan_pereiaslav_8" />
+  <Hero id="lord_pereiaslav_8d" faction="Faction.clan_pereiaslav_8" />
+  
+  
+  <Hero id="lord_pereiaslav_9a" faction="Faction.clan_pereiaslav_9" />
+  <Hero id="lord_pereiaslav_9b" faction="Faction.clan_pereiaslav_9" />
+  <Hero id="lord_pereiaslav_9c" faction="Faction.clan_pereiaslav_9" />
+
+
+  <Hero id="lord_pereiaslav_10a" faction="Faction.clan_pereiaslav_10" />
+  <Hero id="lord_pereiaslav_10b" father="Hero.lord_pereiaslav_10a" faction="Faction.clan_pereiaslav_10" />
+  <Hero id="lord_pereiaslav_10c" father="Hero.lord_pereiaslav_10b" faction="Faction.clan_pereiaslav_10" />
+  <Hero id="lord_pereiaslav_10d" father="Hero.lord_pereiaslav_10b" faction="Faction.clan_pereiaslav_10" />
+
+
+  <Hero id="lord_pereiaslav_11a" spouse="Hero.lord_pereiaslav_11b" faction="Faction.clan_pereiaslav_11" />
+  <Hero id="lord_pereiaslav_11b" spouse="Hero.lord_pereiaslav_11a" faction="Faction.clan_pereiaslav_11" />
+  <Hero id="lord_pereiaslav_11c" father="Hero.lord_pereiaslav_11a" mother="Hero.lord_pereiaslav_11b" faction="Faction.clan_pereiaslav_11" />
+  
+  
+  <Hero id="lord_pereiaslav_12a" faction="Faction.clan_pereiaslav_12" />
+  <Hero id="lord_pereiaslav_12b" father="Hero.lord_pereiaslav_12a" faction="Faction.clan_pereiaslav_12" />
+  <Hero id="lord_pereiaslav_12c" father="Hero.lord_pereiaslav_12a" faction="Faction.clan_pereiaslav_12" />
+  <Hero id="lord_pereiaslav_12d" faction="Faction.clan_pereiaslav_12" />
+  <Hero id="lord_pereiaslav_12e" faction="Faction.clan_pereiaslav_12" />
+
+
+  <Hero id="lord_pereiaslav_13a" faction="Faction.clan_pereiaslav_13" />
+  <Hero id="lord_pereiaslav_13b" father="Hero.lord_pereiaslav_13a" faction="Faction.clan_pereiaslav_13" />
+  <Hero id="lord_pereiaslav_13c" father="Hero.lord_pereiaslav_13b" faction="Faction.clan_pereiaslav_13" />
+  <Hero id="lord_pereiaslav_13d" father="Hero.lord_pereiaslav_13b" faction="Faction.clan_pereiaslav_13" />
+  
+  
+  <Hero id="lord_pereiaslav_14a" spouse="Hero.lord_pereiaslav_14b" faction="Faction.clan_pereiaslav_14" />
+  <Hero id="lord_pereiaslav_14b" spouse="Hero.lord_pereiaslav_14a" faction="Faction.clan_pereiaslav_14" />
+  <Hero id="lord_pereiaslav_14c" faction="Faction.clan_pereiaslav_14" />
+
+
+  <Hero id="lord_pereiaslav_15a" spouse="Hero.lord_pereiaslav_15b" faction="Faction.clan_pereiaslav_15" />
+  <Hero id="lord_pereiaslav_15b" spouse="Hero.lord_pereiaslav_15a" faction="Faction.clan_pereiaslav_15" />
+  <Hero id="lord_pereiaslav_15c" father="Hero.lord_pereiaslav_15a" mother="Hero.lord_pereiaslav_15b" faction="Faction.clan_pereiaslav_15" />
+
+
+</Heroes>

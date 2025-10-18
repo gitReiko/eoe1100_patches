@@ -1,0 +1,1194 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<NPCCharacters> 
+
+  <NPCCharacter id="lord_sicily_1a"
+                name="{=Roger I}Roger I"
+                voice="softspoken"
+                age="69"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.581" build="0.7101"  key="000200000000200D798682B4A8437885A35E866295A0967774414A498C83368600CB96030CA7B7A500000000000000000000000000000000000000003D942002"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="175" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="300" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="200" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="225" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="norman_king" />
+      <EquipmentSet id="norman_king"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_1b"
+                name="{=Adelaide del Vasto}Adelaide del Vasto"
+                default_group="Cavalry"
+                age="25"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.581" build="0.7101"  key="000200000000200D798682B4A8437885A35E866295A0967774414A498C833686008B960308A7B7A500000000000000000000000000000000000000003D0C2003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="0" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="75" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="italian_queen" />
+      <EquipmentSet id="italian_queen"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_1c"
+                name="{=Roger II}Roger II"
+                voice="softspoken"
+                age="18"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.4363" build="0.4989"  key="0015700080FC29937346572178B9758353A58A4565A2967A564C5ACCB6DAF1B3008776030878A3DD00000000000000000000000000000000000000003D0C1102"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="175" />
+<skill id="Medicine" value="200" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="275" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="200" />
+<skill id="Roguery" value="300" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="275" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="275" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="norman_lord" />
+      <EquipmentSet id="norman_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_1d"
+                name="{=Godfrey}Godfrey"
+                voice="softspoken"
+                age="49"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.12" weight="0.7014" build="0.912"  key="001B5C098000394D7C7684896A6B81847577866254C69643C4B647398C95A03700BEB6030BA7497300000000000000000000000000000000000000003B6C7002"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="0" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="100" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="175" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="norman_lord" />
+      <EquipmentSet id="norman_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+   <NPCCharacter id="lord_sicily_1e"
+                name="{=Jordan}Jordan"
+                voice="softspoken"
+                age="45"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.12" weight="0.7014" build="0.912"  key="001B5C0B800039CD7C389938C4AD86B77577866254C69643C4B647398C95A03700BEB6030BA7497300000000000000000000000000000000000000003B6C7002"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="250" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="0" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="norman_lord" />
+      <EquipmentSet id="norman_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_2a"
+                name="{=Roger Borsa}Roger Borsa"
+                voice="softspoken"
+                age="40"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.3279" build="0.7499"  key="00154C0540582404AC5775687665A2A7BC4857645B7AB39878E6B4B82994B79B007B560307C87A1400000000000000000000000000000000000000003CF46142"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="175" />
+<skill id="Medicine" value="200" />
+<skill id="Leadership" value="300" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="200" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="275" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="150" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="275" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="275" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="norman_lord" />
+      <EquipmentSet id="norman_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_2b"
+                name="{=Adela}Adela"
+                default_group="Cavalry"
+                age="30"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.italian"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.3279" build="0.7499"  key="00154C0540582001AC5775687665A2A7BC4857645B7AB39878E6B4B82994B79B007B560307C87A1400000000000000000000000000000000000000003CF42003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="200" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="25" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="25" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="italian_lady" />
+      <EquipmentSet id="italian_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+   <NPCCharacter id="lord_sicily_3a"
+                name="{=Adamo}Adamo"
+                voice="softspoken"
+                age="45"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.italian"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.8842" build="0.7499"  key="0005640F002C240448B99BD6E74376574A4B47E4C28766A59C885A8987C83873009BD60309586817000000000000000000000000000000000000000031246142"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="200" />
+<skill id="Leadership" value="250" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="300" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="225" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="1" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="italian_lord" />
+      <EquipmentSet id="italian_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_3b"
+                name="{=Adriana Filingeri}Adriana Filingeri"
+                default_group="Cavalry"
+                age="41"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.italian"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.0278" build="0.7499"  key="0005640F002C300448B99BD6E74376574A4B47E4C28766A59C885A8987C83873009B0603095868170000000000000000000000000000000000000000312400C3"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="250" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="200" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-2" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="0" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="italian_lady" />
+      <EquipmentSet id="italian_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_3c"
+                name="{=Marianna}Marianna"
+                default_group="Cavalry"
+                age="20"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.italian"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.12" weight="0.4884" build="0.669"  key="00005C0A4000300C7C389938C4AD86B77577866254C69643C4B647398C95A037008A760308A7497300000000000000000000000000000000000000003B1C4003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="50" />
+<skill id="Tactics" value="25" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="150" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="2" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="italian_lady" />
+      <EquipmentSet id="italian_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+   <NPCCharacter id="lord_sicily_4a"
+                name="{=Federico}Federico"
+                voice="softspoken"
+                age="33"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.italian"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.6232" build="0.957"  key="0005A00980880617BBC762A4A564426A6795B543AAB76C9544655789C5C3D457006E960306E868B7000000000000000000000000000000000000000026C41002"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="225" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="250" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="225" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="225" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="275" />
+<skill id="Throwing" value="125" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="300" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="italian_lord" />
+      <EquipmentSet id="italian_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_4b"
+                name="{=Marianna}Marianna"
+                default_group="Cavalry"
+                age="32"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.italian"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.0972" build="0.957"  key="0005A0008088300ABBC762A4A564426A6795B543AAB76C9544655789C5C3D457006E160306E868B7000000000000000000000000000000000000000026C400C3"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="25" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="25" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="-1" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="-2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="italian_lady" />
+      <EquipmentSet id="italian_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+   <NPCCharacter id="lord_sicily_5a"
+                name="{=Giuliano}Giuliano"
+                voice="softspoken"
+                age="29"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.italian"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.652" build="0.6143"  key="000A480980E406019367A53E88BE8C95B5A88A899547C99B579D7A47AA7993BA0089A603086C82B5000000000000000000000000000000000000000065141002"  />
+    </face>
+	<skills>
+<skill id="Engineering" value="225" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="50" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="100" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="75" />
+<skill id="OneHanded" value="175" />
+</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="-1" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="italian_lord" />
+      <EquipmentSet id="italian_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_5b"
+                name="{=Anna Grimaldi}Anna Grimaldi"
+                default_group="Cavalry"
+                age="28"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.italian"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.2145" build="0.4796"  key="000A600E40700015576525C987C475B8A55936EBD7DBC79AAAAD2A7728D47DB7006736030696698A00000000000000000000000000000000000000004EBC0003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="150" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="25" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="-1" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="-1" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="2" />
+<Trait id="Egalitarian" value="1" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="1" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="italian_lady" />
+      <EquipmentSet id="italian_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+
+ <NPCCharacter id="lord_sicily_5c"
+                name="{=Benedetto}Benedetto"
+                default_group="Cavalry"
+                age="21"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.italian"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.12" weight="0.3588" build="0.4815"  key="00155C0A400000157CE9E9C7D87778E87577866254C69643C4B647398C95A0370087560308A7497300000000000000000000000000000000000000003B1C4003"  />
+    </face>
+    <skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="150" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="225" />
+	</skills>
+    <Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="-2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="2" />
+    </Traits>
+    <Equipments>
+      <EquipmentSet id="italian_lady" />
+      <EquipmentSet id="italian_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_6a"
+                name="{=Richard II}Richard II"
+                voice="softspoken"
+                age="25"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.652" build="0.6143"  key="000A480980E406019367A53E88BE8C95B5A88A899547C99B579D7A47AA7993BA0089A603086C82B5000000000000000000000000000000000000000065141002"  />
+    </face>
+<skills>
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="250" />
+<skill id="Trade" value="0" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="225" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="0" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="norman_lord" />
+      <EquipmentSet id="norman_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_6b"
+                name="{=Isabella}Isabella"
+                default_group="Cavalry"
+                age="23"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.2145" build="0.4796"  key="000A600E40700015576525C987C475B8A55936EBD7DBC79AAAAD2A7728D47DB7006736030696698A00000000000000000000000000000000000000004EBC0003"  />
+    </face>
+<skills>
+<skill id="Engineering" value="25" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="250" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="25" />
+<skill id="Tactics" value="0" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="2" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="1" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="0" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="italian_lady" />
+      <EquipmentSet id="italian_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter> 
+
+  <NPCCharacter id="lord_sicily_7a"
+                name="{=Robert I}Robert I"
+                voice="softspoken"
+                age="45"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.652" build="0.6143"  key="000A480980E406019367A53E88BE8C95B5A88A899547C99B579D7A47AA7993BA0089A603086C82B5000000000000000000000000000000000000000065141002"  />
+    </face>
+<skills>
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="275" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="125" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="125" />
+<skill id="OneHanded" value="225" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="norman_lord" />
+      <EquipmentSet id="norman_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_7b"
+                name="{=Bertha}Bertha"
+                default_group="Cavalry"
+                age="35"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.2145" build="0.4796"  key="000A600E40700015576525C987C475B8A55936EBD7DBC79AAAAD2A7728D47DB7006736030696698A00000000000000000000000000000000000000004EBC0003"  />
+    </face>
+<skills>
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="250" />
+<skill id="Leadership" value="0" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="75" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="150" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="0" />
+<Trait id="Honor" value="0" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="-1" />
+<Trait id="Egalitarian" value="2" />
+<Trait id="Oligarchic" value="-2" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="norman_lady" />
+      <EquipmentSet id="norman_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>  
+<!--
+  <NPCCharacter id="lord_sicily_8a"
+                name="{=William}William"
+                voice="softspoken"
+                age="41"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.652" build="0.6143"  key="000A480980E406019367A53E88BE8C95B5A88A899547C99B579D7A47AA7993BA0089A603086C82B5000000000000000000000000000000000000000065141002"  />
+    </face>
+<skills>
+<skill id="Leadership" value="106" />
+<skill id="Scouting" value="23" />
+<skill id="Tactics" value="193" />
+<skill id="Athletics" value="119" />
+<skill id="Riding" value="150" />
+<skill id="Throwing" value="105" />
+<skill id="Crossbow" value="134" />
+<skill id="Bow" value="136" />
+<skill id="Polearm" value="42" />
+<skill id="TwoHanded" value="153" />
+<skill id="OneHanded" value="198" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="2" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="norman_lord" />
+      <EquipmentSet id="norman_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_8b"
+                name="{=Luisa}Luisa"
+                default_group="Cavalry"
+                age="32"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.2145" build="0.4796"  key="000A600E40700015576525C987C475B8A55936EBD7DBC79AAAAD2A7728D47DB7006736030696698A00000000000000000000000000000000000000004EBC0003"  />
+    </face>
+<skills>
+<skill id="Engineering" value="64" />
+<skill id="Medicine" value="87" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="36" />
+<skill id="Trade" value="89" />
+<skill id="Charm" value="82" />
+<skill id="Roguery" value="84" />
+<skill id="Scouting" value="23" />
+<skill id="Crafting" value="74" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="-2" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="2" />
+<Trait id="Authoritarian" value="2" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="norman_lady" />
+      <EquipmentSet id="norman_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>    
+  
+  <NPCCharacter id="lord_sicily_9a"
+                name="{=Gualganus}Gualganus"
+                voice="softspoken"
+                age="37"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.652" build="0.6143"  key="000A480980E406019367A53E88BE8C95B5A88A899547C99B579D7A47AA7993BA0089A603086C82B5000000000000000000000000000000000000000065141002"  />
+    </face>
+<skills>
+<skill id="Leadership" value="174" />
+<skill id="Scouting" value="82" />
+<skill id="Tactics" value="101" />
+<skill id="Athletics" value="81" />
+<skill id="Riding" value="179" />
+<skill id="Throwing" value="137" />
+<skill id="Crossbow" value="49" />
+<skill id="Bow" value="176" />
+<skill id="Polearm" value="51" />
+<skill id="TwoHanded" value="63" />
+<skill id="OneHanded" value="12" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="norman_lord" />
+      <EquipmentSet id="norman_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_9b"
+                name="{=Marotta}Marotta"
+                default_group="Cavalry"
+                age="25"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.2145" build="0.4796"  key="000A600E40700015576525C987C475B8A55936EBD7DBC79AAAAD2A7728D47DB7006736030696698A00000000000000000000000000000000000000004EBC0003"  />
+    </face>
+<skills>
+<skill id="Engineering" value="51" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="44" />
+<skill id="Steward" value="66" />
+<skill id="Trade" value="14" />
+<skill id="Charm" value="92" />
+<skill id="Roguery" value="62" />
+<skill id="Scouting" value="55" />
+<skill id="Crafting" value="48" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="-1" />
+<Trait id="Honor" value="2" />
+<Trait id="Generosity" value="0" />
+<Trait id="Calculating" value="0" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="1" />
+<Trait id="Authoritarian" value="-1" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="italian_lady" />
+      <EquipmentSet id="italian_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>   
+  
+  <NPCCharacter id="lord_sicily_10a"
+                name="{=Robert}Robert"
+                voice="softspoken"
+                age="35"
+                is_female="false"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                default_group="Cavalry">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.652" build="0.6143"  key="000A480980E406019367A53E88BE8C95B5A88A899547C99B579D7A47AA7993BA0089A603086C82B5000000000000000000000000000000000000000065141002"  />
+    </face>
+<skills>
+<skill id="Leadership" value="141" />
+<skill id="Scouting" value="43" />
+<skill id="Tactics" value="92" />
+<skill id="Athletics" value="145" />
+<skill id="Riding" value="37" />
+<skill id="Throwing" value="198" />
+<skill id="Crossbow" value="78" />
+<skill id="Bow" value="139" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="157" />
+<skill id="OneHanded" value="112" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="1" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="norman_lord" />
+      <EquipmentSet id="norman_lord"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>
+  
+  <NPCCharacter id="lord_sicily_10b"
+                name="{=Gaitelgrima}Gaitelgrima"
+                default_group="Cavalry"
+                age="31"
+                voice="ironic"
+                is_female="true"
+                is_hero="true"
+                culture="Culture.norman"
+                occupation="Lord"
+                face_mesh_cache="true">
+    <face>
+<BodyProperties version="4" age="22.26" weight="0.2145" build="0.4796"  key="000A600E40700015576525C987C475B8A55936EBD7DBC79AAAAD2A7728D47DB7006736030696698A00000000000000000000000000000000000000004EBC0003"  />
+    </face>
+<skills>
+<skill id="Engineering" value="58" />
+<skill id="Medicine" value="25" />
+<skill id="Leadership" value="21" />
+<skill id="Steward" value="46" />
+<skill id="Trade" value="88" />
+<skill id="Charm" value="87" />
+<skill id="Roguery" value="52" />
+<skill id="Scouting" value="25" />
+<skill id="Crafting" value="28" />
+</skills>
+<Traits>
+<Trait id="Mercy" value="0" />
+<Trait id="Valor" value="-2" />
+<Trait id="Honor" value="1" />
+<Trait id="Generosity" value="1" />
+<Trait id="Calculating" value="-2" />
+<Trait id="Egalitarian" value="-2" />
+<Trait id="Oligarchic" value="-1" />
+<Trait id="Authoritarian" value="1" />
+</Traits>
+    <Equipments>
+      <EquipmentSet id="italian_lady" />
+      <EquipmentSet id="italian_lady"
+                    civilian="true" />
+    </Equipments>
+  </NPCCharacter>   
+-->
+</NPCCharacters>

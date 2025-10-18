@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Factions>
+
+  <Faction id="clan_seljuk_1"
+           name="{=Seljuk}Seljuk"
+		   initial_home_settlement="Settlement.town_iconium"			   
+           tier="2"
+           owner="Hero.lord_seljuk_1a"
+           culture="Culture.khuzait"
+           super_faction="Kingdom.seljuk"
+           is_noble="true"
+           banner_key="11.74.19.1836.1836.779.782.1.0.-30.101.35.116.639.639.765.762.1.0.0" />
+		   
+  <Faction id="clan_seljuk_2"
+           name="{=Artuq}Artuq"
+		   initial_home_settlement="Settlement.town_diyarbakir"			   
+           tier="2"
+           owner="Hero.lord_seljuk_2a"
+           culture="Culture.khuzait"
+           super_faction="Kingdom.seljuk"
+           is_noble="true"
+           banner_key="11.74.19.1836.1836.779.782.1.0.-30.510.116.116.573.134.583.805.0.0.-91.533.116.116.533.694.828.921.0.0.-1.510.74.116.387.1428.838.1152.0.0.-180.510.116.116.226.187.946.646.0.0.-131.510.116.116.226.187.729.652.0.0.-232" />
+		   
+  <Faction id="clan_seljuk_3"
+           name="{=Burid}Burid"
+		   initial_home_settlement="Settlement.town_damascus"			   
+           tier="2"
+           owner="Hero.lord_seljuk_3a"
+           culture="Culture.khuzait"
+           super_faction="Kingdom.seljuk"
+           is_noble="true"
+           banner_key="11.16.146.1811.1836.768.788.1.0.0.100.35.116.615.616.762.736.1.1.0.510.16.16.503.44.762.800.1.1.-91.427.35.149.555.321.762.995.1.1.-1.516.35.149.191.155.762.379.1.1.-1.415.35.149.171.171.1406.1194.1.1.-45.415.35.149.171.171.1404.1081.1.1.-45.415.35.149.171.171.133.1208.1.1.-45.415.35.149.171.171.1404.1310.1.1.-45.415.35.149.171.171.1404.967.1.1.-45.415.35.149.171.171.1404.853.1.1.-45.415.35.149.171.171.1404.740.1.1.-45.415.35.149.171.171.1404.626.1.1.-45.415.35.149.171.171.1404.512.1.1.-45.415.35.149.171.171.1406.398.1.1.-45.415.35.149.171.171.1406.285.1.1.-45.415.35.149.171.171.133.1093.1.1.-45.415.35.149.171.171.133.977.1.1.-45.415.35.149.171.171.131.861.1.1.-45.415.35.149.171.171.131.746.1.1.-45.415.35.149.171.171.131.630.1.1.-45.415.35.149.171.171.131.514.1.1.-45.415.35.149.171.171.129.398.1.1.-45.415.35.149.171.171.129.285.1.1.-45.415.35.149.171.171.135.1324.1.1.-45" />	
+
+  <Faction id="clan_seljuk_4"
+           name="{=al-Mulk}al-Mulk"
+		   initial_home_settlement="Settlement.town_isfahan"			   
+           tier="2"
+           owner="Hero.lord_seljuk_4a"
+           culture="Culture.persian"
+           super_faction="Kingdom.seljuk"
+           is_noble="true"
+           banner_key="11.40.19.1836.1836.779.782.1.0.-30.427.129.116.581.601.763.754.0.0.-1" />	
+
+  <Faction id="clan_seljuk_5"
+           name="{=Kvirikian}Kvirikian"
+		   initial_home_settlement="Settlement.town_tbilisi"			   
+           tier="1"
+           owner="Hero.lord_seljuk_5a"
+           culture="Culture.georgian"
+           super_faction="Kingdom.seljuk"
+           is_noble="true"
+           banner_key="11.145.19.1836.1836.779.782.1.0.-30.144.128.116.620.676.760.724.1.0.0" />	
+
+  <Faction id="clan_seljuk_6"
+           name="{=Ahmadilis}Ahmadilis"
+		   initial_home_settlement="Settlement.town_tabriz"			   
+           tier="2"
+           owner="Hero.lord_seljuk_6a"
+           culture="Culture.khuzait"
+           super_faction="Kingdom.seljuk"
+           is_noble="true"
+           banner_key="11.16.19.1836.1836.779.782.1.0.-30.427.128.116.296.323.600.744.1.0.-90.427.128.116.296.323.867.579.1.0.-90.427.128.116.296.323.861.894.1.0.-90" />
+
+  <Faction id="clan_seljuk_7"
+           name="{=Kerbogha}Kerbogha"
+		   initial_home_settlement="Settlement.town_mosul"			   
+           tier="2"
+           owner="Hero.lord_seljuk_7a"
+           culture="Culture.khuzait"
+           super_faction="Kingdom.seljuk"
+           is_noble="true"
+           banner_key="11.16.19.1836.1836.779.782.1.0.-30.427.128.116.397.433.662.695.1.0.-90.516.128.116.252.263.881.701.1.0.-90" />
+<!--		   
+  <Faction id="clan_seljuk_8"
+           name="{=Shirvanshah}Shirvanshah"
+		   initial_home_settlement="Settlement.town_qabala"			   
+           tier="3"
+           owner="Hero.lord_seljuk_8a"
+           culture="Culture.persian"
+           super_faction="Kingdom.seljuk"
+           is_noble="true"
+           banner_key="11.127.19.1836.1836.779.782.1.0.-30.143.39.116.210.219.952.755.1.0.-1.143.39.116.210.219.577.751.1.1.0.132.39.116.308.321.758.677.1.1.0.503.39.116.74.72.694.851.1.1.0.503.39.116.74.72.816.853.1.1.0" />
+-->		   
+  <Faction id="clan_seljuk_9"
+           name="{=Saltukids}Saltukids"
+		   initial_home_settlement="Settlement.castle_erzurum"			   
+           tier="2"
+           owner="Hero.lord_seljuk_9a"
+           culture="Culture.khuzait"
+           super_faction="Kingdom.seljuk"
+           is_noble="true"
+           banner_key="11.40.84.1836.1836.779.782.1.0.-30.510.116.116.662.221.537.766.0.0.-90.510.116.116.662.221.966.770.0.0.-90.510.116.116.461.221.748.854.0.0.-90.510.116.116.271.221.832.583.0.0.-134.510.116.116.271.221.665.583.0.1.133" />
+
+  <Faction id="clan_seljuk_10"
+           name="{=Abbasid}Abbasid"
+		   initial_home_settlement="Settlement.town_baghdad"			   
+           tier="2"
+           owner="Hero.lord_seljuk_10a"
+           culture="Culture.arab"
+           super_faction="Kingdom.seljuk"
+           is_noble="true"
+           banner_key="11.116.40.1739.1731.766.783.1.0.0.419.116.116.148.149.637.650.1.0.-46" />
+
+  <Faction id="clan_seljuk_11"
+           name="{=Kakuyid}Kakuyid"
+		   initial_home_settlement="Settlement.town_yazd"			   
+           tier="1"
+           owner="Hero.lord_seljuk_11a"
+           culture="Culture.persian"
+           super_faction="Kingdom.seljuk"
+           is_noble="true"
+           banner_key="11.132.40.1739.1731.766.783.1.0.0.427.116.116.398.240.766.693.0.0.-1.505.116.116.55.143.770.829.0.0.-1" />
+		   
+  <Faction id="clan_seljuk_12"
+           name="{=Banu Annaz}Banu Annaz"
+		   initial_home_settlement="Settlement.town_hamedan"			   
+           tier="1"
+           owner="Hero.lord_seljuk_12a"
+           culture="Culture.persian"
+           super_faction="Kingdom.seljuk"
+           is_noble="true"
+           banner_key="11.126.40.1739.1731.766.783.1.0.0.521.131.116.639.614.764.747.1.0.-1.503.131.116.466.448.764.747.1.0.-1.144.127.116.384.389.774.751.1.1.0" />		   
+
+  <Faction id="clan_seljuk_13"
+           name="{=Kasranid}Kasranid"
+		   initial_home_settlement="Settlement.town_qabala"			   
+           tier="1"
+           owner="Hero.lord_seljuk_13a"
+           culture="Culture.persian"
+           super_faction="Kingdom.seljuk"
+           is_noble="true"
+           banner_key="11.10.2.2518.1881.760.765.1.0.0.309.17.116.91.124.627.677.0.1.-37.309.17.116.91.124.627.677.0.0.-58.510.46.116.111.167.665.918.1.0.0.506.46.116.65.66.688.918.1.0.-91.510.46.116.83.167.625.946.1.0.109.505.145.116.220.111.790.600.0.1.-8.504.145.116.56.265.955.645.0.1.-98.504.145.116.56.265.962.599.0.1.-98.503.45.116.30.31.768.596.0.1.-98.503.145.116.21.21.768.596.0.1.-98.503.45.116.26.27.765.618.0.1.-129.503.145.116.15.15.765.618.0.1.-129.503.45.116.26.27.790.600.0.1.-129.503.145.116.15.15.790.600.0.1.-129.503.45.116.26.27.771.574.0.1.-129.503.145.116.15.15.771.574.0.1.-129.503.45.116.26.27.745.595.0.1.-129.503.145.116.15.15.745.595.0.1.-129.504.46.116.30.66.647.990.1.0.224.510.124.116.692.113.669.760.1.0.-98.137.46.116.626.570.736.818.1.0.-1.506.10.116.106.115.696.978.0.0.-1.505.10.116.186.253.521.625.0.0.-18.505.10.116.186.151.587.533.0.0.-94.506.10.116.186.253.491.681.0.0.-94.506.10.116.120.105.700.1018.0.0.-1.505.10.116.59.113.663.1070.0.0.-38.506.45.116.62.73.708.469.0.0.-8.503.45.116.62.57.704.497.0.0.-8.511.45.116.57.55.740.469.0.0.-19.511.45.116.57.55.671.463.0.1.18" />		   
+
+  <Faction id="clan_seljuk_14"
+           name="{=Ghaznavid}Ghaznavid"
+		   initial_home_settlement="Settlement.town_iconium"			   
+           tier="1"
+           owner="Hero.lord_seljuk_14a"
+           culture="Culture.khuzait"
+           super_faction="Kingdom.seljuk"
+           is_noble="true"
+           banner_key="11.116.143.1836.1836.863.947.1.0.0.503.84.127.390.384.765.742.0.1.0" />
+
+</Factions>

@@ -2,64 +2,54 @@
 
 <Heroes>
 
-  <Hero id="lord_6_1" spouse="Hero.lord_6_2" father="Hero.lord_cuman_1f_dead" faction="Faction.clan_khuzait_1" text="{=lord_6_1.text}Boniak, Bonyak or Maniac, also known as Boniak the Mangy, was one of the most prominent Cuman chieftains in the late 11th century and the early 12th century. He headed a powerful Cuman tribe or clan that inhabited the steppes to west of the Dnieper River. He supported the Byzantines against the Pechenegs in the Battle of Levounion in 1091, and he also defeated Coloman, King of Hungary in 1097 or 1099." />
-  <Hero id="lord_6_2" spouse="Hero.lord_6_1" faction="Faction.clan_khuzait_1" />
-  <Hero id="lord_6_3" faction="Faction.clan_khuzait_1" />
-  <Hero id="lord_cuman_1d" father="Hero.lord_6_1" mother="Hero.lord_6_2" faction="Faction.clan_khuzait_1" />
-  <Hero id="lord_cuman_1e" father="Hero.lord_cuman_1g_dead" faction="Faction.clan_khuzait_1" />
-  <Hero id="lord_cuman_1f_dead" father="Hero.lord_cuman_1g_dead" faction="Faction.clan_khuzait_1" alive="false" />
-  <Hero id="lord_cuman_1g_dead" faction="Faction.clan_khuzait_1" alive="false" />
+  <Hero id="lord_cuman_1a" spouse="Hero.lord_cuman_1b" father="Hero.lord_cuman_1f_dead" faction="Faction.clan_cuman_1" text="{=lord_cuman_1a.text}Boniak, Bonyak or Maniac, also known as Boniak the Mangy, was one of the most prominent Cuman chieftains in the late 11th century and the early 12th century. He headed a powerful Cuman tribe or clan that inhabited the steppes to west of the Dnieper River. He supported the Byzantines against the Pechenegs in the Battle of Levounion in 1091, and he also defeated Coloman, King of Hungary in 1097 or 1099." />
+  <Hero id="lord_cuman_1b" spouse="Hero.lord_cuman_1a" faction="Faction.clan_cuman_1" />
+  <Hero id="lord_cuman_1c" faction="Faction.clan_cuman_1" />
+  <Hero id="lord_cuman_1d" father="Hero.lord_cuman_1a" mother="Hero.lord_cuman_1b" faction="Faction.clan_cuman_1" />
+  <Hero id="lord_cuman_1e" father="Hero.lord_cuman_1g_dead" faction="Faction.clan_cuman_1" />
+  <Hero id="lord_cuman_1f_dead" father="Hero.lord_cuman_1g_dead" faction="Faction.clan_cuman_1" alive="false" />
+  <Hero id="lord_cuman_1g_dead" faction="Faction.clan_cuman_1" alive="false" />
 
+  <Hero id="lord_cuman_2a" spouse="Hero.lord_cuman_2b" faction="Faction.clan_cuman_2" text="{=lord_cuman_2a.text}In 1099, together with another khan, Boniak and Davyd Igorovych participated in the battle on the river Wiar, where a huge Hungarian army led by Coloman I the Learned was defeated. Alutnopa's troops shot at the warriors and retreated, the Hungarians chased them and Bonyak struck in the back, then the Cumans turned and struck in the forehead and flanks, defeating the Hungarians. A large number of Hungarians died in the retreat." />
+  <Hero id="lord_cuman_2b" spouse="Hero.lord_cuman_2a" faction="Faction.clan_cuman_2" />
 
-  <Hero id="lord_6_4" spouse="Hero.lord_6_51" faction="Faction.clan_khuzait_2" text="{=lord_6_4.text}In 1099, together with another khan, Boniak and Davyd Igorovych participated in the battle on the river Wiar, where a huge Hungarian army led by Coloman I the Learned was defeated. Alutnopa's troops shot at the warriors and retreated, the Hungarians chased them and Bonyak struck in the back, then the Cumans turned and struck in the forehead and flanks, defeating the Hungarians. A large number of Hungarians died in the retreat." />
-  <Hero id="lord_6_51" spouse="Hero.lord_6_4" faction="Faction.clan_khuzait_2" />
+  <Hero id="lord_cuman_3a" spouse="Hero.lord_cuman_3b" faction="Faction.clan_cuman_3" text="{=lord_cuman_3a.text}In 1093, in alliance with Boniak, he was at war with Sviatopolk II Iziaslavych. In 1094 there was peace and Sviatopolk married daughter Tugorkan, Christian name Olena. In 1095, together with Boniak, he attacked Byzantium and failed. In 1096 together with Kuria attacked Pereiaslav and was died in battle together with his son." />
+  <Hero id="lord_cuman_3b" spouse="Hero.lord_cuman_3a" faction="Faction.clan_cuman_3" />
+  <Hero id="lord_cuman_3c" father="Hero.lord_cuman_3a" mother="Hero.lord_cuman_3b" faction="Faction.clan_cuman_3" />
+  <Hero id="lord_cuman_3d" father="Hero.lord_cuman_3a" mother="Hero.lord_cuman_3b" faction="Faction.clan_cuman_3" />
+  <Hero id="lord_cuman_3e" faction="Faction.clan_cuman_3" />
+  <Hero id="lord_cuman_3f" faction="Faction.clan_cuman_3" />
 
+  <Hero id="lord_cuman_4a" spouse="Hero.lord_cuman_4b" father="Hero.lord_cuman_1f_dead" faction="Faction.clan_cuman_4" text="{=lord_cuman_4a.text}In 1107 year has attacked Pereiaslav. Reached the city of Lubny. Sviatopolk II Iziaslavych has gathered an army and unexpectedly has attacked in response. Cumans was defeated and Sharukan barely escaped." />
+  <Hero id="lord_cuman_4b" spouse="Hero.lord_cuman_4a" faction="Faction.clan_cuman_4" />
+  <Hero id="lord_cuman_4c" father="Hero.lord_cuman_4a" mother="Hero.lord_cuman_4b" faction="Faction.clan_cuman_4" />
+  <Hero id="lord_cuman_4d" father="Hero.lord_cuman_4a" mother="Hero.lord_cuman_4b" faction="Faction.clan_cuman_4" />
 
-  <Hero id="lord_6_5" spouse="Hero.lord_6_6" faction="Faction.clan_khuzait_3" text="{=lord_6_5.text}In 1093, in alliance with Boniak, he was at war with Sviatopolk II Iziaslavych. In 1094 there was peace and Sviatopolk married daughter Tugorkan, Christian name Olena. In 1095, together with Boniak, he attacked Byzantium and failed. In 1096 together with Kuria attacked Pereiaslav and was died in battle together with his son." />
-  <Hero id="lord_6_6" spouse="Hero.lord_6_5" faction="Faction.clan_khuzait_3" />
-  <Hero id="lord_cuman_3c" father="Hero.lord_6_5" mother="Hero.lord_6_6" faction="Faction.clan_khuzait_3" />
-  <Hero id="lord_cuman_3d" father="Hero.lord_6_5" mother="Hero.lord_6_6" faction="Faction.clan_khuzait_3" />
-  <Hero id="lord_cuman_3e" faction="Faction.clan_khuzait_3" />
-  <Hero id="lord_cuman_3f" faction="Faction.clan_khuzait_3" />
+  <Hero id="lord_cuman_5a" spouse="Hero.lord_cuman_5b" father="Hero.lord_cuman_1f_dead" faction="Faction.clan_cuman_5" text="{=lord_cuman_5a.text}In 1108 Aepa married his 11 year old daughter Anna to 10 year old Yuryi Volodymyrovych the Long Hands. In 1113 together with khan Boniak besieged the Vyr fortress, but knew about Rus army and went away. In 1117 he raided the Danube Bulgars and imprisoned many of them. The Bulgarian prince poisoned the khan and many supporters with sent food, and the rest were killed in battle or imprisoned." />
+  <Hero id="lord_cuman_5b" spouse="Hero.lord_cuman_5a" faction="Faction.clan_cuman_5" />
+  <Hero id="lord_cuman_5c" father="Hero.lord_cuman_5a" mother="Hero.lord_cuman_5b" faction="Faction.clan_cuman_5" />
 
+  <Hero id="lord_cuman_6a" faction="Faction.clan_cuman_6" text="{=lord_cuman_6a.text}In 1095 together with khan Kytan has made peace with Volodymyr Monomakh and has taken as hostages his son Sviatoslav Volodymyrovych. Boyar Ratibor conspired Monomakh to break an oath and to attack khans. Cumans almost did not resist. Kytan was killed during attack and Itlar was executed in Pereiaslav." />
+  <Hero id="lord_cuman_6c" spouse="Hero.lord_cuman_6d" faction="Faction.clan_cuman_6" />
+  <Hero id="lord_cuman_6d" spouse="Hero.lord_cuman_6c" faction="Faction.clan_cuman_6" />
+  <Hero id="lord_cuman_6e" faction="Faction.clan_cuman_6" />
+  <Hero id="lord_cuman_6f" faction="Faction.clan_cuman_6" />
 
-  <Hero id="lord_6_7" spouse="Hero.lord_6_8" father="Hero.lord_cuman_1f_dead" faction="Faction.clan_khuzait_4" text="{=lord_6_7.text}In 1107 year has attacked Pereiaslav. Reached the city of Lubny. Sviatopolk II Iziaslavych has gathered an army and unexpectedly has attacked in response. Cumans was defeated and Sharukan barely escaped." />
-  <Hero id="lord_6_8" spouse="Hero.lord_6_7" faction="Faction.clan_khuzait_4" />
-  <Hero id="lord_6_81" father="Hero.lord_6_7" mother="Hero.lord_6_8" faction="Faction.clan_khuzait_4" />
-  <Hero id="lord_cuman_4e" father="Hero.lord_6_7" mother="Hero.lord_6_8" faction="Faction.clan_khuzait_4" />
+  <Hero id="lord_cuman_7a" spouse="Hero.lord_cuman_7b" father="Hero.lord_cuman_1f_dead" faction="Faction.clan_cuman_7" text="{=lord_cuman_7a.text}In 1107 in the battle on the river Sula the Cumans army was defeated by the union of Kyiv, Pereiaslav and Chernigov. Khan Sugr was imprisoned. His further destiny is unknown." />
+  <Hero id="lord_cuman_7b" spouse="Hero.lord_cuman_7a" faction="Faction.clan_cuman_7" />
 
+  <Hero id="lord_cuman_8a" spouse="Hero.lord_cuman_8b" father="Hero.lord_cuman_1g_dead" faction="Faction.clan_cuman_8" text="{=lord_cuman_8a.text}Between 1080 and 1082 the Cumans attacked the retinue of Volodymyr Monomakh, the warriors sent wagons with weapons to the city of Pryluki. Armed Rus warriors attacked the enemies and won. The next day Rus army attacked the Cumans and defeated them. In the battle 900 Cumans died, Iasin and his brother Sakz were imprisoned. Further destiny of Sakz is unknown." />
+  <Hero id="lord_cuman_8b" spouse="Hero.lord_cuman_8a" faction="Faction.clan_cuman_8" />
 
-  <Hero id="lord_6_9" spouse="Hero.lord_6_10" father="Hero.lord_cuman_1f_dead" faction="Faction.clan_khuzait_5" text="{=lord_6_9.text}In 1108 Aepa married his 11 year old daughter Anna to 10 year old Yuryi Volodymyrovych the Long Hands. In 1113 together with khan Boniak besieged the Vyr fortress, but knew about Rus army and went away. In 1117 he raided the Danube Bulgars and imprisoned many of them. The Bulgarian prince poisoned the khan and many supporters with sent food, and the rest were killed in battle or imprisoned." />
-  <Hero id="lord_6_10" spouse="Hero.lord_6_9" faction="Faction.clan_khuzait_5" />
-  <Hero id="lord_cuman_5c" father="Hero.lord_6_9" mother="Hero.lord_6_10" faction="Faction.clan_khuzait_5" />
+  <Hero id="lord_cuman_9a" spouse="Hero.lord_cuman_9b" faction="Faction.clan_cuman_9" text="{=lord_cuman_9a.text}After Urusoba has heard about campaign of Rus on Cumans, he has offered to make peace to other Cumans khans. They laughed at him. In 1103 Cumans have defeated in battle. Urusoba has died together with 19 other khans." />
+  <Hero id="lord_cuman_9b" spouse="Hero.lord_cuman_9a" faction="Faction.clan_cuman_9" />
 
+  <Hero id="lord_cuman_10a" spouse="Hero.lord_cuman_10b" father="Hero.lord_cuman_1f_dead" faction="Faction.clan_cuman_10" text="{=lord_cuman_10a.text}In 1107 in the battle on the river Sula the Cumans army was defeated by the union of Kyiv, Pereiaslav and Chernigov. Khan Taz was killed in the battle." />
+  <Hero id="lord_cuman_10b" spouse="Hero.lord_cuman_10a" faction="Faction.clan_cuman_10" />
+  <Hero id="lord_cuman_10c" father="Hero.lord_cuman_10a" mother="Hero.lord_cuman_10b" faction="Faction.clan_cuman_10" />
 
-  <Hero id="lord_6_101" faction="Faction.clan_khuzait_6" text="{=lord_6_101.text}In 1095 together with khan Kytan has made peace with Volodymyr Monomakh and has taken as hostages his son Sviatoslav Volodymyrovych. Boyar Ratibor conspired Monomakh to break an oath and to attack khans. Cumans almost did not resist. Kytan was killed during attack and Itlar was executed in Pereiaslav." />
-  <Hero id="lord_cuman_6b" spouse="Hero.lord_6_11" faction="Faction.clan_khuzait_6" />
-  <Hero id="lord_6_11" spouse="Hero.lord_cuman_6b" faction="Faction.clan_khuzait_6" />
-  <Hero id="lord_cuman_6d" faction="Faction.clan_khuzait_6" />
-  <Hero id="lord_cuman_6e" faction="Faction.clan_khuzait_6" />
-
-
-  <Hero id="lord_6_12" spouse="Hero.lord_6_13" father="Hero.lord_cuman_1f_dead" faction="Faction.clan_khuzait_7" text="{=lord_6_12.text}In 1107 in the battle on the river Sula the Cumans army was defeated by the union of Kyiv, Pereiaslav and Chernigov. Khan Sugr was imprisoned. His further destiny is unknown." />
-  <Hero id="lord_6_13" spouse="Hero.lord_6_12" faction="Faction.clan_khuzait_7" />
-
-
-  <Hero id="lord_6_15" spouse="Hero.lord_6_15_1" father="Hero.lord_cuman_1g_dead" faction="Faction.clan_khuzait_8" text="{=lord_6_15.text}Between 1080 and 1082 the Cumans attacked the retinue of Volodymyr Monomakh, the warriors sent wagons with weapons to the city of Pryluki. Armed Rus warriors attacked the enemies and won. The next day Rus army attacked the Cumans and defeated them. In the battle 900 Cumans died, Iasin and his brother Sakz were imprisoned. Further destiny of Sakz is unknown." />
-  <Hero id="lord_6_15_1" spouse="Hero.lord_6_15" faction="Faction.clan_khuzait_8" />
-
-
-  <Hero id="lord_6_15_2" spouse="Hero.lord_6_16" faction="Faction.clan_khuzait_9" text="{=lord_6_15_2.text}After Urusoba has heard about campaign of Rus on Cumans, he has offered to make peace to other Cumans khans. They laughed at him. In 1103 Cumans have defeated in battle. Urusoba has died together with 19 other khans." />
-  <Hero id="lord_6_16" spouse="Hero.lord_6_15_2" faction="Faction.clan_khuzait_9" />
-
-
-  <Hero id="lord_cuman_10a" spouse="Hero.lord_cuman_10b" father="Hero.lord_cuman_1f_dead" faction="Faction.clan_khuzait_10" text="{=lord_cuman_10a.text}In 1107 in the battle on the river Sula the Cumans army was defeated by the union of Kyiv, Pereiaslav and Chernigov. Khan Taz was killed in the battle." />
-  <Hero id="lord_cuman_10b" spouse="Hero.lord_cuman_10a" faction="Faction.clan_khuzait_10" />
-  <Hero id="lord_cuman_10c" father="Hero.lord_cuman_10a" mother="Hero.lord_cuman_10b" faction="Faction.clan_khuzait_10" />
-
-
-  <Hero id="lord_cuman_11a" spouse="Hero.lord_cuman_11b" faction="Faction.clan_khuzait_11" text="{=lord_cuman_11a.text}When Sviatopolk II Iziaslavych and Volodymyr Monomakh besieged Oleg Sviatoslavych in Starodub. In 1096 Kuria and Tugorkan attacked Pereiaslav, and Boniak attacked Kyiv. Tugorkan was defeated in battle by Sviatopolk II Iziaslavych and Volodymyr Monomakh. About participation of Kuria in battle is unknown." />
-  <Hero id="lord_cuman_11b" spouse="Hero.lord_cuman_11a" faction="Faction.clan_khuzait_11" />
+  <Hero id="lord_cuman_11a" spouse="Hero.lord_cuman_11b" faction="Faction.clan_cuman_11" text="{=lord_cuman_11a.text}When Sviatopolk II Iziaslavych and Volodymyr Monomakh besieged Oleg Sviatoslavych in Starodub. In 1096 Kuria and Tugorkan attacked Pereiaslav, and Boniak attacked Kyiv. Tugorkan was defeated in battle by Sviatopolk II Iziaslavych and Volodymyr Monomakh. About participation of Kuria in battle is unknown." />
+  <Hero id="lord_cuman_11b" spouse="Hero.lord_cuman_11a" faction="Faction.clan_cuman_11" />
 
 
    

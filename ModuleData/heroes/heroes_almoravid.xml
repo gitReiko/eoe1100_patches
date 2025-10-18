@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+   <Hero id="lord_almoravid_1a" spouse="Hero.lord_almoravid_1b" faction="Faction.clan_almoravid_1" text="{=lord_almoravid_1a.text}Yusuf ibn Tashfin, also Tashafin, was leader of the Berber Almoravid empire. He co-founded the city of Marrakesh and led the Muslim forces in the Battle of Sagrajas. Yusuf ibn Tashfin came to Al-Andalus from the Maghreb to help the Muslims fight against Alfonso VI, eventually achieving victory in Sagrajas and promoting an Islamic system in the region. In 1061 he took the title Amir al-Muslimeen recognising the suzerainty of the Abbasid Caliphate." />
+   <Hero id="lord_almoravid_1b" spouse="Hero.lord_almoravid_1a" faction="Faction.clan_almoravid_1" />
+   <Hero id="lord_almoravid_1c" spouse="Hero.lord_almoravid_1d" faction="Faction.clan_almoravid_1" />
+   <Hero id="lord_almoravid_1d" spouse="Hero.lord_almoravid_1c" faction="Faction.clan_almoravid_1" />
+   
+   <Hero id="lord_almoravid_2a" spouse="Hero.lord_almoravid_2b" faction="Faction.clan_almoravid_2" />
+   <Hero id="lord_almoravid_2b" spouse="Hero.lord_almoravid_2a" faction="Faction.clan_almoravid_2" />
+   
+   <Hero id="lord_almoravid_3a" spouse="Hero.lord_almoravid_3b" faction="Faction.clan_almoravid_3" />
+   <Hero id="lord_almoravid_3b" spouse="Hero.lord_almoravid_3a" faction="Faction.clan_almoravid_3" />
+   
+   <Hero id="lord_almoravid_4a" spouse="Hero.lord_almoravid_4b" faction="Faction.clan_almoravid_4" />
+   <Hero id="lord_almoravid_4b" spouse="Hero.lord_almoravid_4a" faction="Faction.clan_almoravid_4" />
+   
+   <Hero id="lord_almoravid_5a" spouse="Hero.lord_almoravid_5b" faction="Faction.clan_almoravid_5" />
+   <Hero id="lord_almoravid_5b" spouse="Hero.lord_almoravid_5a" faction="Faction.clan_almoravid_5" />
+   
+   <Hero id="lord_almoravid_6a" spouse="Hero.lord_almoravid_6b" faction="Faction.clan_almoravid_6" />
+   <Hero id="lord_almoravid_6b" spouse="Hero.lord_almoravid_6a" faction="Faction.clan_almoravid_6" />
+   
+   <Hero id="lord_almoravid_7a" spouse="Hero.lord_almoravid_7b" faction="Faction.clan_almoravid_7" />
+   <Hero id="lord_almoravid_7b" spouse="Hero.lord_almoravid_7a" faction="Faction.clan_almoravid_7" />
+   
+   <Hero id="lord_almoravid_8a" spouse="Hero.lord_almoravid_8b" faction="Faction.clan_almoravid_8" />
+   <Hero id="lord_almoravid_8b" spouse="Hero.lord_almoravid_8a" faction="Faction.clan_almoravid_8" />
+   
+   <Hero id="lord_almoravid_9a" spouse="Hero.lord_almoravid_9b" faction="Faction.clan_almoravid_9" />
+   <Hero id="lord_almoravid_9b" spouse="Hero.lord_almoravid_9a" faction="Faction.clan_almoravid_9" />
+   <Hero id="lord_almoravid_9c" spouse="Hero.lord_almoravid_9d" faction="Faction.clan_almoravid_9" />
+   <Hero id="lord_almoravid_9d" spouse="Hero.lord_almoravid_9c" faction="Faction.clan_almoravid_9" />
+   
+   <Hero id="lord_almoravid_10a" spouse="Hero.lord_almoravid_10b" faction="Faction.clan_almoravid_10" />
+   <Hero id="lord_almoravid_10b" spouse="Hero.lord_almoravid_10a" faction="Faction.clan_almoravid_10" />
+   
+   <Hero id="lord_almoravid_11a" spouse="Hero.lord_almoravid_11b" faction="Faction.clan_almoravid_11" />
+   <Hero id="lord_almoravid_11b" spouse="Hero.lord_almoravid_11a" faction="Faction.clan_almoravid_11" />
+   
+   </Heroes>

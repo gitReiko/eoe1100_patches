@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Factions>
+
+  <Faction id="clan_pope_1"
+           name="{=Rome}Rome"
+		   initial_home_settlement="Settlement.town_V6"		   
+           tier="3"
+           owner="Hero.lord_pope_1a"
+           culture="Culture.italian"
+           super_faction="Kingdom.pope"
+		   is_noble="true"
+           banner_key="11.35.19.1836.1836.779.782.1.0.-30.336.110.116.561.486.770.850.1.0.0.340.144.116.238.239.766.593.1.0.0.340.144.116.238.239.764.543.1.0.0.340.144.116.238.239.762.495.1.0.0.444.145.116.174.105.770.880.1.0.0" />
+		   
+  <Faction id="clan_pope_2"
+           name="{=Guarnieri}Guarnieri"
+		   initial_home_settlement="Settlement.town_ancona"			   
+           tier="3"
+           owner="Hero.lord_pope_2a"
+           culture="Culture.italian"
+           super_faction="Kingdom.pope"
+		   is_noble="true"
+           banner_key="11.142.19.3288.3288.779.782.1.0.-30.419.143.127.333.334.764.764.1.1.180" />
+		   
+  <Faction id="clan_pope_3"
+           name="{=Frangipane}Frangipane"
+		   initial_home_settlement="Settlement.town_V6"			   
+           tier="3"
+           owner="Hero.lord_pope_3a"
+           culture="Culture.italian"
+           super_faction="Kingdom.pope"
+		   is_noble="true"
+           banner_key="11.83.19.2285.2349.779.782.1.0.77.417.37.116.164.172.765.703.1.0.0.140.37.116.444.465.912.794.1.0.0.140.37.116.444.465.613.796.1.1.0" />	 
+
+  <Faction id="clan_pope_4"
+           name="{=Pierleoni}Pierleoni"
+		   initial_home_settlement="Settlement.town_V6"			   
+           tier="3"
+           owner="Hero.lord_pope_4a"
+           culture="Culture.italian"
+           super_faction="Kingdom.pope"
+		   is_noble="true"
+           banner_key="11.128.19.1399.1438.779.782.1.0.89.140.128.116.661.693.761.770.1.0.0" />	 	
+
+  <Faction id="clan_pope_5"
+           name="{=Gaeta}Gaeta"
+		   initial_home_settlement="Settlement.town_V6"			   
+           tier="3"
+           owner="Hero.lord_pope_5a"
+           culture="Culture.italian"
+           super_faction="Kingdom.pope"
+		   is_noble="true"
+           banner_key="11.128.19.1399.1438.764.764.1.0.89.505.83.116.607.708.504.463.0.0.0.505.83.116.607.708.1024.1065.0.0.0.505.83.116.607.708.1224.1065.0.0.0.505.83.116.607.708.304.463.0.0.0" />	
+<!-- removed clans 
+  <Faction id="clan_pope_6"
+           name="{=Colonna}Colonna"
+		   initial_home_settlement="Settlement.town_V6"			   
+           tier="5"
+           owner="Hero.lord_pope_6a"
+           culture="Culture.italian"
+           super_faction="Kingdom.pope"
+		   is_noble="true"
+           banner_key="11.83.19.1399.1438.779.782.1.0.89.322.143.116.614.717.764.811.1.0.0.340.143.116.208.243.762.430.1.0.0" />	 		   
+
+  <Faction id="clan_pope_7"
+           name="{=Bobone}Bobone"
+		   initial_home_settlement="Settlement.town_V6"			   
+           tier="5"
+           owner="Hero.lord_pope_7a"
+           culture="Culture.italian"
+           super_faction="Kingdom.pope"
+		   is_noble="true"
+           banner_key="11.127.40.1797.1834.776.738.1.0.-95.510.83.116.1730.666.733.825.0.0.-44.510.83.116.1730.666.929.726.0.0.-44.510.83.116.1730.666.621.1001.0.0.-44.505.127.116.898.292.771.506.1.0.0.505.40.116.1730.211.793.306.0.0.-1.505.40.116.1730.215.795.1223.0.0.0.505.40.116.1730.528.1288.754.0.0.-90.505.40.116.1730.528.237.820.0.0.-90.516.83.116.220.207.763.506.1.0.-39.220.83.116.220.207.763.506.1.0.0.220.83.116.171.161.763.506.1.0.0.503.83.116.61.57.763.506.1.0.0" />
+
+  <Faction id="clan_pope_8"
+           name="{=Manfredi}Manfredi"
+		   initial_home_settlement="Settlement.town_V6"			   
+           tier="5"
+           owner="Hero.lord_pope_8a"
+           culture="Culture.italian"
+           super_faction="Kingdom.pope"
+		   is_noble="true"
+           banner_key="11.127.40.1797.1834.776.738.1.0.-95.505.127.116.339.419.616.947.1.0.0.505.127.116.339.419.913.580.1.0.0.505.116.116.339.419.915.947.1.0.0.505.116.116.339.419.616.582.1.0.0.505.40.116.1730.211.793.306.0.0.-1.505.40.116.1730.215.795.1223.0.0.0.505.40.116.1730.528.1288.754.0.0.-90.505.40.116.1730.528.237.820.0.0.-90" />
+
+  <Faction id="clan_pope_9"
+           name="{=Gaetani}Gaetani"
+		   initial_home_settlement="Settlement.town_V6"			   
+           tier="5"
+           owner="Hero.lord_pope_9a"
+           culture="Culture.italian"
+           super_faction="Kingdom.pope"
+		   is_noble="true"
+           banner_key="11.84.40.1797.1834.776.738.1.0.-95.503.138.116.192.190.759.530.0.0.0.503.138.116.192.190.787.682.0.0.0.503.138.116.192.190.959.742.0.0.0.503.84.116.176.174.845.820.0.0.0.503.138.116.192.190.608.452.0.0.0.510.138.116.1191.836.887.740.0.0.-50.503.84.116.176.174.695.385.0.0.0.503.84.116.143.142.1001.1033.0.0.0.503.138.116.192.190.1148.967.0.0.0.503.138.116.192.190.969.915.0.0.0.503.84.116.176.174.1076.829.0.0.0.503.84.116.176.174.843.823.0.0.0.503.84.116.176.174.899.604.0.0.0.503.84.116.176.174.655.594.0.0.0.503.84.116.176.174.1004.1047.0.0.0.503.138.116.192.190.550.730.0.0.0.503.138.116.192.190.578.881.0.0.0.503.138.116.192.190.749.941.0.0.0.503.84.116.176.174.635.1019.0.0.0.503.138.116.192.190.398.652.0.0.0.510.138.116.1191.836.677.939.0.0.-50.503.84.116.176.174.486.584.0.0.0.503.84.116.143.142.791.1232.0.0.0.503.138.116.192.190.939.1167.0.0.0.503.138.116.192.190.759.1115.0.0.0.503.84.116.176.174.867.1029.0.0.0.503.84.116.176.174.633.1023.0.0.0.503.84.116.176.174.689.804.0.0.0.503.84.116.176.174.446.794.0.0.0.503.84.116.176.174.795.1246.0.0.0.505.40.116.1730.528.1288.754.0.0.-90.505.40.116.1730.211.793.306.0.0.-1.505.40.116.1730.215.795.1223.0.0.0.505.40.116.1730.528.237.820.0.0.-90" />
+
+  <Faction id="clan_pope_10"
+           name="{=Este}Este"
+		   initial_home_settlement="Settlement.town_V6"			   
+           tier="5"
+           owner="Hero.lord_pope_10a"
+           culture="Culture.italian"
+           super_faction="Kingdom.pope"
+		   is_noble="true"
+           banner_key="11.138.40.1797.1834.776.738.1.0.-95.104.127.116.589.656.764.759.1.0.0.340.131.116.101.113.768.498.1.0.0.506.116.116.24.27.752.556.1.0.-72.506.127.116.10.11.752.556.0.0.-72" />
+-->
+</Factions>

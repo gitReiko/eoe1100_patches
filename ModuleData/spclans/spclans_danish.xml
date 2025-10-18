@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Factions>
+
+  <Faction id="clan_danish_1"
+           name="{=Estridsen}Estridsen"
+		   initial_home_settlement="Settlement.town_roskilde"  			   
+           tier="2"
+           owner="Hero.lord_danish_1a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.denmark"
+		   is_noble="true"
+           banner_key="11.121.19.1836.1836.779.782.1.0.-30.141.119.116.540.643.766.534.1.0.0.141.119.116.431.513.762.799.1.0.0.141.119.116.367.437.771.1027.1.0.0.340.143.116.123.124.707.430.1.0.-17.340.143.116.111.112.717.717.1.0.-17.340.143.116.97.98.731.957.1.0.-17.514.83.116.55.50.521.967.1.0.0.514.83.116.50.45.944.743.0.0.0.514.83.116.50.45.964.975.0.0.0.514.83.116.50.45.507.715.0.0.0.514.83.116.50.45.988.472.0.0.0" />	
+		   
+  <Faction id="clan_danish_2"
+           name="{=Obotrite}Obotrite"
+		   initial_home_settlement="Settlement.castle_lubek"  			   
+           tier="2"
+           owner="Hero.lord_danish_2a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.denmark"
+		   is_noble="true"
+           banner_key="11.142.83.1836.1836.863.947.1.0.0.133.116.116.958.943.764.617.0.0.0.527.39.116.141.162.764.1035.1.0.89.512.142.116.865.815.444.357.0.0.33.512.142.116.865.815.1087.361.0.1.324.506.127.116.84.79.840.809.0.1.311.510.116.116.84.118.833.797.0.1.217.506.127.116.84.79.687.809.0.0.48.510.116.116.84.118.693.797.0.0.142" />
+		   
+  <Faction id="clan_danish_3"
+           name="{=Thorkilsson}Thorkilsson"
+		   initial_home_settlement="Settlement.town_lund"  		   
+           tier="2"
+           owner="Hero.lord_danish_3a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.denmark"
+		   is_noble="true"
+           banner_key="11.141.19.1399.1438.779.782.1.0.89.434.111.116.449.464.953.765.1.1.359.434.111.116.449.464.576.763.1.0.0.438.111.116.449.464.763.1056.1.1.359" />
+		   
+  <Faction id="clan_danish_4"
+           name="{=Hvide}Hvide"
+		   initial_home_settlement="Settlement.town_roskilde"  		   
+           tier="2"
+           owner="Hero.lord_danish_4a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.denmark"
+		   is_noble="true"
+           banner_key="11.141.19.1399.1438.779.782.1.0.89.521.111.116.653.674.761.757.1.0.-90" />
+		   
+  <Faction id="clan_danish_5"
+           name="{=Sverker}Sverker"
+		   initial_home_settlement="Settlement.town_aalborg" 		   
+           tier="2"
+           owner="Hero.lord_danish_5a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.denmark"
+		   is_noble="true"
+           banner_key="11.47.19.1836.1836.779.782.1.0.-30.518.12.116.684.696.770.763.0.1.-28.518.12.116.684.696.770.763.0.1.-58.518.47.116.631.642.771.762.0.1.-28.518.47.116.631.642.771.762.0.1.-58.518.12.116.590.600.770.761.0.1.-28.518.12.116.590.600.770.761.0.1.-58.120.48.116.317.322.767.791.1.1.2" />
+
+  <Faction id="clan_danish_6"
+           name="{=Galen}Galen"
+		   initial_home_settlement="Settlement.castle_viborg" 		   
+           tier="2"
+           owner="Hero.lord_danish_6a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.denmark"
+		   is_noble="true"
+           banner_key="11.127.143.1836.1836.863.947.1.0.0.505.138.116.2235.177.771.1072.0.0.0.505.138.116.2235.177.799.761.0.0.0.505.138.116.2235.177.827.456.0.0.0" />
+
+  <Faction id="clan_danish_7"
+           name="{=Gøye}Gøye"
+		   initial_home_settlement="Settlement.town_ribe" 			   
+           tier="2"
+           owner="Hero.lord_danish_7a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.denmark"
+		   is_noble="true"
+           banner_key="11.141.127.1836.1836.863.947.1.0.0.401.127.116.279.294.906.982.0.1.235.401.127.116.279.294.906.982.0.1.218.503.127.116.166.164.913.997.0.1.218.503.138.116.336.284.822.881.0.1.218.506.127.116.65.208.914.983.0.1.-136.514.127.116.88.29.873.943.0.1.43.401.127.116.279.294.735.751.0.1.235.401.127.116.279.294.735.751.0.1.218.503.127.116.166.164.741.765.0.1.218.503.138.116.336.284.651.649.0.1.218.506.127.116.65.208.742.752.0.1.-136.514.127.116.88.29.701.712.0.1.43.401.127.116.279.294.587.523.0.1.235.401.127.116.279.294.587.523.0.1.218.503.127.116.166.164.594.538.0.1.218.503.138.116.336.284.503.422.0.1.218.506.127.116.65.208.595.524.0.1.-136.514.127.116.88.29.554.484.0.1.43" />
+
+<!-- removed clans
+  <Faction id="clan_danish_8"
+           name="{=Bille}Bille"
+		   initial_home_settlement="Settlement.town_roskilde" 			   
+           tier="5"
+           owner="Hero.lord_danish_8a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.denmark"
+		   is_noble="true"
+           banner_key="11.127.143.1836.1836.863.947.1.0.0.505.127.127.477.1315.1270.758.0.1.0.505.127.127.477.1315.257.752.0.1.0.505.127.127.838.206.767.304.0.1.0.505.127.127.838.211.775.1225.0.1.0.505.83.116.349.214.616.489.0.1.0.505.83.116.349.214.915.672.0.1.0.505.83.116.349.214.616.858.0.1.0.505.83.116.349.214.915.1041.0.1.0" />
+
+  <Faction id="clan_danish_9"
+           name="{=Krag}Krag"
+		   initial_home_settlement="Settlement.town_roskilde" 		   
+           tier="5"
+           owner="Hero.lord_danish_9a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.denmark"
+		   is_noble="true"
+           banner_key="11.131.143.1836.1836.863.947.1.0.0.503.142.116.40.40.735.1021.1.0.0.503.142.116.40.40.717.1020.1.0.0.503.142.116.40.40.725.1025.1.0.0.503.142.116.40.40.709.1028.1.0.0.503.142.116.40.40.726.1032.1.0.0.503.142.116.40.40.693.987.1.0.0.503.142.116.40.40.675.986.1.0.0.503.142.116.40.40.683.991.1.0.0.503.142.116.40.40.668.994.1.0.0.503.142.116.40.40.684.998.1.0.0.118.116.127.585.631.789.750.0.0.0.506.127.116.60.60.650.518.1.0.-48.505.116.116.23.67.640.509.0.0.-48" />
+
+  <Faction id="clan_danish_10"
+           name="{=Thott}Thott"
+		   initial_home_settlement="Settlement.town_roskilde" 		   
+           tier="5"
+           owner="Hero.lord_danish_10a"
+           culture="Culture.sturgia"
+           super_faction="Kingdom.denmark"
+		   is_noble="true"
+           banner_key="11.127.143.1836.1836.863.947.1.0.0.505.127.127.477.1315.1270.758.0.1.0.505.127.127.477.1315.257.752.0.1.0.505.127.127.838.206.767.304.0.1.0.505.127.127.838.211.775.1225.0.1.0.505.83.116.349.429.616.580.0.1.0.505.84.116.349.429.616.949.0.1.0.505.84.116.349.429.915.580.0.1.0.505.83.116.349.429.913.949.0.1.0" />
+ -->
+</Factions>

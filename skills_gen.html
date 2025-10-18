@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        #header {
+            color: #333;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .skill-display {
+            margin-top: 0px;
+            margin-bottom: 1px;
+            color: #333;
+        }
+
+        .tooltip {
+            position: absolute;
+            background: #333;
+            color: #fff;
+            padding: 6px 10px;
+            border-radius: 4px;
+            font-size: 14px;
+            pointer-events: none;
+            z-index: 1000;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .tooltip.show {
+            opacity: 1;
+        }
+    </style>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<h1 id="header">Skills gen</h1>
+
+
+<p>
+    <span><button onclick="gen_super_king()" >Super King</button></span>
+    <span><button onclick="gen_strong_knight()" >Knight (strong)</button></span>
+    <span><button onclick="gen_weak_knight()" >Knight (weak)</button></span>
+    <span><button onclick="gen_strong_lady()" >Lady (strong)</button></span>
+    <span><button onclick="gen_weak_lady()" >Lady (weak)</button></span>
+</p>
+<p>
+    <span><button onclick="gen_strong_horse_archer()" >Horse Archer (strong)</button></span>
+    <span><button onclick="gen_weak_horse_archer()" >Horse Archer (weak)</button></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</p>
+
+
+
+
+
+
+<hr/>
+
+<div id="copyPaste"><p id="Engineering" data-value="150" class="skill-display" >&lt;skill id="Engineering" value="<span id="Engineering-display">0</span>" /&gt;</p>
+<p id="Medicine" data-value="125" class="skill-display" >&lt;skill id="Medicine" value="<span id="Medicine-display">0</span>" /&gt;</p>
+<p id="Leadership" data-value="125" class="skill-display" >&lt;skill id="Leadership" value="<span id="Leadership-display">0</span>" /&gt;</p>
+<p id="Steward" data-value="175" class="skill-display" >&lt;skill id="Steward" value="<span id="Steward-display">0</span>" /&gt;</p>
+<p id="Trade" data-value="100" class="skill-display" >&lt;skill id="Trade" value="<span id="Trade-display">0</span>" /&gt;</p>
+<p id="Charm" data-value="100" class="skill-display" >&lt;skill id="Charm" value="<span id="Charm-display">0</span>" /&gt;</p>
+<p id="Roguery" data-value="125" class="skill-display" >&lt;skill id="Roguery" value="<span id="Roguery-display">0</span>" /&gt;</p>
+<p id="Scouting" data-value="125" class="skill-display" >&lt;skill id="Scouting" value="<span id="Scouting-display">0</span>" /&gt;</p>
+<p id="Tactics" data-value="175" class="skill-display" >&lt;skill id="Tactics" value="<span id="Tactics-display">0</span>" /&gt;</p>
+<p id="Crafting" data-value="75" class="skill-display" >&lt;skill id="Crafting" value="<span id="Crafting-display">0</span>" /&gt;</p>
+<p id="Athletics" data-value="100" class="skill-display" >&lt;skill id="Athletics" value="<span id="Athletics-display">0</span>" /&gt;</p>
+<p id="Riding" data-value="175" class="skill-display" >&lt;skill id="Riding" value="<span id="Riding-display">0</span>" /&gt;</p>
+<p id="Throwing" data-value="50" class="skill-display" >&lt;skill id="Throwing" value="<span id="Throwing-display">0</span>" /&gt;</p>
+<p id="Crossbow" data-value="100" class="skill-display" >&lt;skill id="Crossbow" value="<span id="Crossbow-display">0</span>" /&gt;</p>
+<p id="Bow" data-value="50" class="skill-display" >&lt;skill id="Bow" value="<span id="Bow-display">0</span>" /&gt;</p>
+<p id="Polearm" data-value="200" class="skill-display" >&lt;skill id="Polearm" value="<span id="Polearm-display">0</span>" /&gt;</p>
+<p id="TwoHanded" data-value="50" class="skill-display" >&lt;skill id="TwoHanded" value="<span id="TwoHanded-display">0</span>" /&gt;</p>
+<p id="OneHanded" data-value="150" class="skill-display" >&lt;skill id="OneHanded" value="<span id="OneHanded-display">0</span>" /&gt;</p></div>
+
+
+<script>
+
+$(document).ready(function () {
+  $("button").on("click", function (e) {
+    // copy skills
+    navigator.clipboard.writeText($('#copyPaste').text());
+
+    // tooltip
+    const $tooltip = $("<div class='tooltip'>Copied!</div>").appendTo("body");
+
+    $tooltip.css({
+      top: e.pageY + 30 + "px",
+      left: e.pageX + 30 + "px"
+    });
+
+    setTimeout(() => $tooltip.addClass("show"), 10);
+
+    setTimeout(() => {
+      $tooltip.removeClass("show");
+      setTimeout(() => $tooltip.remove(), 300);
+    }, 350);
+  });
+});
+
+function get_random_skill(min, max) {
+    var multiplier = 25
+    var randomNumber = Math.floor(Math.random() * (max - min + 1)) + min
+    return randomNumber * 25
+}
+
+function gen_super_king() {
+    $('#Engineering-display').text(get_random_skill(6, 12))
+    $('#Medicine-display').text(get_random_skill(5, 12))
+    $('#Leadership-display').text(get_random_skill(9, 12))
+    $('#Steward-display').text(get_random_skill(8, 12))
+    $('#Trade-display').text(get_random_skill(3, 9))
+    $('#Charm-display').text(get_random_skill(8, 12))
+    $('#Roguery-display').text(get_random_skill(5, 12))
+    $('#Scouting-display').text(get_random_skill(6, 12))
+    $('#Tactics-display').text(get_random_skill(8, 12))
+    $('#Crafting-display').text(get_random_skill(0, 5))
+    $('#Athletics-display').text(get_random_skill(6, 12))
+    $('#Riding-display').text(get_random_skill(8, 12))
+    $('#Throwing-display').text(get_random_skill(3, 9))
+    $('#Crossbow-display').text(get_random_skill(0, 9))
+    $('#Bow-display').text(get_random_skill(6, 12))
+    $('#Polearm-display').text(get_random_skill(7, 12))
+    $('#TwoHanded-display').text(get_random_skill(6, 12))
+    $('#OneHanded-display').text(get_random_skill(7, 12))
+}
+
+function gen_strong_knight() {
+    $('#Engineering-display').text(get_random_skill(4, 9))
+    $('#Medicine-display').text(get_random_skill(4, 9))
+    $('#Leadership-display').text(get_random_skill(7, 12))
+    $('#Steward-display').text(get_random_skill(4, 12))
+    $('#Trade-display').text(get_random_skill(0, 4))
+    $('#Charm-display').text(get_random_skill(2, 9))
+    $('#Roguery-display').text(get_random_skill(3, 12))
+    $('#Scouting-display').text(get_random_skill(6, 12))
+    $('#Tactics-display').text(get_random_skill(6, 12))
+    $('#Crafting-display').text(get_random_skill(0, 3))
+    $('#Athletics-display').text(get_random_skill(3, 6))
+    $('#Riding-display').text(get_random_skill(8, 12))
+    $('#Throwing-display').text(get_random_skill(1, 3))
+    $('#Crossbow-display').text(get_random_skill(0, 3))
+    $('#Bow-display').text(get_random_skill(2, 5))
+    $('#Polearm-display').text(get_random_skill(7, 12))
+    $('#TwoHanded-display').text(get_random_skill(4, 8))
+    $('#OneHanded-display').text(get_random_skill(7, 12))
+}
+
+function gen_weak_knight() {
+    $('#Engineering-display').text(get_random_skill(0, 5))
+    $('#Medicine-display').text(get_random_skill(0, 6))
+    $('#Leadership-display').text(get_random_skill(4, 8))
+    $('#Steward-display').text(get_random_skill(4, 7))
+    $('#Trade-display').text(get_random_skill(0, 4))
+    $('#Charm-display').text(get_random_skill(2, 5))
+    $('#Roguery-display').text(get_random_skill(2, 7))
+    $('#Scouting-display').text(get_random_skill(4, 8))
+    $('#Tactics-display').text(get_random_skill(6, 10))
+    $('#Crafting-display').text(get_random_skill(0, 3))
+    $('#Athletics-display').text(get_random_skill(3, 6))
+    $('#Riding-display').text(get_random_skill(7, 10))
+    $('#Throwing-display').text(get_random_skill(0, 3))
+    $('#Crossbow-display').text(get_random_skill(0, 3))
+    $('#Bow-display').text(get_random_skill(2, 5))
+    $('#Polearm-display').text(get_random_skill(7, 12))
+    $('#TwoHanded-display').text(get_random_skill(2, 8))
+    $('#OneHanded-display').text(get_random_skill(6, 10))
+}
+
+function gen_strong_lady() {
+    $('#Engineering-display').text(get_random_skill(4, 12))
+    $('#Medicine-display').text(get_random_skill(6, 12))
+    $('#Leadership-display').text(get_random_skill(4, 10))
+    $('#Steward-display').text(get_random_skill(8, 12))
+    $('#Trade-display').text(get_random_skill(6, 12))
+    $('#Charm-display').text(get_random_skill(6, 12))
+    $('#Roguery-display').text(get_random_skill(3, 12))
+    $('#Scouting-display').text(get_random_skill(2, 5))
+    $('#Tactics-display').text(get_random_skill(2, 5))
+    $('#Crafting-display').text(get_random_skill(0, 5))
+    $('#Athletics-display').text(get_random_skill(3, 7))
+    $('#Riding-display').text(get_random_skill(3, 7))
+    $('#Throwing-display').text(get_random_skill(0, 4))
+    $('#Crossbow-display').text(get_random_skill(0, 8))
+    $('#Bow-display').text(get_random_skill(5, 10))
+    $('#Polearm-display').text(get_random_skill(0, 4))
+    $('#TwoHanded-display').text(0)
+    $('#OneHanded-display').text(get_random_skill(2, 5))
+}
+
+function gen_weak_lady() {
+    $('#Engineering-display').text(get_random_skill(1, 5))
+    $('#Medicine-display').text(get_random_skill(2, 6))
+    $('#Leadership-display').text(get_random_skill(0, 5))
+    $('#Steward-display').text(get_random_skill(4, 9))
+    $('#Trade-display').text(get_random_skill(3, 7))
+    $('#Charm-display').text(get_random_skill(3, 7))
+    $('#Roguery-display').text(get_random_skill(3, 6))
+    $('#Scouting-display').text(get_random_skill(0, 4))
+    $('#Tactics-display').text(get_random_skill(0, 3))
+    $('#Crafting-display').text(get_random_skill(0, 3))
+    $('#Athletics-display').text(get_random_skill(3, 5))
+    $('#Riding-display').text(get_random_skill(3, 5))
+    $('#Throwing-display').text(get_random_skill(0, 4))
+    $('#Crossbow-display').text(get_random_skill(0, 6))
+    $('#Bow-display').text(get_random_skill(3, 7))
+    $('#Polearm-display').text(0)
+    $('#TwoHanded-display').text(0)
+    $('#OneHanded-display').text(get_random_skill(2, 3))
+}
+
+function gen_strong_horse_archer() {
+    $('#Engineering-display').text(get_random_skill(2, 8))
+    $('#Medicine-display').text(get_random_skill(2,6))
+    $('#Leadership-display').text(get_random_skill(5, 12))
+    $('#Steward-display').text(get_random_skill(2, 9))
+    $('#Trade-display').text(get_random_skill(4, 8))
+    $('#Charm-display').text(get_random_skill(2, 9))
+    $('#Roguery-display').text(get_random_skill(5, 12))
+    $('#Scouting-display').text(get_random_skill(6, 12))
+    $('#Tactics-display').text(get_random_skill(6, 12))
+    $('#Crafting-display').text(get_random_skill(0, 2))
+    $('#Athletics-display').text(get_random_skill(2, 6))
+    $('#Riding-display').text(get_random_skill(8, 12))
+    $('#Throwing-display').text(get_random_skill(3, 9))
+    $('#Crossbow-display').text(0)
+    $('#Bow-display').text(get_random_skill(7, 12))
+    $('#Polearm-display').text(get_random_skill(5, 12))
+    $('#TwoHanded-display').text(get_random_skill(0, 5))
+    $('#OneHanded-display').text(get_random_skill(4, 9))
+}
+
+function gen_weak_horse_archer() {
+    $('#Engineering-display').text(get_random_skill(2, 4))
+    $('#Medicine-display').text(get_random_skill(0, 4))
+    $('#Leadership-display').text(get_random_skill(2, 7))
+    $('#Steward-display').text(get_random_skill(2, 8))
+    $('#Trade-display').text(get_random_skill(0, 5))
+    $('#Charm-display').text(get_random_skill(1, 7))
+    $('#Roguery-display').text(get_random_skill(3, 7))
+    $('#Scouting-display').text(get_random_skill(3, 7))
+    $('#Tactics-display').text(get_random_skill(2, 6))
+    $('#Crafting-display').text(0)
+    $('#Athletics-display').text(get_random_skill(2, 6))
+    $('#Riding-display').text(get_random_skill(6, 10))
+    $('#Throwing-display').text(get_random_skill(2, 8))
+    $('#Crossbow-display').text(0)
+    $('#Bow-display').text(get_random_skill(6, 10))
+    $('#Polearm-display').text(get_random_skill(4, 8))
+    $('#TwoHanded-display').text(get_random_skill(0, 3))
+    $('#OneHanded-display').text(get_random_skill(4, 8))
+}
+
+</script>
+
+
+</body>
+</html> 
+
+

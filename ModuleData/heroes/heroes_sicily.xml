@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Heroes>
+
+   <Hero id="lord_sicily_1a" spouse="Hero.lord_sicily_1b" faction="Faction.clan_sicily_1" text="{=lord_sicily_1a.text}Roger I, nicknamed Roger Bosso and The Great, was a Norman nobleman who became the first Count of Sicily from 1071 to 1101. He was a member of the House of Hauteville, and his descendants in the male line continued to rule Sicily down to 1194. Roger was born in Normandy, and came to southern Italy as a young man in 1057. He participated in several military expeditions against the Emirate of Sicily beginning in 1061. He was invested with part of Sicily and the title of count by his brother, Robert Guiscard, Duke of Apulia, in 1071. By 1090, he had conquered the entire island. In 1091, he conquered Malta. The state he created was merged with the Duchy of Apulia in 1127 and became the Kingdom of Sicily in 1130." />
+   <Hero id="lord_sicily_1b" spouse="Hero.lord_sicily_1a" faction="Faction.clan_sicily_1" />
+   <Hero id="lord_sicily_1c" father="Hero.lord_sicily_1a" faction="Faction.clan_sicily_1" />
+   <Hero id="lord_sicily_1d" father="Hero.lord_sicily_1a" faction="Faction.clan_sicily_1" />
+   <Hero id="lord_sicily_1e" father="Hero.lord_sicily_1a" faction="Faction.clan_sicily_1" />
+   
+   <Hero id="lord_sicily_2a" spouse="Hero.lord_sicily_2b" faction="Faction.clan_sicily_2" />
+   <Hero id="lord_sicily_2b" spouse="Hero.lord_sicily_2a" faction="Faction.clan_sicily_2" />
+   
+   <Hero id="lord_sicily_3a" spouse="Hero.lord_sicily_3b" faction="Faction.clan_sicily_3" />
+   <Hero id="lord_sicily_3b" spouse="Hero.lord_sicily_3a" faction="Faction.clan_sicily_3" />
+   <Hero id="lord_sicily_3c" father="Hero.lord_sicily_3a" mother="Hero.lord_sicily_3b" faction="Faction.clan_sicily_3" />
+   
+   <Hero id="lord_sicily_4a" spouse="Hero.lord_sicily_4b" faction="Faction.clan_sicily_4" />
+   <Hero id="lord_sicily_4b" spouse="Hero.lord_sicily_4a" faction="Faction.clan_sicily_4" />
+   
+   <Hero id="lord_sicily_5a" spouse="Hero.lord_sicily_5b" faction="Faction.clan_sicily_5" />
+   <Hero id="lord_sicily_5b" spouse="Hero.lord_sicily_5a" faction="Faction.clan_sicily_5" />
+   <Hero id="lord_sicily_5c" faction="Faction.clan_sicily_5" />
+ 
+   <Hero id="lord_sicily_6a" spouse="Hero.lord_sicily_6b" faction="Faction.clan_sicily_6" />
+   <Hero id="lord_sicily_6b" spouse="Hero.lord_sicily_6a" faction="Faction.clan_sicily_6" />
+ 
+   <Hero id="lord_sicily_7a" spouse="Hero.lord_sicily_7b" faction="Faction.clan_sicily_7" />
+   <Hero id="lord_sicily_7b" spouse="Hero.lord_sicily_7a" faction="Faction.clan_sicily_7" />
+<!--
+   <Hero id="lord_sicily_8a" spouse="Hero.lord_sicily_8b" faction="Faction.clan_sicily_8" />
+   <Hero id="lord_sicily_8b" spouse="Hero.lord_sicily_8a" faction="Faction.clan_sicily_8" />
+
+   <Hero id="lord_sicily_9a" spouse="Hero.lord_sicily_9b" faction="Faction.clan_sicily_9" />
+   <Hero id="lord_sicily_9b" spouse="Hero.lord_sicily_9a" faction="Faction.clan_sicily_9" />
+
+   <Hero id="lord_sicily_10a" spouse="Hero.lord_sicily_10b" faction="Faction.clan_sicily_10" />
+   <Hero id="lord_sicily_10b" spouse="Hero.lord_sicily_10a" faction="Faction.clan_sicily_10" />   
+-->
+</Heroes>
