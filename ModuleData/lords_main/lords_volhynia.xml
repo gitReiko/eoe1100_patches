@@ -15,23 +15,24 @@
     <BodyProperties version="4" age="22.24" weight="0.6921" build="0.689"  key="0005AC0800000303797664884966BB9B64A9866295A0967774414A498A83468600AAA6030AA7B7A500000000000000000000000000000000000000003D3C2005"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="150" />
-        <skill id="Medicine" value="125" />
-        <skill id="Leadership" value="275" />
-        <skill id="Steward" value="175" />
-        <skill id="Trade" value="125" />
-        <skill id="Charm" value="225" />
-        <skill id="Roguery" value="125" />
-        <skill id="Scouting" value="200" />
-        <skill id="Tactics" value="275" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="225" />
-        <skill id="Throwing" value="175" />
-        <skill id="Bow" value="150" />
-        <skill id="Crossbow" value="175" />
-        <skill id="Polearm" value="275" />
-        <skill id="TwoHanded" value="175" />
-        <skill id="OneHanded" value="250" />
+<skill id="Engineering" value="200" />
+<skill id="Medicine" value="175" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="250" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="200" />
+<skill id="Tactics" value="275" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="275" />
+<skill id="TwoHanded" value="200" />
+<skill id="OneHanded" value="250" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-1" />
@@ -63,21 +64,24 @@
     <BodyProperties version="4" age="22.24" weight="0.4799" build="0.2485"  key="0008000E40B4100386A66476488A6DAC653ECC6586879685B7A6448A88BB468400647603066777A8000000000000000000000000000000000000000062D410C3"  />
     </face>
 	<skills>
-        <skill id="Tactics" value="50" />
-        <skill id="Engineering" value="50" />
-        <skill id="Medicine" value="125" />
-        <skill id="Leadership" value="75" />
-        <skill id="Steward" value="175" />
-        <skill id="Trade" value="150" />
-        <skill id="Charm" value="100" />
-        <skill id="Roguery" value="50" />
-        <skill id="Scouting" value="25" />
-        <skill id="Crafting" value="25" />
-        <skill id="Bow" value="50" />
-        <skill id="Crossbow" value="50" />
-        <skill id="OneHanded" value="25" />
-        <skill id="Riding" value="75" />
-        <skill id="Athletics" value="50" />
+<skill id="Engineering" value="0" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="125" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="1" />
@@ -109,23 +113,24 @@
     <BodyProperties version="4" age="22.24" weight="0.4954" build="0.3719"  key="00089C0A40003286797666876766B89966A9866295809677744346498884468600867603087797A50000000000000000000000000000000000000000531C3005"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="40" />
-        <skill id="Leadership" value="125" />
-        <skill id="Steward" value="100" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="100" />
-        <skill id="Roguery" value="50" />
-        <skill id="Scouting" value="100" />
-        <skill id="Tactics" value="150" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="150" />
-        <skill id="Throwing" value="125" />
-        <skill id="Bow" value="75" />
-        <skill id="Crossbow" value="75" />
-        <skill id="Polearm" value="150" />
-        <skill id="TwoHanded" value="100" />
-        <skill id="OneHanded" value="125" />
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="275" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="225" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="275" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="275" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -157,23 +162,24 @@
     <BodyProperties version="4" age="22.24" weight="0.5108" build="0.314"  key="0005AC08C000000E755674885966999B6589866396A2967974425869898446860055860305A7A79500000000000000000000000000000000000000003CAC2005"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="25" />
-        <skill id="Medicine" value="25" />
-        <skill id="Leadership" value="50" />
-        <skill id="Steward" value="50" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="125" />
-        <skill id="Roguery" value="75" />
-        <skill id="Scouting" value="125" />
-        <skill id="Tactics" value="75" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="100" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="75" />
-        <skill id="Crossbow" value="75" />
-        <skill id="Polearm" value="125" />
-        <skill id="TwoHanded" value="25" />
-        <skill id="OneHanded" value="75" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="225" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -205,23 +211,24 @@
     <BodyProperties version="4" age="22.24" weight="0.1867" build="0.588"  key="0005D40B8F00300677568688597A899E658B866676B49679754468696984478600A936030A37A79500000000000000000000000000000000000000003D5C4004"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="125" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="175" />
-        <skill id="Steward" value="75" />
-        <skill id="Trade" value="75" />
-        <skill id="Charm" value="150" />
-        <skill id="Roguery" value="50" />
-        <skill id="Scouting" value="125" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="125" />
-        <skill id="Throwing" value="125" />
-        <skill id="Bow" value="100" />
-        <skill id="Crossbow" value="100" />
-        <skill id="Polearm" value="150" />
-        <skill id="TwoHanded" value="75" />
-        <skill id="OneHanded" value="125" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="200" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -253,23 +260,24 @@
     <BodyProperties version="4" age="22.24" weight="0.2704" build="0.5962"  key="0018BC0C402C12CD93384847A54A78A5989C899AA626D676716B83643865B2550039460303B64A970000000000000000000000000000000000000000766C0044"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="100" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="125" />
-        <skill id="Steward" value="50" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="100" />
-        <skill id="Roguery" value="25" />
-        <skill id="Scouting" value="100" />
-        <skill id="Tactics" value="100" />
-        <skill id="Athletics" value="50" />
-        <skill id="Riding" value="125" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="75" />
-        <skill id="Crossbow" value="75" />
-        <skill id="Polearm" value="150" />
-        <skill id="TwoHanded" value="25" />
-        <skill id="OneHanded" value="100" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="225" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="75" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="200" />
+<skill id="OneHanded" value="200" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -301,23 +309,24 @@
     <BodyProperties version="4" age="22.24" weight="0.4336" build="0.4915"  key="0005B40A402C028267352576998957994AA967889ACA89B956326867597444360067760306626474000000000000000000000000000000000000000026C44144"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="125" />
-        <skill id="Steward" value="150" />
-        <skill id="Trade" value="100" />
-        <skill id="Charm" value="75" />
-        <skill id="Roguery" value="50" />
-        <skill id="Scouting" value="75" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="125" />
-        <skill id="Riding" value="125" />
-        <skill id="Throwing" value="125" />
-        <skill id="Bow" value="175" />
-        <skill id="Crossbow" value="200" />
-        <skill id="Polearm" value="100" />
-        <skill id="TwoHanded" value="75" />
-        <skill id="OneHanded" value="125" />
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="225" />
+<skill id="Leadership" value="300" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="50" />
+<skill id="Roguery" value="275" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="150" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="275" />
+<skill id="TwoHanded" value="200" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -349,20 +358,24 @@
     <BodyProperties version="4" age="22.24" weight="0.5802" build="0.2556"  key="0018A00800B4300359B995B64D658B1CCA643A8675E654AD92994762B39858AC0044960304868D68000000000000000000000000000000000000000074844103"  />
     </face>
 	<skills>
-        <skill id="Tactics" value="25" />
-        <skill id="Engineering" value="25" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="50" />
-        <skill id="Steward" value="125" />
-        <skill id="Trade" value="150" />
-        <skill id="Charm" value="125" />
-        <skill id="Roguery" value="75" />
-        <skill id="Scouting" value="50" />
-        <skill id="Bow" value="100" />
-        <skill id="Crossbow" value="100" />
-        <skill id="OneHanded" value="25" />
-        <skill id="Riding" value="25" />
-        <skill id="Athletics" value="50" />
+<skill id="Engineering" value="25" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="225" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="0" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -394,23 +407,24 @@
     <BodyProperties version="4" age="22.24" weight="0.4336" build="0.4915"  key="0005E408D72C00C5673585768989579947A967889AAAC5B956356857677444560067760306426494000000000000000000000000000000000000000026C44144"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="100" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="100" />
-        <skill id="Steward" value="100" />
-        <skill id="Trade" value="75" />
-        <skill id="Charm" value="100" />
-        <skill id="Roguery" value="50" />
-        <skill id="Scouting" value="125" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="150" />
-        <skill id="Riding" value="75" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="150" />
-        <skill id="Crossbow" value="125" />
-        <skill id="Polearm" value="150" />
-        <skill id="TwoHanded" value="50" />
-        <skill id="OneHanded" value="100" />
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="50" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="50" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="250" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -442,23 +456,24 @@
     <BodyProperties version="4" age="22.24" weight="0.3179" build="0.2485"  key="0008AC09802C328839364596998977976AA767888AAA898956346867697444570084560308526484000000000000000000000000000000000000000027042002"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="40" />
-        <skill id="Medicine" value="25" />
-        <skill id="Leadership" value="50" />
-        <skill id="Steward" value="50" />
-        <skill id="Trade" value="25" />
-        <skill id="Charm" value="75" />
-        <skill id="Roguery" value="25" />
-        <skill id="Scouting" value="75" />
-        <skill id="Tactics" value="50" />
-        <skill id="Athletics" value="100" />
-        <skill id="Riding" value="25" />
-        <skill id="Throwing" value="50" />
-        <skill id="Bow" value="100" />
-        <skill id="Crossbow" value="100" />
-        <skill id="Polearm" value="50" />
-        <skill id="TwoHanded" value="25" />
-        <skill id="OneHanded" value="50" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="25" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="225" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="125" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="75" />
+<skill id="OneHanded" value="200" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -490,9 +505,24 @@
     <BodyProperties version="4" age="22.24" weight="0.6188" build="0.4645"  key="00088806C02C038E39374596898977A76AAD67888AAA898976346869598445570057960305556474000000000000000000000000000000000000000026AC2002"  />
     </face>
 	<skills>
-        <skill id="Charm" value="15" />
-        <skill id="Roguery" value="10" />
-        <skill id="Scouting" value="15" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="0" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="75" />
+<skill id="OneHanded" value="150" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -524,23 +554,24 @@
     <BodyProperties version="4" age="22" weight="0.6188" build="0.3989"  key="0005AC0D802C038E693525769889579A458967889AAA89A956326A67587444360086960308646474000000000000000000000000000000000000000027044144"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="150" />
-        <skill id="Medicine" value="125" />
-        <skill id="Leadership" value="275" />
-        <skill id="Steward" value="175" />
-        <skill id="Trade" value="125" />
-        <skill id="Charm" value="225" />
-        <skill id="Roguery" value="125" />
-        <skill id="Scouting" value="200" />
-        <skill id="Tactics" value="275" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="225" />
-        <skill id="Throwing" value="175" />
-        <skill id="Bow" value="150" />
-        <skill id="Crossbow" value="175" />
-        <skill id="Polearm" value="275" />
-        <skill id="TwoHanded" value="175" />
-        <skill id="OneHanded" value="250" />
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="250" />
+<skill id="Steward" value="150" />
+<skill id="Trade" value="0" />
+<skill id="Charm" value="50" />
+<skill id="Roguery" value="100" />
+<skill id="Scouting" value="300" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="225" />
+<skill id="Throwing" value="75" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -572,23 +603,24 @@
     <BodyProperties version="4" age="22.12" weight="0.4259" build="0.5181"  key="000AA40B800000883BE3878A85328428AA97A498D247777A4A743DC98988D75D0098660309A7142900000000000000000000000000000000000000004F3410C2"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="150" />
-        <skill id="Medicine" value="125" />
-        <skill id="Leadership" value="275" />
-        <skill id="Steward" value="150" />
-        <skill id="Trade" value="75" />
-        <skill id="Charm" value="150" />
-        <skill id="Roguery" value="100" />
-        <skill id="Scouting" value="150" />
-        <skill id="Tactics" value="200" />
-        <skill id="Athletics" value="100" />
-        <skill id="Riding" value="200" />
-        <skill id="Throwing" value="75" />
-        <skill id="Bow" value="125" />
-        <skill id="Crossbow" value="125" />
-        <skill id="Polearm" value="275" />
-        <skill id="TwoHanded" value="125" />
-        <skill id="OneHanded" value="175" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="200" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="225" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="225" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-2" />
@@ -620,23 +652,24 @@
     <BodyProperties version="4" age="22.12" weight="0.4066" build="0.272"  key="00054C0A50FC294E8A987646859CA4458A77725487C48A574B837965898D94160074660307AA6A63000000000000000000000000000000000000000058EC3082"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="100" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="175" />
-        <skill id="Steward" value="100" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="75" />
-        <skill id="Roguery" value="100" />
-        <skill id="Scouting" value="150" />
-        <skill id="Tactics" value="100" />
-        <skill id="Athletics" value="100" />
-        <skill id="Riding" value="250" />
-        <skill id="Throwing" value="115" />
-        <skill id="Bow" value="100" />
-        <skill id="Crossbow" value="100" />
-        <skill id="Polearm" value="250" />
-        <skill id="TwoHanded" value="125" />
-        <skill id="OneHanded" value="200" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="200" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="100" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="200" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-2" />
@@ -668,22 +701,24 @@
     <BodyProperties version="4" age="22.24" weight="0.4546" build="0.3488"  key="0002540414FC33CF95A7D33A745C39948987A22EADA48955A3498C374C896A790065760306874D97000000000000000000000000000000000000000044CC8082"  />
     </face>
 	<skills>
-        <skill id="Medicine" value="50" />
-        <skill id="Leadership" value="125" />
-        <skill id="Steward" value="175" />
-        <skill id="Trade" value="125" />
-        <skill id="Charm" value="150" />
-        <skill id="Roguery" value="125" />
-        <skill id="Scouting" value="125" />
-        <skill id="Tactics" value="75" />
-        <skill id="Athletics" value="100" />
-        <skill id="Riding" value="225" />
-        <skill id="Throwing" value="50" />
-        <skill id="Bow" value="75" />
-        <skill id="Crossbow" value="75" />
-        <skill id="Polearm" value="200" />
-        <skill id="TwoHanded" value="50" />
-        <skill id="OneHanded" value="175" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="75" />
+<skill id="Charm" value="50" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="175" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="150" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -715,18 +750,24 @@
     <BodyProperties version="4" age="22.24" weight="0.2677" build="0.2948"  key="000218020000100498245888889796567689B9793B7A8749594AB566A5763799005446030545623500000000000000000000000000000000000000004E9C4004"  />
     </face>
 	<skills>
-        <skill id="Tactics" value="50" />
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="50" />
-        <skill id="Steward" value="225" />
-        <skill id="Trade" value="175" />
-        <skill id="Charm" value="175" />
-        <skill id="Bow" value="75" />
-        <skill id="Crossbow" value="75" />
-        <skill id="OneHanded" value="25" />
-        <skill id="Riding" value="50" />
-        <skill id="Athletics" value="50" />
+<skill id="Engineering" value="0" />
+<skill id="Medicine" value="0" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="125" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-1" />
@@ -758,22 +799,24 @@
     <BodyProperties version="4" age="22.24" weight="0.3565" build="0.3488"  key="0008740540FC03CF96A7D33A745C39948989A22EADA48955A3498C57598969790075560307775A97000000000000000000000000000000000000000044F48086"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="50" />
-        <skill id="Leadership" value="100" />
-        <skill id="Steward" value="50" />
-        <skill id="Trade" value="25" />
-        <skill id="Charm" value="100" />
-        <skill id="Scouting" value="100" />
-        <skill id="Tactics" value="100" />
-        <skill id="Athletics" value="50" />
-        <skill id="Riding" value="125" />
-        <skill id="Throwing" value="50" />
-        <skill id="Bow" value="75" />
-        <skill id="Crossbow" value="75" />
-        <skill id="Polearm" value="150" />
-        <skill id="TwoHanded" value="50" />
-        <skill id="OneHanded" value="125" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="100" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="225" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="175" />
+<skill id="TwoHanded" value="100" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="1" />
@@ -805,23 +848,24 @@
     <BodyProperties version="4" age="22.24" weight="0.75" build="0.2485"  key="0005C8080000000F797674894D8B7B9C64B976649595967774424C59898466960094B6030977878500000000000000000000000000000000000000003D346002"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="50" />
-        <skill id="Leadership" value="100" />
-        <skill id="Steward" value="125" />
-        <skill id="Trade" value="25" />
-        <skill id="Charm" value="75" />
-        <skill id="Roguery" value="25" />
-        <skill id="Scouting" value="125" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="100" />
-        <skill id="Riding" value="125" />
-        <skill id="Throwing" value="100" />
-        <skill id="Bow" value="75" />
-        <skill id="Crossbow" value="100" />
-        <skill id="Polearm" value="100" />
-        <skill id="TwoHanded" value="50" />
-        <skill id="OneHanded" value="125" />
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="200" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="250" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="175" />
+<skill id="Tactics" value="225" />
+<skill id="Crafting" value="50" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="100" />
+<skill id="Polearm" value="300" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -853,22 +897,24 @@
     <BodyProperties version="4" age="22.24" weight="0.8392" build="0.4221"  key="00159405404410C84767496BAAAD7479E7B8898A559AA998843CCD914B8823980076D60307758759000000000000000000000000000000000000000056EC50C2"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="150" />
-        <skill id="Medicine" value="125" />
-        <skill id="Leadership" value="175" />
-        <skill id="Steward" value="125" />
-        <skill id="Trade" value="125" />
-        <skill id="Charm" value="175" />
-        <skill id="Scouting" value="125" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="50" />
-        <skill id="Riding" value="125" />
-        <skill id="Throwing" value="50" />
-        <skill id="Bow" value="100" />
-        <skill id="Crossbow" value="100" />
-        <skill id="Polearm" value="150" />
-        <skill id="TwoHanded" value="75" />
-        <skill id="OneHanded" value="125" />
+<skill id="Engineering" value="125" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="175" />
+<skill id="Steward" value="100" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="75" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="75" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="50" />
+<skill id="Polearm" value="200" />
+<skill id="TwoHanded" value="175" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-1" />
@@ -900,23 +946,24 @@
     <BodyProperties version="4" age="22.14" weight="0.3099" build="0.2395"  key="0008680E4070181A6358186374C69A64C187AA695D6A987499A5D4485A77966100E456030EBB4231000000000000000000000000000000000000000053D45042"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="100" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="200" />
-        <skill id="Steward" value="75" />
-        <skill id="Trade" value="50" />
-        <skill id="Charm" value="100" />
-        <skill id="Roguery" value="225" />
-        <skill id="Scouting" value="125" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="100" />
-        <skill id="Riding" value="175" />
-        <skill id="Throwing" value="50" />
-        <skill id="Bow" value="100" />
-        <skill id="Crossbow" value="100" />
-        <skill id="Polearm" value="200" />
-        <skill id="TwoHanded" value="75" />
-        <skill id="OneHanded" value="250" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="50" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="50" />
+<skill id="Roguery" value="275" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="200" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="150" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="50" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="225" />
+<skill id="TwoHanded" value="50" />
+<skill id="OneHanded" value="150" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-1" />
@@ -948,19 +995,24 @@
     <BodyProperties version="4" age="22.14" weight="0.2485" build="0.2948"  key="0013B0021ECC10025736B56E1C427DD399EC9A99ADB65A877876966375469689007446030718179800000000000000000000000000000000000000002EEC4003"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="75" />
-        <skill id="Medicine" value="100" />
-        <skill id="Leadership" value="50" />
-        <skill id="Steward" value="150" />
-        <skill id="Trade" value="125" />
-        <skill id="Charm" value="125" />
-        <skill id="Roguery" value="150" />
-        <skill id="Scouting" value="100" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="150" />
-        <skill id="Bow" value="100" />
-        <skill id="Crossbow" value="100" />
-        <skill id="OneHanded" value="100" />
+<skill id="Engineering" value="75" />
+<skill id="Medicine" value="75" />
+<skill id="Leadership" value="125" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="50" />
+<skill id="Tactics" value="75" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="175" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="2" />
@@ -992,18 +1044,24 @@
     <BodyProperties version="4" age="22.14" weight="0.3099" build="0.2395"  key="0008A00E407010156358186374A69A64C187AA695D6A987499A5A4465A77966100A456030A6742310000000000000000000000000000000000000000535C4043"  />
     </face>
 	<skills>
-        <skill id="Tactics" value="50" />
-        <skill id="Engineering" value="50" />
-        <skill id="Medicine" value="75" />
-        <skill id="Steward" value="100" />
-        <skill id="Trade" value="125" />
-        <skill id="Charm" value="150" />
-        <skill id="Bow" value="75" />
-        <skill id="Crossbow" value="100" />
-        <skill id="OneHanded" value="25" />
-        <skill id="Riding" value="75" />
-        <skill id="Athletics" value="50" />
-        <skill id="Polearm" value="25" />
+<skill id="Engineering" value="25" />
+<skill id="Medicine" value="25" />
+<skill id="Leadership" value="25" />
+<skill id="Steward" value="200" />
+<skill id="Trade" value="250" />
+<skill id="Charm" value="150" />
+<skill id="Roguery" value="75" />
+<skill id="Scouting" value="0" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="75" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="75" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -1035,23 +1093,24 @@
     <BodyProperties version="4" age="22.14" weight="0.6041" build="0.86"  key="0013C40F1414328EAC8780DA5799364B95A73D68A9569766A5BA4945BA3856EA008D9603082D4854000000000000000000000000000000000000000043042082"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="125" />
-        <skill id="Medicine" value="125" />
-        <skill id="Leadership" value="100" />
-        <skill id="Steward" value="150" />
-        <skill id="Trade" value="75" />
-        <skill id="Charm" value="175" />
-        <skill id="Roguery" value="150" />
-        <skill id="Scouting" value="100" />
-        <skill id="Tactics" value="175" />
-        <skill id="Athletics" value="75" />
-        <skill id="Riding" value="125" />
-        <skill id="Throwing" value="100" />
-        <skill id="Bow" value="125" />
-        <skill id="Crossbow" value="150" />
-        <skill id="Polearm" value="125" />
-        <skill id="TwoHanded" value="75" />
-        <skill id="OneHanded" value="125" />
+<skill id="Engineering" value="150" />
+<skill id="Medicine" value="150" />
+<skill id="Leadership" value="225" />
+<skill id="Steward" value="300" />
+<skill id="Trade" value="100" />
+<skill id="Charm" value="200" />
+<skill id="Roguery" value="125" />
+<skill id="Scouting" value="150" />
+<skill id="Tactics" value="175" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="100" />
+<skill id="Riding" value="250" />
+<skill id="Throwing" value="50" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="125" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="150" />
+<skill id="OneHanded" value="175" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -1084,19 +1143,24 @@
     <BodyProperties version="4" age="22.14" weight="0.0903" build="0.1173"  key="001ECC0A40882006B5785978377684C7BA6D4447B2779AB5A675E939489A678900621603064A99A700000000000000000000000000000000000000002CC440C3"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="50" />
-        <skill id="Medicine" value="75" />
-        <skill id="Leadership" value="75" />
-        <skill id="Steward" value="175" />
-        <skill id="Trade" value="150" />
-        <skill id="Charm" value="150" />
-        <skill id="Roguery" value="75" />
-        <skill id="Scouting" value="125" />
-        <skill id="Athletics" value="100" />
-        <skill id="Riding" value="150" />
-        <skill id="Bow" value="75" />
-        <skill id="Crossbow" value="100" />
-        <skill id="OneHanded" value="75" />
+<skill id="Engineering" value="50" />
+<skill id="Medicine" value="125" />
+<skill id="Leadership" value="50" />
+<skill id="Steward" value="125" />
+<skill id="Trade" value="175" />
+<skill id="Charm" value="175" />
+<skill id="Roguery" value="150" />
+<skill id="Scouting" value="100" />
+<skill id="Tactics" value="50" />
+<skill id="Crafting" value="25" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="100" />
+<skill id="Throwing" value="0" />
+<skill id="Crossbow" value="0" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="0" />
+<skill id="TwoHanded" value="0" />
+<skill id="OneHanded" value="50" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="0" />
@@ -1128,22 +1192,24 @@
     <BodyProperties version="4" age="22.14" weight="0.2832" build="0.5417"  key="0013D40AC0E41109692CA3C9795A36995D657A824C876469D9B985492788C3AA0098460309A6BA85000000000000000000000000000000000000000051246102"  />
     </face>
 	<skills>
-        <skill id="Engineering" value="50" />
-        <skill id="Medicine" value="50" />
-        <skill id="Leadership" value="125" />
-        <skill id="Steward" value="50" />
-        <skill id="Charm" value="75" />
-        <skill id="Roguery" value="100" />
-        <skill id="Scouting" value="175" />
-        <skill id="Tactics" value="125" />
-        <skill id="Athletics" value="175" />
-        <skill id="Riding" value="250" />
-        <skill id="Throwing" value="150" />
-        <skill id="Bow" value="125" />
-        <skill id="Crossbow" value="100" />
-        <skill id="Polearm" value="250" />
-        <skill id="TwoHanded" value="150" />
-        <skill id="OneHanded" value="275" />
+<skill id="Engineering" value="100" />
+<skill id="Medicine" value="100" />
+<skill id="Leadership" value="150" />
+<skill id="Steward" value="175" />
+<skill id="Trade" value="25" />
+<skill id="Charm" value="125" />
+<skill id="Roguery" value="175" />
+<skill id="Scouting" value="125" />
+<skill id="Tactics" value="250" />
+<skill id="Crafting" value="0" />
+<skill id="Athletics" value="75" />
+<skill id="Riding" value="200" />
+<skill id="Throwing" value="25" />
+<skill id="Crossbow" value="25" />
+<skill id="Bow" value="75" />
+<skill id="Polearm" value="250" />
+<skill id="TwoHanded" value="200" />
+<skill id="OneHanded" value="200" />
     </skills>
     <Traits>
         <Trait id="Mercy" value="-2" />
