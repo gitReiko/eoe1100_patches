@@ -1143,6 +1143,7 @@
     <face>
     <BodyProperties version="4" age="22" weight="0.3988" build="0.5989"  key="0013C804D00028D29458D949869681ABD369A614765C88A998AA856A3889886800496603045B718E0000000000000000000000000000000000000000428C0042"  />
     </face>
+<skills>
 <skill id="Engineering" value="75" />
 <skill id="Medicine" value="50" />
 <skill id="Leadership" value="125" />

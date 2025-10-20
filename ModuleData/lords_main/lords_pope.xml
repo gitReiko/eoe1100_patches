@@ -514,7 +514,6 @@
                 occupation="Lord"
                 default_group="Cavalry">
     <face>
-      <!-- Face key needs redoing, repurposed from female-->
 <BodyProperties version="4" age="22.06" weight="0.5" build="0.5"  key="001BB80D000031CC7C4279D9335656B37577866254C69643C4B647398C95A0370077760307A7497300000000000000000000000000000000000000003AF47002"  />
     </face>
 	<skills>
@@ -600,7 +599,7 @@
                 occupation="Lord"
                 default_group="Cavalry">
     <face>
-      <!-- Face key needs redoing, repurposed from female-->
+
 <BodyProperties version="4" age="22.06" weight="0.5" build="0.5"  key="001BB80D000000107C4279D9335656B37577866254C69643C4B647398C95A0370077760307A7497300000000000000000000000000000000000000003AF44003"  />
     </face>
 	<skills>
